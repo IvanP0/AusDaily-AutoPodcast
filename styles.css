@@ -709,25 +709,77 @@ button {
 
 .follow input { accent-color: var(--accent); margin: 0; }
 
-/* ---------- Archive rows: headlines on hover (desktop) ---------- */
+/* ---------- Archive rows: headlines drawer ---------- */
 
-.episode-headlines { display: none; }
+/* Row = [episode button][arrow], drawer underneath across both */
+.episode {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+}
 
-.episode-headlines span {
-  display: block;
+.episode-more {
+  width: 32px;
+  height: 32px;
+  margin-right: 2px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--ink-soft);
+  display: grid;
+  place-items: center;
+}
+
+.episode-more:hover { background: var(--surface-2); color: var(--ink); }
+
+.episode-more svg {
+  width: 22px;
+  height: 22px;
+  fill: currentColor;
+  transition: transform 0.2s ease;
+}
+
+.episode.is-open .episode-more svg { transform: rotate(180deg); }
+
+/* Slides open by animating the row height from 0fr to 1fr */
+.episode-drawer {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.22s ease;
+}
+
+.episode.is-open .episode-drawer { grid-template-rows: 1fr; }
+
+.episode-headlines {
+  min-height: 0;
+  overflow: hidden;
+  list-style: none;
+  margin: 0;
+  padding: 0 8px 0 66px;          /* lines up with the episode title */
+}
+
+.episode-headlines li:last-child { margin-bottom: 12px; }
+
+.episode-headlines li {
+  position: relative;
+  padding-left: 12px;
   font-size: 13px;
+  line-height: 1.45;
   color: var(--ink-soft);
 }
 
-.episode-headlines span::before { content: "· "; }
+.episode-headlines li + li { margin-top: 3px; }
 
-@media (hover: hover) and (min-width: 1024px) {
-  .episode-btn:hover .episode-headlines,
-  .episode-btn:focus-visible .episode-headlines {
-    display: grid;
-    gap: 2px;
-    margin-top: 4px;
-  }
+.episode-headlines li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.6em;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--accent);
 }
 
 /* ---------- Weekly schedule card ---------- */

@@ -118,15 +118,17 @@ function renderList() {
             formatMinutes(ep.durationSeconds);
         item.querySelector(".episode-btn").dataset.date = ep.date;
 
-        // Shown on hover on desktop
+        // Headlines drawer, opened with the arrow button
         const headlines = item.querySelector(".episode-headlines");
         for (const h of ep.headlines) {
-            const span = document.createElement("span");
-            span.textContent = h;
-            headlines.append(span);
+            const hl = document.createElement("li");
+            hl.textContent = h;
+            headlines.append(hl);
         }
 
         const li = item.querySelector(".episode");
+        li.dataset.date = ep.date;
+        setOpen(li, openRows.has(ep.date));
         if (ep.date === state.currentEpisode?.date) li.classList.add("is-current");
         paintProgress(li, ep, progress[ep.date]);
 
@@ -137,6 +139,27 @@ function renderList() {
     const n = state.episodes.length;
     episodeCount.textContent = `${n} ${n === 1 ? "episode" : "episodes"}`;
 }
+
+// Open/close a row's headlines drawer (and remember it while the list re-renders)
+const openRows = new Set();
+
+function setOpen(li, open) {
+    li.classList.toggle("is-open", open);
+    const more = li.querySelector(".episode-more");
+    more.setAttribute("aria-expanded", String(open));
+    more.setAttribute("aria-label", open ? "Hide headlines" : "Show headlines");
+    li.querySelector(".episode-drawer").inert = !open;   // hidden text isn't read or focusable
+}
+
+episodeList.addEventListener("click", (event) => {
+    const more = event.target.closest(".episode-more");
+    if (!more) return;
+    const li = more.closest(".episode");
+    const open = !li.classList.contains("is-open");
+    if (open) openRows.add(li.dataset.date);
+    else openRows.delete(li.dataset.date);
+    setOpen(li, open);
+});
 
 // ---------------------------------------------------------------
 // STEP 8 — Switch episodes
