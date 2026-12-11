@@ -1,45 +1,54 @@
 name: Publish episode
 
 on:
-  release:
-    types: [published]
+  push:
+    branches:
+      - 'inbox/**'
 
 permissions:
-  contents: write          # to commit episodes.json and the transcript
+  contents: write          # commit to main and delete the inbox branch
 
 concurrency:
-  group: publish-episode   # two releases never edit episodes.json at once
+  group: publish-episode   # two episodes never edit episodes.json at once
   cancel-in-progress: false
 
 jobs:
   publish:
-    if: startsWith(github.event.release.tag_name, 'ep-')
+    if: github.event.deleted == false
     runs-on: ubuntu-latest
     env:
-      TAG: ${{ github.event.release.tag_name }}
+      BRANCH: ${{ github.ref_name }}
+      PUSHED_SHA: ${{ github.sha }}
       BUCKET: audaily-audio
       AUDIO_BASE: https://audio.audaily.site
     steps:
-      - uses: actions/checkout@v4
-
-      - name: Work out the date from the tag
+      - name: Work out the date from the branch name
         run: |
-          DATE="${TAG#ep-}"
-          # Strict format check: the date becomes part of file paths below
-          if [[ ! "$DATE" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]]; then
-            echo "Bad tag: $TAG"; exit 1
+          if [[ ! "$BRANCH" =~ ^inbox/([0-9]{4}-[0-9]{2}-[0-9]{2})$ ]]; then
+            echo "Bad branch name: $BRANCH"; exit 1
           fi
+          DATE="${BASH_REMATCH[1]}"
+          # Reject impossible dates like 2026-13-45
+          [[ "$(date -u -d "$DATE" +%F 2>/dev/null)" == "$DATE" ]] || { echo "Not a real date: $DATE"; exit 1; }
           echo "DATE=$DATE" >> "$GITHUB_ENV"
 
-      - name: Download release files
-        env:
-          GH_TOKEN: ${{ github.token }}
+      - name: Check out the pushed inbox commit
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          path: inbox
+
+      - name: Check the episode files are there
         run: |
-          mkdir -p incoming
-          gh release download "$TAG" --dir incoming
           for f in "$DATE.mp3" "$DATE.txt" episode.json; do
-            test -s "incoming/$f" || { echo "Missing $f"; exit 1; }
+            test -s "inbox/incoming/$f" || { echo "Missing incoming/$f"; exit 1; }
           done
+
+      - name: Check out main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          path: site
 
       - name: Upload MP3 to R2
         env:
@@ -49,19 +58,20 @@ jobs:
           AWS_REQUEST_CHECKSUM_CALCULATION: when_required   # newer AWS CLIs send checksum headers R2 can reject
           R2_ENDPOINT: https://${{ secrets.R2_ACCOUNT_ID }}.r2.cloudflarestorage.com
         run: |
-          aws s3 cp "incoming/$DATE.mp3" "s3://$BUCKET/$DATE.mp3" \
+          aws s3 cp "inbox/incoming/$DATE.mp3" "s3://$BUCKET/$DATE.mp3" \
             --endpoint-url "$R2_ENDPOINT" \
             --content-type audio/mpeg \
             --cache-control "public, max-age=31536000, immutable"
 
       - name: Add the episode to episodes.json
+        working-directory: site
         run: |
           mkdir -p episodes
-          cp "incoming/$DATE.txt" "episodes/$DATE.txt"
+          cp "../inbox/incoming/$DATE.txt" "episodes/$DATE.txt"
           python3 - <<'EOF'
           import json, os
           date = os.environ["DATE"]
-          new = json.load(open("incoming/episode.json"))
+          new = json.load(open("../inbox/incoming/episode.json"))
           entry = {
               "date": date,
               "title": new["title"],
@@ -81,11 +91,27 @@ jobs:
           json.dump(episodes, open("episodes.json", "w"), indent=2, ensure_ascii=False)
           EOF
 
-      - name: Commit and push
+      - name: Commit and push to main
+        working-directory: site
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
           git add episodes.json "episodes/$DATE.txt"
-          git diff --cached --quiet && { echo "Nothing to commit"; exit 0; }
+          if git diff --cached --quiet; then echo "Nothing to commit"; exit 0; fi
           git commit -m "Episode $DATE"
-          git push
+          for attempt in 1 2 3; do
+            git push origin HEAD:main && exit 0
+            git pull --rebase origin main
+          done
+          echo "Could not push to main"; exit 1
+
+      - name: Delete the inbox branch
+        working-directory: site
+        run: |
+          # Only delete if the branch still points at the commit this run handled.
+          # If a newer commit landed meanwhile, its own run will publish and delete.
+          if git push --force-with-lease="refs/heads/$BRANCH:$PUSHED_SHA" origin ":refs/heads/$BRANCH"; then
+            echo "Deleted $BRANCH"
+          else
+            echo "$BRANCH moved on since this run started; leaving it for the newer run"
+          fi
