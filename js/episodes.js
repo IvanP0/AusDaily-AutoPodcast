@@ -60,7 +60,8 @@ function showEpisode(ep) {
     eyebrowText.textContent = isLatest ? "Latest episode" : "From the archive";
     latestEyebrow.classList.toggle("is-archive", !isLatest);
 
-    latestTitle.textContent = ep.title;
+    renderTitle(latestTitle, ep.title);
+    document.title = `AU Daily | ${ep.title}`;
     latestDate.textContent = formatDate(ep.date);
     latestDuration.textContent = formatMinutes(ep.durationSeconds);
 
@@ -77,6 +78,25 @@ function showEpisode(ep) {
     if (transcript.open) loadTranscript();
 
     document.dispatchEvent(new CustomEvent(EPISODE_CHANGE, { detail: ep }));
+}
+
+// "Woolworths Hacked | RBA Holds | Stage Tour": each topic stays on one line,
+// with a styled separator between them. Older date titles have no "|" and
+// just come out as one topic.
+function renderTitle(el, title) {
+    el.replaceChildren();
+    title.split("|").map((t) => t.trim()).filter(Boolean).forEach((topic, i) => {
+        if (i > 0) {
+            const sep = document.createElement("span");
+            sep.className = "title-sep";
+            sep.textContent = " | ";
+            el.append(sep);
+        }
+        const span = document.createElement("span");
+        span.className = "title-topic";
+        span.textContent = topic;
+        el.append(span);
+    });
 }
 
 // "Pop Culture Thursday", "Retro Review: Crash Bandicoot (1996)"
@@ -112,7 +132,7 @@ function renderList() {
         item.querySelector(".month").textContent =
             d.toLocaleDateString("en-AU", { month: "short" });  // "Dec"
         item.querySelector(".episode-theme").textContent = themeFor(ep) ?? "";
-        item.querySelector(".episode-title").textContent = ep.title;
+        renderTitle(item.querySelector(".episode-title"), ep.title);
         item.querySelector(".episode-sub").textContent = ep.summary;
         item.querySelector(".episode-duration").textContent =
             formatMinutes(ep.durationSeconds);

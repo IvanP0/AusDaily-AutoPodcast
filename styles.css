@@ -173,7 +173,7 @@ button {
 .latest-title {
   margin: 0;
   font-family: var(--font-display);
-  font-size: clamp(30px, 7vw, 46px);
+  font-size: clamp(26px, 6.6vw, 34px);   /* topic titles; desktop size further down */
   line-height: 1.02;
   letter-spacing: -0.02em;
 }
@@ -983,7 +983,6 @@ kbd {
     padding: 32px 36px 28px;
   }
 
-  .latest-title { font-size: clamp(38px, 3.3vw, 50px); }
 
   .headlines { gap: 10px; }
   .headlines li { font-size: 16px; }
@@ -1062,3 +1061,20 @@ kbd {
 
 /* Archive episode in the card: no pulsing "live" dot */
 .eyebrow.is-archive .live-dot { display: none; }
+
+/* ---------- Topic titles: "Woolworths Hacked | RBA Holds | Stage Tour" ---------- */
+
+.title-topic { white-space: nowrap; }   /* wrap between topics, not inside one */
+
+.title-sep {
+  color: var(--accent);
+  opacity: 0.8;
+}
+
+.latest-title { line-height: 1.12; }
+
+.episode-title .title-sep { opacity: 0.6; }
+
+@media (min-width: 1024px) {
+  .latest-title { font-size: clamp(32px, 2.7vw, 40px); }
+}
