@@ -51,7 +51,7 @@ function renderLines(text) {
         const line = raw.trim();
         if (!line) continue;
 
-        const match = line.match(/^(Sam|Riley):\s*(.*)$/);
+        const match = line.match(/^(Sam|Riley|Caller):\s*(.*)$/);
         const p = document.createElement("p");
         p.className = "line";
         let said = line;

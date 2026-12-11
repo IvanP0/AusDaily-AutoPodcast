@@ -20,6 +20,7 @@
   --gum: #2f6b5a;           /* eucalyptus green */
   --sam: #2f6b5a;
   --riley: #b5452a;
+  --caller: #5b4b8a;
   --shadow: 0 1px 0 rgba(27, 26, 23, 0.06), 0 12px 32px -16px rgba(27, 26, 23, 0.25);
 
   --radius: 18px;
@@ -42,6 +43,7 @@
     --gum: #6fb39d;
     --sam: #7cc2aa;
     --riley: #ff8a64;
+    --caller: #b3a3e6;
     --shadow: 0 1px 0 rgba(0, 0, 0, 0.4), 0 16px 40px -20px rgba(0, 0, 0, 0.8);
   }
 }
@@ -417,6 +419,7 @@ button {
 
 .speaker-sam { color: var(--sam); }
 .speaker-riley { color: var(--riley); }
+.speaker-caller { color: var(--caller); }
 
 /* ---------- Archive ---------- */
 
