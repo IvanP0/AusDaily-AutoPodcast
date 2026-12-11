@@ -1,0 +1,165 @@
+Sam: G'day and welcome to AU Daily, it's Friday the eleventh of December, I'm Sam.
+Riley: And I'm Riley, and before we start, I'd like it on the record that I am now a fully qualified cyber security expert.
+Sam: Since when?
+Riley: Since about Tuesday. I've read every single live blog this week. That's basically a master's degree.
+Sam: Well I'll match you. I'm a fully qualified economist as of this morning, because I've already read half of the mid-year budget update and it's not even nine thirty.
+Riley: So we've got an economist and a hacker. The panel of experts is assembled.
+Sam: Nobody else is coming, so yes. Here's the rundown. The cyber attack wave keeps rolling, Woolworths online is still down, Bunnings, Crown and Boost Juice join the list, and Australia's spy agency is warning about a nasty Microsoft bug.
+Riley: The Treasurer hands down the mid-year budget update today with what he's calling record savings, and the Reserve Bank held rates this week at an eighteen-year high.
+Sam: Almost four thousand older Australians are stuck in public hospitals with nowhere to go, and health ministers meet about it today.
+Riley: In tech, AI companies say their models found cracks in internet encryption, and a Chinese-made AI hacking tool is spreading fast.
+Sam: And in games, The Game Awards are on in a couple of hours our time, GTA Six is reportedly near sixty million copies, Sony's set a final date for PlayStation discs, and Valve has cancelled a Steam Next Fest.
+Riley: A big Friday. Let's go.
+Sam: Right, the cyber attacks. Riley, as our resident expert since Tuesday, set the scene.
+Riley: So this has been building all week. Woolworths shut down its online business after its security teams spotted potential unauthorised activity across more systems. The CEO, Amanda Bardwell, said she was alerted to the latest attack in real time and made what she called a difficult but necessary call to pull the plug.
+Sam: And as of last night it's still down?
+Riley: Still down. The Woolworths and BIG W websites and apps are offline, so no home delivery, no Direct to Boot. Stores are open, you can pay with card or cash, and Woolies says every online order is being refunded. It has restored some supply chain systems and put manual workarounds in place, and it says there's no timeframe yet for getting online shopping back.
+Sam: I'll be honest, this has hit me personally. I had to walk into an actual supermarket on Wednesday. With a trolley. One wheel was broken. I have not pushed a trolley since about twenty nineteen.
+Riley: The human cost of cybercrime, folks.
+Sam: Look, I'm joking about me, but there's a real side to it too. The ABC spoke to a community centre manager on the Sunshine Coast who hands out Woolies gift cards to people in financial crisis, and the gift cards aren't being accepted right now. He's got around thirteen hundred dollars of cards sitting in the safe that people in need can't use. Anyway, it's not just Woolies, is it?
+Riley: Not even close. NAB's online banking went offline from what it called a distributed denial of service attack, basically a flood of junk traffic, and two of the other big four banks fended off similar attacks. Australia Post had a hack exposing names, addresses and contact details of more than five million Australians.
+Sam: Five million.
+Riley: Five million. And then yesterday the list just kept growing. Wesfarmers says at least seventy thousand Bunnings customer and supplier records were accessed, names, emails, some phone numbers, but it says no card details or passwords. Crown Resorts says about ten thousand guests were affected through its rewards program. Boost Juice says about fifteen thousand loyalty members had contact and profile details accessed through a third-party provider.
+Sam: Boost Juice. Nothing is sacred.
+Riley: Then 4WD Supacentre says some customers' payment card details may have been captured at checkout between the thirtieth of November and the ninth of December. That's the nasty one, because it's actual card data. Their advice is to watch your statements if you bought something there in that window.
+Sam: Hang on, I bought a camping chair from them in—
+Riley: Wait, did you actually?
+Sam: No. But I felt the fear. I felt it.
+Riley: Also on the list, beauty company McPherson's, TFE Hotels, which runs Adina, Cabrini Health in Melbourne's south-east, and aged care provider Estia Health. And this one's serious: the ABC reports the group behind the Monash IVF breach is threatening to release data of more than eighteen thousand patients if it isn't paid by Sunday.
+Sam: That's genuinely awful for those families. Deeply private information.
+Riley: It is. And late last night Queensland's Department of Justice said it was investigating an incident, though the state government now says early signs point to a phishing scam and human error rather than a system breach.
+Sam: Okay, so is this all one big coordinated thing?
+Riley: The government says no single source. The Prime Minister told ABC radio there's no indication a foreign state is behind it, though agencies aren't ruling anything out. Home Affairs Minister Tony Burke called it part of a new era. His point was that AI tools now find holes in systems ridiculously fast. He said finding a vulnerability used to take up to two years and it can now take as little as thirty-one minutes.
+Sam: Thirty-one minutes. That's shorter than this podcast.
+Riley: Which brings me to the technical bit, and this is where my Tuesday degree pays off. The Australian Signals Directorate put out a critical alert yesterday about a flaw in Microsoft's dot NET framework. It's being actively exploited against Australian organisations. It's a code injection bug that lets someone with no login run their own code on a server just by sending one specially crafted request.
+Sam: That sounds bad even to an economist.
+Riley: It's very bad. The ASD says things potentially affected include Exchange's Outlook on the Web, SharePoint, Remote Desktop Web Access, Windows Server Update Services, Citrix web portals, and basically any ASP dot NET web app on an affected server. The UK's cyber centre put out the same warning. And a UNSW cryptographer said it's possible a lot of this week's breaches trace back to this one bug, though nobody's confirmed how many.
+Sam: So the message for anyone running Windows web servers is—
+Riley: Patch. Today. Not Patch Tuesday. Patch Today.
+Sam: Patch Today. Put it on a mug.
+Riley: There's also a political row. The PM says he found out about the Australia Post hack from the media, and called that completely unacceptable for a government-owned company. The Attorney-General said the same thing happened to her. The regulators ASIC and APRA pulled hundreds of financial firms, banks, super funds, insurers, into an emergency roundtable with the ASD yesterday. And the Privacy Commissioner, Carly Kind, said Australians should expect attacks to become part of the landscape, but that doesn't make it acceptable, and she wants stronger laws limiting how much data companies collect in the first place. Time for the Comment Section.
+Sam: Comment Section!
+Riley: Real reaction first. The Greens' David Shoebridge said on the ABC he's sick of the apology emails saying sorry about your data, and he wants penalties big enough, he floated five per cent of turnover, that companies decide they don't want to hold the data at all. And going around online all week, as the coverage reflected, is people swapping lists of which breach notices they've received, like a very depressing Pokédex.
+Sam: Gotta catch 'em all.
+Riley: Now an imagined comment, clearly made up by me: "Got three breach emails before breakfast. Am I a celebrity now?"
+Sam: And my imagined one, also completely made up: "Woolies being down is the first time in four years I've remembered what the inside of a Coles looks like."
+Riley: Practical tip from the experts the ABC spoke to: turn on two-factor authentication everywhere, and be extra suspicious of calls, texts and WhatsApp messages claiming to be your bank or hotel, because scammers are using this stolen info to sound convincing. A hotel group has already warned of fake messages pretending to be from hotels.
+Sam: Right, from cyber to cash. It's MYEFO day.
+Riley: Bless you.
+Sam: Thank you. The Mid-Year Economic and Fiscal Outlook. Jim Chalmers is handing it down this morning, so the full papers are landing about now, but he's already given us the headlines. He says it's the most responsible mid-year update ever because it has a record amount of net savings.
+Riley: How much?
+Sam: Net savings of thirteen point two billion dollars over the full budget window out to July twenty thirty. He says there are more than a hundred separate savings measures, from tiny to substantial. But here's the catch the ABC picked up: most of the cuts don't kick in until twenty twenty-eight. Almost none of it is this financial year.
+Riley: So the diet starts Monday. Monday in twenty twenty-eight.
+Sam: Basically. His defence is that the financial year's already half over, and that budgets aren't the main thing driving prices but can help. There's also more than ten point six billion in cost-of-living measures, but they've all been announced already, including three point six billion to extend pay top-ups for childcare educators to mid twenty twenty-eight. He called the relief modest, in his own words, in a budget that's otherwise very tight.
+Riley: And the NDIS?
+Sam: The ABC reports Labor expects to save about three and a half billion over the forward estimates from NDIS changes. Finance Minister Katy Gallagher says the scheme is now bigger than Medicare and growing at an unsustainable rate. Earlier reporting also flagged multibillion-dollar revenue write-downs, so the deficits are expected to look worse.
+Riley: And the Opposition?
+Sam: Deputy Liberal leader Jane Hume said earlier in the week the write-downs prove Labor's mismanaging things, and that the government should take, quote, a bigger chainsaw to spending. The Libs also put out a statement yesterday accusing the government of short-changing Victoria on infrastructure.
+Riley: And the backdrop to all of this is the Reserve Bank.
+Sam: Yes. On Tuesday the RBA held the cash rate at four point eight five per cent. That's the highest since two thousand and eight, after five hikes this year, in February, March, May, September and November. The decision was unanimous, which is a change from November when the board split six to three in favour of a hike.
+Riley: So a breather.
+Sam: A breather, not relief. Repayments stay where they are. Governor Michele Bullock said twenty twenty-seven is going to be a difficult year for many Australians, and a cut is a distant prospect. Next decision isn't until February.
+Riley: And people are feeling it.
+Sam: Big time. The ANZ Roy Morgan consumer confidence gauge fell to sixty-seven this week. Anything under a hundred means more pessimists than optimists, so sixty-seven is gloomy. The NAB business survey had profitability slumping to minus eighteen. And NAB says capital city home prices are now about ten per cent below their recent peak after eight straight monthly falls.
+Riley: And this morning the markets are a sea of red, right?
+Sam: Ugly. Wall Street fell overnight, the S and P five hundred down about two point six per cent, the Nasdaq down about two point eight. The US Federal Reserve lifted interest rates, and ASX futures are pointing to a drop of about one point three per cent at the open. The Aussie dollar has slid to about sixty-five US cents, and bitcoin's down about five per cent.
+Riley: So the economist's verdict?
+Sam: As a man qualified since breakfast, my verdict is: hold on to your wallet, and maybe don't buy the fancy cheese this Christmas.
+Riley: Bold. Brave. Fiscally responsible.
+Sam: Now a more serious one. New figures show almost three thousand nine hundred older Australians are stranded in public hospitals around the country. These are people who've been medically cleared to leave but have nowhere suitable to go, usually because there's no aged care place for them.
+Riley: How does that compare to last year?
+Sam: It's up more than sixty per cent from about two thousand four hundred in September twenty twenty-five. Queensland has the most, more than thirteen hundred, and its Health Minister Tim Nicholls called the state ground zero. New South Wales Health Minister Ryan Park called it one of the most significant public health crises facing the states.
+Riley: And staying too long in hospital isn't good for anyone, especially older people.
+Sam: Right, they lose independence and face a higher risk of infection. The head of the College for Emergency Medicine, Dr Peter Allely, said emergency departments are struggling to keep their heads above water, and he basically begged governments to stop blaming each other and fix it. State and territory health ministers meet in Adelaide today and they want the federal government to step up, since aged care is a federal responsibility.
+Riley: And Canberra's response?
+Sam: The federal government says states run public hospitals, that Commonwealth hospital funding is about two hundred and twenty billion over five years, and that the states need to do more. So, a standoff, with older people stuck in the middle.
+Riley: One more serious note before we move on. This Monday is one year since the terror attack at a Hanukkah event at Bondi Beach that killed fifteen people. There was a large commemoration in Sydney last weekend, and the Prime Minister described the anniversary as very difficult for those grieving and for Jewish Australians. Our thoughts are with everyone affected.
+Sam: Absolutely. Take care of each other this weekend.
+Riley: Okay. Let's move to tech, and fair warning, there's a theme.
+Sam: Let me guess. Hackers.
+Riley: Hackers and maths. So last week OpenAI and Anthropic confirmed that researchers testing their unreleased AI models found weaknesses in some of the cryptography that protects the internet. They didn't say which algorithms.
+Sam: Hang on, the encryption? The padlock in the browser?
+Riley: Some of the systems behind it, yes. In the US, the NSA, the cyber agency CISA, and the national cyber director's office put out a joint statement saying these AI advances have real implications for cryptographic systems. But, and this is important, they also said it's not an immediate and widespread threat.
+Sam: Okay, so we're not all doomed by lunchtime.
+Riley: Not by lunchtime. The advice is to speed up moving to what's called post-quantum cryptography. That's a newer family of encryption designed to survive attacks from quantum computers, and now apparently from very clever AI as well. Some things already use it, like Chrome, iMessage and Signal. A group of big tech companies including Google, OpenAI and Anthropic echoed the warning in a joint statement.
+Sam: So, scary but manageable. What's the second story?
+Riley: This one ties right back to our Aussie attacks. Forbes reports a Chinese-made AI hacking framework called Artex, which chains together several AI models to run attacks, has exploded in use. Researchers counted at least six hundred servers running it in October and nearly ten thousand by early December. Grimly, yes. Forbes says it's being used this week to mass-exploit that severe Microsoft web server bug, which, ironically, was found by a researcher using OpenAI models. And Adelaide University's Professor Jill Slay told the ABC tools like Artex are probably speeding up the attacks we're seeing here.
+Sam: So the same tech that finds bugs for the good guys finds them for the bad guys.
+Riley: That's exactly what MIT's Stuart Madnick told ABC News Daily. AI is a weapon for the bad guys, but it can also be a tool for the good guys, finding and fixing flaws faster. And on the darker end, AI pioneer Yoshua Bengio told 7.30 he wants international treaties, like we have for nuclear weapons, to stop anyone building AI that could escape our control.
+Sam: And what's Australia doing about it?
+Riley: The PM says he'll meet major AI company bosses at the G20 on Sunday. He said big tech can't just let rip without considering the consequences, and that humans must stay in control. Meanwhile the Greens are calling for Australia to build its own sovereign AI, while independent MP Kate Chaney said she's not convinced we could ever build a model to compete with the billions spent by the big labs.
+Sam: Comment Section!
+Riley: Imagined comment, clearly made up: "Just changed my password to post-quantum-password-one-two-three. You're welcome, NSA."
+Sam: And mine, totally invented: "My encryption is just writing everything in my handwriting. No AI on Earth can read it. Neither can I."
+Riley: That's actually unbreakable.
+Sam: And one quick money-meets-tech story. The ABC reports Nvidia has cut chief executive Jensen Huang's annual salary to one US dollar, after a rough stretch for the company.
+Riley: One dollar. He still won't be able to afford Woolies delivery, because it's down.
+Sam: The running joke has returned. Okay, now the important part of the show.
+Riley: Games!
+Sam: Games. And today is a huge one, because The Game Awards are on this morning our time. The show was Thursday night in Los Angeles, so in Melbourne it kicks off around eleven thirty this morning, with a pre-show half an hour before.
+Riley: So by the time you're at your desk, it'll be on. Accidentally have a second tab open. Accidentally.
+Sam: Accidentally. Let's do the Game of the Year nominees. 007 First Light, Control Resonant, Grand Theft Auto Six, the Legend of Zelda Ocarina of Time remake, Phantom Blade Zero, and Resident Evil Requiem.
+Riley: GTA Six is the most nominated game of the night. And here's a fun stat from VGC: for the first time in eleven years, Sony doesn't have a single Game of the Year nomination.
+Sam: Wow. No Sony first party in the big category. Meanwhile Sony's still laughing, because most GTA copies are on PlayStation.
+Riley: We'll get to that. What's confirmed for the show?
+Sam: Officially confirmed or teased: The Witcher Four is going to be there in some form, CD Projekt Red and Geoff Keighley have both teased it. A new look at Resident Evil Veronica. Exodus, the sci-fi RPG from Archetype Entertainment. The Cube, set in the Atomic Heart universe. A new Tomb Raider Legacy of Atlantis trailer. Guilty Gear Strive's next guest character. Nexon's Nakwon Last Paradise. Plus Fortnite, Valorant, and Disney promising announcements.
+Riley: And Spyro.
+Sam: And Spyro! Keighley posted a video of sheep protesting in his dressing room, which fans read as a very obvious tease for Spyro, A Realm Beyond.
+Riley: The sheep have unionised. Good for them.
+Sam: Music too. The orchestra is doing Persona for the series' thirtieth anniversary, and there's a one-night-only live performance of music from GTA Six.
+Riley: And the leaks, because there are always leaks.
+Sam: The big one: a trailer for the Star Wars Knights of the Old Republic remake appeared on the Microsoft Store ahead of the show, suggesting it's real, it's showing, and it may be coming to Game Pass. Art and screenshots that appear to be from Injustice Three also leaked. And GamesRadar reports FromSoftware's The Duskbloods got an age rating ahead of the show.
+Riley: KOTOR remake. Sam, I have been waiting for this remake for longer than some of our listeners have been alive.
+Sam: I've heard about it so many times I'll believe it when I've got the controller in my hand.
+Riley: Alright, as experts, we must make predictions. Game of the Year?
+Sam: GTA Six. Easy. It's got a ninety-nine on Metacritic, it's broken every record, GameSpot already gave it their Game of the Year.
+Riley: See, that's the safe call. My hot take: I think there's a real chance voters go Ocarina of Time out of pure nostalgia—
+Sam: Hang on, a remake of a nineteen ninety-eight game beating the biggest launch in entertainment history?
+Riley: I said a real chance! I didn't say I'd bet the house. I'm a hacker, not a gambler.
+Sam: Fine. We'll check the tape on Monday. And Riley, if you're wrong, you have to read the next breach notice you get out loud on air.
+Riley: Deal. Now speaking of GTA Six, the sales.
+Sam: Right. Officially, Take-Two said GTA Six made three point seven nine billion US dollars on day one, with thirty-two and a half million copies sold through pre-orders and launch day. It came out on the nineteenth of November.
+Riley: And now?
+Sam: Now we're into estimates, so salt required. Analytics firms like PS Store DB and Alinea reckon it's around sixty million copies across PS5 and Xbox, in a range of about fifty-six to sixty-three million. Rockstar and Take-Two haven't confirmed that. The estimates have roughly three-quarters of sales on PS5, and around five billion dollars in revenue.
+Riley: Sixty million in about three weeks would put it among the best-selling games ever. And it's already leading the BAFTA Games Awards longlist with twelve nominations, though those winners aren't until April.
+Sam: Next, Sony and discs. Back in July, Sony announced it would stop manufacturing discs for new PlayStation games in January twenty twenty-eight. This week Game File reported Sony told publishers the final deadline to order discs for new games is the first of December twenty twenty-seven.
+Riley: So that's locked in.
+Sam: It seems so. Publishers are strongly encouraged to get code and box art approved by late November next year. Games ordered before the deadline can still come out on disc in early twenty twenty-eight, and games already released can still get reprints after that. Sony's also looking at a way to sell new games at retail without a disc, like a code in a box.
+Riley: Comment Section!
+Sam: Real reaction this time. Coverage on sites like MP1st and Comicbook noted social media has been full of complaints from players who want physical games, people talking about game preservation and actually owning what they buy. And Comicbook made the point that GTA Six selling like crazy as a digital-only game may have been the final nail in the coffin for the pro-disc push.
+Riley: And my imagined comment, clearly invented: "Buying a PS5 disc in twenty twenty-eight is going to be like owning a vinyl record. Except the record needs a fifty-gig day-one patch."
+Sam: Too real. Next, Valve. Steam has cancelled the February twenty twenty-seven Steam Next Fest. That's the week where you can try free demos of upcoming games.
+Riley: Why?
+Sam: Valve says the sheer volume of games, demos and DLC hitting Steam has caused big delays in its review process, especially right before Next Fest when everyone submits demos at once. The event also needs reworking because it's gotten so big, and new developers are waiting longer to get onboarded. No replacement event. The next one should be June fourteen to twenty-one next year.
+Riley: And for indie developers that hurts. This Week in Video Games spoke to a dozen developers and publishers about how badly this hits their plans. If your whole marketing was built around a February demo, you've lost your runway.
+Sam: There is one alternative. Itch dot io opened submissions for its own new games and demos festival, running in late February. And while we're on Steam, the Winter Sale runs from the seventeenth of December to the fourth of January, so wallets, beware. Now what's actually out this week. Professor Layton and the New World of Steam is finally here, on Switch, Switch Two, PS5 and PC. This game was announced back in twenty twenty-three, so Layton fans have waited a while. Attack on Titan Three is out across PC, PS5, Xbox and Switch Two. Path of Exile Two leaves early access and goes to full release, with the full six-act campaign, two new classes and a new challenge league. And Stage Tour is out, which Pure Xbox called a Guitar Hero-like banger.
+Riley: Air guitar season is back.
+Sam: Also this week, the first big expansion for Hollow Knight Silksong, called Sea of Sorrow. And Guns of Eschaton, a Wild West shooter with souls-like elements, from a team led by former Half-Life Two art director Viktor Antonov.
+Riley: And last week was busy too. Thief The Dark Project Remastered, Warhammer forty thousand Dawn of War Four, Dragon Quest Monsters The Withered World, and Rayman Legends Retold.
+Sam: Oh, the Rayman one has a fun story. VGC reports the developers hid an anti-AI message in the game, along the lines of: without devs, there are no games.
+Riley: Love a secret message. Speaking of AI, GamesRadar reports some indie developers say Epic asked them to use AI in their Fortnite crossover, and one studio said the collaboration is what's keeping it open. So that's a tricky one. Industry news round. Tencent is investing another four hundred and eighty-six million dollars in Ubisoft, which takes its stake in Vantage Studios, the part of Ubisoft that holds Assassin's Creed and Far Cry, to at least twenty-nine point five six per cent.
+Sam: So Tencent now owns a bit under a third of the hidden blade.
+Riley: The studio behind Batman Arkham Shadow, Camouflaj, is going independent after Meta laid off most of its staff, and its first release as an indie is Lumines Arise VR on Quest Three next week.
+Sam: A nice comeback story.
+Riley: Also, Bungie's Marathon just hit its highest concurrent player count on Steam since launch, thanks to a new PvE update and a free-to-play week. Astro Bot, last year's Game of the Year winner, is joining the PlayStation Plus catalogue this month. CD Projekt Red says Cyberpunk Twenty Seventy-Seven won't get another expansion. And GamesRadar reports someone claims to have jailbroken the PS5's latest firmware just a week after it came out.
+Sam: Sony, I believe you know what I'm going to say.
+Riley: Patch Today.
+Sam: Patch Today. Also, a sad one for fighting game fans: Power Rangers Battle for the Grid has been delisted, and online matchmaking shuts down on the thirty-first of December.
+Riley: Rest in peace, Megazord.
+Sam: And one local note. This Week in Video Games reports Day of the Devs announced an Australian event alongside its Game Awards indie showcase. Details are still thin, but we'll keep an eye out. That showcase had twenty-one games, including an official Twin Peaks game from Observer Interactive and PM Games, and a game where you play as a dog fighting robots.
+Riley: That's the one where the dog pees on robots, isn't it?
+Sam: That is what GameSpot reported, yes.
+Riley: Masterpiece. Game of the Year twenty twenty-seven, calling it now.
+Sam: Final hot takes before we wrap. Riley, yours.
+Riley: My hot take is that cancelling Next Fest is the first real sign Steam's flood of new games has hit breaking point, and twenty twenty-seven is the year Valve has to fix discovery or indie devs start looking at itch and other stores seriously.
+Sam: Strong. Mine: Witcher Four shows up today, looks unbelievable, and still has no release date. Because that's how this works.
+Riley: Nobody's ever been wrong betting on no release date.
+Sam: That's the show. Quick recap. The cyber attack wave keeps spreading, with Woolworths online still down and the ASD urging everyone to patch a critical Microsoft dot NET bug.
+Riley: The mid-year budget lands today with thirteen billion in net savings, mostly from twenty twenty-eight, and rates are on hold at four point eight five.
+Sam: Almost four thousand older Australians are stuck in hospital as health ministers meet today.
+Riley: AI is finding cracks in encryption and powering hacking tools, so post-quantum is the new buzzword.
+Sam: And The Game Awards are on late this morning, with GTA Six the favourite and Riley's Ocarina bet on the line.
+Riley: Remember, two-factor on, be suspicious of anyone texting you about your data, and if you look after servers—
+Sam: Patch Today.
+Riley: Have a great weekend, everyone, and go easy on the Christmas cheese.
+Sam: Thanks for walking with us. See you Monday.

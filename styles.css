@@ -1,0 +1,621 @@
+/* =========================================================
+   AU Daily — styles
+   Colours live in :root as variables, dark mode swaps them.
+   Your JS only needs to toggle classes / attributes:
+     #player[data-state="playing" | "paused"]
+     .speed-btn.is-active
+     .episode.is-current
+     #seek  style="--progress: 42%"
+   ========================================================= */
+
+:root {
+  --bg: #f4efe6;
+  --surface: #fffaf2;
+  --surface-2: #ebe4d7;
+  --ink: #1b1a17;
+  --ink-soft: #5c574d;
+  --line: #d9d0c0;
+  --accent: #e2572b;        /* sunrise orange */
+  --accent-ink: #ffffff;
+  --gum: #2f6b5a;           /* eucalyptus green */
+  --sam: #2f6b5a;
+  --riley: #b5452a;
+  --shadow: 0 1px 0 rgba(27, 26, 23, 0.06), 0 12px 32px -16px rgba(27, 26, 23, 0.25);
+
+  --radius: 18px;
+  --radius-sm: 10px;
+  --font-display: "Archivo Black", "Arial Black", sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #14130f;
+    --surface: #1e1c17;
+    --surface-2: #2a2720;
+    --ink: #f1ece2;
+    --ink-soft: #a8a194;
+    --line: #36322a;
+    --accent: #ff6a3a;
+    --accent-ink: #14130f;
+    --gum: #6fb39d;
+    --sam: #7cc2aa;
+    --riley: #ff8a64;
+    --shadow: 0 1px 0 rgba(0, 0, 0, 0.4), 0 16px 40px -20px rgba(0, 0, 0, 0.8);
+  }
+}
+
+/* ---------- Base ---------- */
+
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.wrap {
+  width: 100%;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+[hidden] { display: none !important; }
+
+/* ---------- Header ---------- */
+
+.site-header {
+  border-bottom: 1px solid var(--line);
+}
+
+.header-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 16px;
+  padding-top: 18px;
+  padding-bottom: 14px;
+}
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  color: var(--ink);
+}
+
+.logo-mark {
+  font-family: var(--font-display);
+  font-size: 15px;
+  letter-spacing: 0.02em;
+  background: var(--accent);
+  color: var(--accent-ink);
+  padding: 4px 7px 3px;
+  border-radius: 6px;
+}
+
+.logo-text {
+  font-family: var(--font-display);
+  font-size: 22px;
+  letter-spacing: -0.01em;
+}
+
+.tagline {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 14px;
+}
+
+/* ---------- Latest episode ---------- */
+
+.latest {
+  margin-top: 28px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 24px 20px 20px;
+  box-shadow: var(--shadow);
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 10px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gum);
+}
+
+.live-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 0 0 var(--accent);
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%   { box-shadow: 0 0 0 0 rgba(226, 87, 43, 0.55); }
+  70%  { box-shadow: 0 0 0 8px rgba(226, 87, 43, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(226, 87, 43, 0); }
+}
+
+.latest-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(30px, 7vw, 46px);
+  line-height: 1.02;
+  letter-spacing: -0.02em;
+}
+
+.latest-meta {
+  margin: 8px 0 0;
+  color: var(--ink-soft);
+  font-family: var(--font-mono);
+  font-size: 13px;
+}
+
+.sep { margin: 0 6px; }
+
+.headlines {
+  list-style: none;
+  margin: 18px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+
+.headlines li {
+  position: relative;
+  padding-left: 20px;
+  font-size: 15px;
+}
+
+.headlines li::before {
+  content: "";
+  position: absolute;
+  left: 2px;
+  top: 0.62em;
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+  background: var(--accent);
+  transform: rotate(45deg);
+}
+
+/* ---------- Player ---------- */
+
+.player {
+  margin-top: 22px;
+  padding: 18px 16px 14px;
+  background: var(--surface-2);
+  border-radius: var(--radius);
+}
+
+.player-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+}
+
+.btn-play {
+  width: 72px;
+  height: 72px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--accent-ink);
+  display: grid;
+  place-items: center;
+  transition: transform 0.12s ease, filter 0.12s ease;
+}
+
+.btn-play:hover { filter: brightness(1.06); }
+.btn-play:active { transform: scale(0.95); }
+
+.btn-play svg {
+  width: 34px;
+  height: 34px;
+  fill: currentColor;
+}
+
+/* Play/pause icon swap — driven by data-state on #player */
+.player .icon-pause { display: none; }
+.player[data-state="playing"] .icon-play { display: none; }
+.player[data-state="playing"] .icon-pause { display: block; }
+
+.btn-icon {
+  position: relative;
+  width: 48px;
+  height: 48px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--ink);
+  display: grid;
+  place-items: center;
+}
+
+.btn-icon:hover { background: var(--line); }
+
+.btn-icon svg {
+  width: 30px;
+  height: 30px;
+  fill: currentColor;
+}
+
+.skip-label {
+  position: absolute;
+  top: 54%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 9px;
+  font-weight: 600;
+  font-family: var(--font-mono);
+}
+
+.seek-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.time {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--ink-soft);
+  min-width: 40px;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Range slider. JS sets --progress (e.g. "37%") so the filled part shows. */
+.seek {
+  --progress: 0%;
+  flex: 1;
+  height: 28px;
+  margin: 0;
+  background: transparent;
+  -webkit-appearance: none;
+  appearance: none;
+  cursor: pointer;
+}
+
+.seek::-webkit-slider-runnable-track {
+  height: 6px;
+  border-radius: 999px;
+  background: linear-gradient(to right, var(--accent) var(--progress), var(--line) var(--progress));
+}
+
+.seek::-moz-range-track {
+  height: 6px;
+  border-radius: 999px;
+  background: linear-gradient(to right, var(--accent) var(--progress), var(--line) var(--progress));
+}
+
+.seek::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 16px;
+  height: 16px;
+  margin-top: -5px;
+  border-radius: 50%;
+  background: var(--ink);
+  border: 3px solid var(--surface-2);
+}
+
+.seek::-moz-range-thumb {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--ink);
+  border: 3px solid var(--surface-2);
+}
+
+.speed {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.speed-btn {
+  border: 1px solid var(--line);
+  background: transparent;
+  border-radius: 999px;
+  padding: 4px 11px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--ink-soft);
+}
+
+.speed-btn:hover { color: var(--ink); }
+
+.speed-btn.is-active {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--bg);
+}
+
+/* ---------- Transcript ---------- */
+
+.transcript {
+  margin-top: 16px;
+  border-top: 1px solid var(--line);
+  padding-top: 12px;
+}
+
+.transcript summary {
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--gum);
+  list-style: none;
+}
+
+.transcript summary::-webkit-details-marker { display: none; }
+
+.transcript summary::before {
+  content: "+";
+  display: inline-block;
+  width: 1.2em;
+  font-family: var(--font-mono);
+}
+
+.transcript[open] summary::before { content: "−"; }
+
+.transcript-body {
+  margin-top: 12px;
+  max-height: 420px;
+  overflow-y: auto;
+  padding-right: 6px;
+}
+
+.line {
+  margin: 0 0 10px;
+  font-size: 15px;
+}
+
+.speaker {
+  display: inline-block;
+  min-width: 52px;
+  margin-right: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.speaker-sam { color: var(--sam); }
+.speaker-riley { color: var(--riley); }
+
+/* ---------- Archive ---------- */
+
+.archive {
+  margin: 40px 0 48px;
+}
+
+.section-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.section-head h2 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 22px;
+  letter-spacing: -0.01em;
+}
+
+.count {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--ink-soft);
+}
+
+.episode-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--line);
+}
+
+.episode { border-bottom: 1px solid var(--line); }
+
+.episode-btn {
+  width: 100%;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 4px;
+  border: 0;
+  background: transparent;
+  text-align: left;
+}
+
+.episode-btn:hover .episode-title { color: var(--accent); }
+
+.episode-date {
+  width: 48px;
+  height: 52px;
+  display: grid;
+  place-content: center;
+  text-align: center;
+  border-radius: var(--radius-sm);
+  background: var(--surface-2);
+  line-height: 1;
+}
+
+.episode-date .day {
+  font-family: var(--font-display);
+  font-size: 20px;
+}
+
+.episode-date .month {
+  margin-top: 3px;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+
+.episode-info {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+.episode-title {
+  font-weight: 600;
+  transition: color 0.12s ease;
+}
+
+.episode-sub {
+  font-size: 13px;
+  color: var(--ink-soft);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.episode-duration {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--ink-soft);
+}
+
+/* The episode currently loaded in the player */
+.episode.is-current .episode-date {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+
+.episode.is-current .episode-date .month { color: inherit; }
+
+.empty,
+.error {
+  padding: 20px 4px;
+  color: var(--ink-soft);
+}
+
+.error { color: var(--riley); }
+
+/* ---------- Footer ---------- */
+
+.site-footer {
+  border-top: 1px solid var(--line);
+  padding: 18px 0 28px;
+  font-size: 13px;
+  color: var(--ink-soft);
+}
+
+.site-footer p { margin: 0; }
+
+/* ---------- Small screens ---------- */
+
+@media (max-width: 480px) {
+  .latest { padding: 20px 16px 16px; }
+  .player-row { gap: 14px; }
+  .speed-btn { padding: 4px 9px; }
+}
+
+/* Respect reduced-motion settings */
+@media (prefers-reduced-motion: reduce) {
+  .live-dot { animation: none; }
+  * { transition: none !important; }
+}
+.transcript-body { position: relative; }
+
+.line {
+  padding: 6px 8px;
+  margin: 0 -8px 4px;          /* same text position as before, room for the highlight */
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, opacity 0.2s ease;
+}
+
+.line:hover { background: var(--surface-2); }
+
+/* Dim everything except the line being spoken */
+.transcript-body:has(.is-speaking) .line { opacity: 0.55; }
+
+.line.is-speaking {
+  opacity: 1 !important;
+  background: var(--surface-2);
+  box-shadow: inset 3px 0 0 var(--accent);   /* orange bar on the left */
+}
+
+/* In-progress bar under the summary. JS sets --pct on the <li>. */
+.episode-progress {
+  display: block;
+  height: 3px;
+  margin-top: 6px;
+  border-radius: 999px;
+  background: var(--line);
+  overflow: hidden;
+}
+
+.episode-progress-fill {
+  display: block;
+  height: 100%;
+  width: var(--pct, 0%);
+  background: var(--accent);
+}
+
+.episode:not(.is-started) .episode-progress { display: none; }
+
+/* Played: dim the text, add a tick badge on the date block */
+.episode.is-played .episode-title,
+.episode.is-played .episode-sub { opacity: 0.55; }
+
+.episode.is-played .episode-date { position: relative; }
+
+.episode.is-played .episode-date::after {
+  content: "✓";
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  width: 18px;
+  height: 18px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--gum);
+  color: var(--surface);
+  font-size: 11px;
+  font-weight: 700;
+}

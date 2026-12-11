@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AU Daily</title>
+  <meta name="description" content="A daily news podcast for the walk to work: Australian news, tech and games.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="./">
+        <span class="logo-mark" aria-hidden="true">AU</span>
+        <span class="logo-text">Daily</span>
+      </a>
+      <p class="tagline">News, tech and games for the walk to work.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+
+    <!-- LATEST EPISODE: your JS fills this from episodes.json -->
+    <section class="latest" id="latest" aria-labelledby="latest-title">
+      <p class="eyebrow">
+        <span class="live-dot" aria-hidden="true"></span>
+        Latest episode
+      </p>
+
+      <h1 class="latest-title" id="latest-title">Friday 11 December</h1>
+      <p class="latest-meta">
+        <span id="latest-date">2026-12-11</span>
+        <span class="sep" aria-hidden="true">·</span>
+        <span id="latest-duration">27 min</span>
+      </p>
+
+      <ul class="headlines" id="latest-headlines">
+        <li>Cyber attack wave: Woolworths online still down, ASD warns on .NET bug</li>
+        <li>Mid-year budget update and the RBA on hold at 4.85%</li>
+        <li>Almost 4,000 older Australians stuck in hospital</li>
+        <li>AI finds cracks in encryption</li>
+        <li>The Game Awards, GTA 6 sales, Sony discs, Steam Next Fest</li>
+      </ul>
+
+      <!-- PLAYER: the <audio> has no controls; your buttons drive it -->
+      <div class="player" id="player" data-state="paused">
+        <audio id="audio" preload="metadata" src="episodes/2026-12-11.mp3"></audio>
+
+        <div class="player-row">
+          <button class="btn-icon" id="skip-back" type="button" aria-label="Back 15 seconds">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5V1L7 6l5 5V7a6 6 0 1 1-6 6H4a8 8 0 1 0 8-8z"/></svg>
+            <span class="skip-label">15</span>
+          </button>
+
+          <button class="btn-play" id="play-btn" type="button" aria-label="Play">
+            <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+            <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>
+          </button>
+
+          <button class="btn-icon" id="skip-fwd" type="button" aria-label="Forward 30 seconds">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5V1l5 5-5 5V7a6 6 0 1 0 6 6h2a8 8 0 1 1-8-8z"/></svg>
+            <span class="skip-label">30</span>
+          </button>
+        </div>
+
+        <div class="seek-row">
+          <span class="time" id="time-current">0:00</span>
+          <input class="seek" id="seek" type="range" min="0" max="100" value="0" step="0.1" aria-label="Seek">
+          <span class="time" id="time-total">0:00</span>
+        </div>
+
+        <div class="speed" role="group" aria-label="Playback speed">
+          <button class="speed-btn is-active" type="button" data-speed="1">1×</button>
+          <button class="speed-btn" type="button" data-speed="1.25">1.25×</button>
+          <button class="speed-btn" type="button" data-speed="1.5">1.5×</button>
+          <button class="speed-btn" type="button" data-speed="2">2×</button>
+        </div>
+      </div>
+
+      <details class="transcript" id="transcript">
+        <summary>Read the script</summary>
+        <div class="transcript-body" id="transcript-body">
+          <p class="line"><span class="speaker speaker-sam">Sam</span> G'day and welcome to AU Daily…</p>
+          <p class="line"><span class="speaker speaker-riley">Riley</span> And I'm Riley…</p>
+        </div>
+      </details>
+    </section>
+
+    <!-- ARCHIVE: your JS renders one item per episode using the template below -->
+    <section class="archive" aria-labelledby="archive-title">
+      <div class="section-head">
+        <h2 id="archive-title">Past episodes</h2>
+        <span class="count" id="episode-count">1 episode</span>
+      </div>
+
+      <ol class="episode-list" id="episode-list">
+        <!-- Example of what a rendered item looks like. Your JS clears this and builds the real list. -->
+        <li class="episode is-current">
+          <button class="episode-btn" type="button" data-date="2026-12-11">
+            <span class="episode-date">
+              <span class="day">11</span>
+              <span class="month">Dec</span>
+            </span>
+            <span class="episode-info">
+              <span class="episode-title">Friday 11 December</span>
+              <span class="episode-sub">Cyber attack wave, mid-year budget, The Game Awards</span>
+            </span>
+            <span class="episode-duration">27 min</span>
+          </button>
+        </li>
+      </ol>
+
+      <template id="episode-template">
+        <li class="episode">
+          <button class="episode-btn" type="button" data-date="">
+            <span class="episode-date">
+              <span class="day"></span>
+              <span class="month"></span>
+            </span>
+            <span class="episode-info">
+            <span class="episode-info">
+              <span class="episode-title"></span>
+              <span class="episode-sub"></span>
+              <span class="episode-progress"><span class="episode-progress-fill"></span></span>
+            </span>
+            </span>
+            <span class="episode-duration"></span>
+          </button>
+        </li>
+      </template>
+
+      <p class="empty" id="empty-state" hidden>No episodes yet. Check back on a weekday morning.</p>
+      <p class="error" id="error-state" hidden>Couldn't load episodes. Try refreshing.</p>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Made by Ivan. Hosts Sam and Riley are AI voices; the news is real and sourced. New episodes every weekday morning.</p>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
