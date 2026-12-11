@@ -28,5 +28,24 @@
       "Canva launches Cora, Microsoft warns AI is slipping out of control",
       "Stage Tour, Layton and Attack on Titan 3 out, Game Awards preview"
     ]
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Spotify Wrapped | Harry Potter on HBO | Cliff Booth",
+    "summary": "Pop Culture Thursday: a Victoria Cross for David Hore, David Jones store closures and the economy, then Spotify Wrapped, Harry Styles at Marvel Stadium, the Cliff Booth film, HBO's Harry Potter series and The Apothecary Diaries movie.",
+    "durationSeconds": 1487,
+    "audio": "https://audio.audaily.site/2026-12-03.mp3",
+    "script": "episodes/2026-12-03.txt",
+    "headlines": [
+      "David Hore awarded the Victoria Cross for Australia",
+      "David Jones begins closing stores from 19 December",
+      "Unemployment up to 4.9%; RBA meets Tuesday",
+      "Warren Buffett dies aged 96",
+      "Drake tops Spotify Wrapped in Australia; Tame Impala top local act",
+      "Harry Styles plays four shows at Marvel Stadium",
+      "The Further Mis-Adventures of Cliff Booth hits Netflix 23 December",
+      "HBO's Harry Potter premieres Christmas Day, 7pm AEDT",
+      "Apothecary Diaries film opens in Japan 11 December"
+    ]
   }
 ]
