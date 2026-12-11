@@ -28,17 +28,5 @@
       "Canva launches Cora, Microsoft warns AI is slipping out of control",
       "Stage Tour, Layton and Attack on Titan 3 out, Game Awards preview"
     ]
-  },
-  {
-    "date": "2000-01-01",
-    "title": "TEST episode (safe to delete)",
-    "summary": "Pipeline test, ignore",
-    "durationSeconds": 10,
-    "audio": "https://audio.audaily.site/2000-01-01.mp3",
-    "script": "episodes/2000-01-01.txt",
-    "headlines": [
-      "Test episode for the inbox branch pipeline",
-      "Safe to delete"
-    ]
   }
 ]
