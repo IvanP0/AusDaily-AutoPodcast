@@ -12,6 +12,10 @@ import { play, seekTo } from "./player.js";
 const { audio, transcript, transcriptBody, followToggle } = dom;
 
 const PAUSE_WEIGHT = 2;   // extra "characters" per line for the gap between speakers
+const CUE_WEIGHT = 12;    // a [laughing] or [sighs] cue takes about this long to perform
+
+// Delivery cues like "[sighs]" or "[deadpan]" are for the voices, not the reader
+const CUE_RE = /\[[^\]]*\]\s*/g;
 const FOLLOW_KEY = "audaily:follow";
 
 let transcriptFor = null;   // date of the episode whose script is showing
@@ -50,7 +54,8 @@ function renderLines(text) {
     let totalWeight = 0;
 
     for (const raw of text.split("\n")) {
-        const line = raw.trim();
+        const cues = (raw.match(CUE_RE) || []).length;
+        const line = raw.replace(CUE_RE, "").trim();
         if (!line) continue;
 
         const match = line.match(/^(Sam|Riley|Caller):\s*(.*)$/);
@@ -69,7 +74,8 @@ function renderLines(text) {
             p.textContent = line;
         }
 
-        const weight = said.length + PAUSE_WEIGHT;   // spoken words only, not the "Sam:" label
+        // spoken words only (not the "Sam:" label), plus time for any laughs or sighs
+        const weight = said.length + PAUSE_WEIGHT + cues * CUE_WEIGHT;
         built.push({ el: p, weight });
         totalWeight += weight;
         transcriptBody.append(p);
