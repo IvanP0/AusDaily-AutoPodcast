@@ -44,6 +44,20 @@ jobs:
             test -s "inbox/incoming/$f" || { echo "Missing incoming/$f"; exit 1; }
           done
 
+      - name: Make sure no secrets leaked into the episode
+        working-directory: inbox
+        run: |
+          # API keys and tokens that must never be published: Google (AIza / AQ.),
+          # GitHub, AWS, private keys. -a also scans inside the MP3's metadata.
+          PATTERN='AIza[0-9A-Za-z_-]{35}|AQ\.[A-Za-z0-9_-]{30,}|gh[pousr]_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16}|-----BEGIN [A-Z ]*PRIVATE KEY'
+          LEAKED=$(grep -a -l -E "$PATTERN" incoming/* || true)
+          if [ -n "$LEAKED" ]; then
+            echo "::error::Possible secret found in: $LEAKED. Not publishing, deleting $BRANCH."
+            git push origin --delete "$BRANCH" || true
+            exit 1
+          fi
+          echo "No secrets found."
+
       - name: Check out main
         uses: actions/checkout@v4
         with:
