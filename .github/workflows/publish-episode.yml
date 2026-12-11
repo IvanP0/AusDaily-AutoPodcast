@@ -57,7 +57,17 @@ jobs:
           AWS_DEFAULT_REGION: auto
           AWS_REQUEST_CHECKSUM_CALCULATION: when_required   # newer AWS CLIs send checksum headers R2 can reject
           R2_ENDPOINT: https://${{ secrets.R2_ACCOUNT_ID }}.r2.cloudflarestorage.com
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
         run: |
+          # The account ID must be the bare 32-character hex ID, not a URL or hostname.
+          # Print only its shape, never the value.
+          if [[ ! "$R2_ACCOUNT_ID" =~ ^[0-9a-f]{32}$ ]]; then
+            echo "R2_ACCOUNT_ID looks wrong: ${#R2_ACCOUNT_ID} chars, expected 32 lowercase hex."
+            [[ "$R2_ACCOUNT_ID" == *://* ]] && echo "It contains '://' (a URL was pasted)."
+            [[ "$R2_ACCOUNT_ID" == *.* ]] && echo "It contains a dot (a hostname was pasted)."
+            [[ "$R2_ACCOUNT_ID" =~ [[:space:]] ]] && echo "It contains whitespace or a newline."
+            exit 1
+          fi
           aws s3 cp "inbox/incoming/$DATE.mp3" "s3://$BUCKET/$DATE.mp3" \
             --endpoint-url "$R2_ENDPOINT" \
             --content-type audio/mpeg \
