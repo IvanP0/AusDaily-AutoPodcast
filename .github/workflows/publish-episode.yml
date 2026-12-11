@@ -96,6 +96,10 @@ jobs:
               "script": f"episodes/{date}.txt",
               "headlines": list(new["headlines"]),
           }
+          # Optional: the game covered in Monday's Retro Review (plain text)
+          retro = new.get("retro")
+          if isinstance(retro, str) and retro.strip():
+              entry["retro"] = retro.strip()[:120]
           try:
               episodes = json.load(open("episodes.json"))
           except FileNotFoundError:
