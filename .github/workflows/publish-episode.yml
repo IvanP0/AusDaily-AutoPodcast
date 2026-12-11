@@ -68,6 +68,11 @@ jobs:
             [[ "$R2_ACCOUNT_ID" =~ [[:space:]] ]] && echo "It contains whitespace or a newline."
             exit 1
           fi
+          # Path-style URLs (endpoint/bucket/key): R2's certificate does not cover
+          # bucket.<account>.r2.cloudflarestorage.com, so virtual-hosted style fails TLS.
+          # The classic transfer client honours this setting; the CRT client may not.
+          aws configure set default.s3.addressing_style path
+          aws configure set default.s3.preferred_transfer_client classic
           aws s3 cp "inbox/incoming/$DATE.mp3" "s3://$BUCKET/$DATE.mp3" \
             --endpoint-url "$R2_ENDPOINT" \
             --content-type audio/mpeg \
