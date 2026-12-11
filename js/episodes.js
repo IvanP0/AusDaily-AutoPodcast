@@ -1,17 +1,21 @@
 // STEPS 5–8 — Episodes: load episodes.json, show the current one,
 // render the archive list, and switch episodes from the list.
+//
+// Whenever a different episode is shown, this fires EPISODE_CHANGE on document
+// (see state.js) so the mini player, lock-screen controls and share link can update.
 
 import { dom } from "./dom.js";
-import { state } from "./state.js";
+import { state, EPISODE_CHANGE } from "./state.js";
 import { formatDate, formatMinutes, parseDate } from "./format.js";
+import { themeFor } from "./themes.js";
 import { loadAudio, play } from "./player.js";
 import { loadTranscript } from "./transcript.js";
 import { readProgress, paintProgress, pruneProgress,
          saveProgress, restorePosition } from "./progress.js";
 
-const { emptyState, errorState, latest, latestTitle, latestDate,
-        latestDuration, latestHeadlines, episodeList, episodeTemplate,
-        episodeCount, transcript } = dom;
+const { emptyState, errorState, latest, latestEyebrow, eyebrowText,
+        latestTitle, latestDate, latestDuration, latestBadges, latestHeadlines,
+        episodeList, episodeTemplate, episodeCount, transcript } = dom;
 
 // ---------------------------------------------------------------
 // STEP 5 — Load episodes.json
@@ -30,7 +34,8 @@ export async function loadEpisodes() {
             return;
         }
 
-        showEpisode(state.episodes[0]);
+        // A shared link like audaily.site/#2026-12-10 opens that episode
+        showEpisode(episodeFromHash() ?? state.episodes[0]);
         renderList();
         restorePosition();
     } catch (err) {
@@ -39,15 +44,27 @@ export async function loadEpisodes() {
     }
 }
 
+// "#2026-12-10" -> that episode, or null
+function episodeFromHash() {
+    const date = decodeURIComponent(location.hash.slice(1));
+    return state.episodes.find((e) => e.date === date) ?? null;
+}
+
 // ---------------------------------------------------------------
 // STEP 6 — Show one episode in the player card
 
 function showEpisode(ep) {
     state.currentEpisode = ep;
+    const isLatest = ep === state.episodes[0];
+
+    eyebrowText.textContent = isLatest ? "Latest episode" : "From the archive";
+    latestEyebrow.classList.toggle("is-archive", !isLatest);
 
     latestTitle.textContent = ep.title;
     latestDate.textContent = formatDate(ep.date);
     latestDuration.textContent = formatMinutes(ep.durationSeconds);
+
+    renderBadges(ep);
 
     latestHeadlines.replaceChildren();          // jQuery: .empty()
     for (const headline of ep.headlines) {
@@ -58,6 +75,26 @@ function showEpisode(ep) {
 
     loadAudio(ep.audio);
     if (transcript.open) loadTranscript();
+
+    document.dispatchEvent(new CustomEvent(EPISODE_CHANGE, { detail: ep }));
+}
+
+// "Pop Culture Thursday", "Retro Review: Crash Bandicoot (1996)"
+function renderBadges(ep) {
+    latestBadges.replaceChildren();
+
+    const theme = themeFor(ep);
+    if (theme) latestBadges.append(badge(theme));
+    if (ep.retro) latestBadges.append(badge(`Retro Review: ${ep.retro}`, "badge-retro"));
+
+    latestBadges.hidden = latestBadges.children.length === 0;
+}
+
+function badge(text, extraClass) {
+    const span = document.createElement("span");
+    span.className = extraClass ? `badge ${extraClass}` : "badge";
+    span.textContent = text;
+    return span;
 }
 
 // ---------------------------------------------------------------
@@ -74,11 +111,20 @@ function renderList() {
         item.querySelector(".day").textContent = d.getDate();   // 11
         item.querySelector(".month").textContent =
             d.toLocaleDateString("en-AU", { month: "short" });  // "Dec"
+        item.querySelector(".episode-theme").textContent = themeFor(ep) ?? "";
         item.querySelector(".episode-title").textContent = ep.title;
         item.querySelector(".episode-sub").textContent = ep.summary;
         item.querySelector(".episode-duration").textContent =
             formatMinutes(ep.durationSeconds);
         item.querySelector(".episode-btn").dataset.date = ep.date;
+
+        // Shown on hover on desktop
+        const headlines = item.querySelector(".episode-headlines");
+        for (const h of ep.headlines) {
+            const span = document.createElement("span");
+            span.textContent = h;
+            headlines.append(span);
+        }
 
         const li = item.querySelector(".episode");
         if (ep.date === state.currentEpisode?.date) li.classList.add("is-current");
@@ -95,6 +141,18 @@ function renderList() {
 // ---------------------------------------------------------------
 // STEP 8 — Switch episodes
 
+function switchTo(ep, { autoplay }) {
+    if (ep === state.currentEpisode) {   // clicking the one already loaded just plays it
+        if (autoplay) play();
+        return;
+    }
+    saveProgress();     // remember where we were in the old one
+    showEpisode(ep);
+    restorePosition();
+    renderList();
+    if (autoplay) play();
+}
+
 episodeList.addEventListener("click", (event) => {
     const btn = event.target.closest(".episode-btn");
     if (!btn) return;
@@ -102,11 +160,12 @@ episodeList.addEventListener("click", (event) => {
     const ep = state.episodes.find((e) => e.date === btn.dataset.date);
     if (!ep) return;
 
-    saveProgress();     // remember where we were in the old one
-    showEpisode(ep);
-    restorePosition();
-    renderList();
-    play();
-
+    switchTo(ep, { autoplay: true });
     latest.scrollIntoView({ behavior: "smooth" });
+});
+
+// Someone edits the #date in the address bar, or uses back/forward
+window.addEventListener("hashchange", () => {
+    const ep = episodeFromHash();
+    if (ep) switchTo(ep, { autoplay: false });
 });

@@ -3,14 +3,16 @@
 // Loads the episode's script when the "Read the script" panel is open,
 // highlights the line being spoken, and jumps the audio when a line is clicked.
 // There are no timestamps, so each line's start is estimated from its length.
+// "Follow along" (remembered between visits) decides whether it auto-scrolls.
 
 import { dom } from "./dom.js";
 import { state } from "./state.js";
 import { play, seekTo } from "./player.js";
 
-const { audio, transcript, transcriptBody } = dom;
+const { audio, transcript, transcriptBody, followToggle } = dom;
 
 const PAUSE_WEIGHT = 2;   // extra "characters" per line for the gap between speakers
+const FOLLOW_KEY = "audaily:follow";
 
 let transcriptFor = null;   // date of the episode whose script is showing
 let transcriptLines = [];   // [{ el, start }] with start from 0 to 1
@@ -100,11 +102,26 @@ function syncTranscript() {
     current.el.classList.add("is-speaking");
     activeLine = current.el;
 
+    if (followToggle.checked) scrollToActive();
+}
+
+function scrollToActive() {
+    if (!activeLine) return;
     transcriptBody.scrollTo({
-        top: current.el.offsetTop - transcriptBody.clientHeight / 3,
+        top: activeLine.offsetTop - transcriptBody.clientHeight / 3,
         behavior: "smooth",
     });
 }
+
+// ---------------------------------------------------------------
+// Follow along on/off, remembered in localStorage
+
+try { followToggle.checked = localStorage.getItem(FOLLOW_KEY) !== "off"; } catch {}
+
+followToggle.addEventListener("change", () => {
+    try { localStorage.setItem(FOLLOW_KEY, followToggle.checked ? "on" : "off"); } catch {}
+    if (followToggle.checked) scrollToActive();   // jump back to where we are
+});
 
 transcript.addEventListener("toggle", () => {
     if (transcript.open) loadTranscript();

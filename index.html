@@ -29,9 +29,9 @@
 
     <!-- LATEST EPISODE: your JS fills this from episodes.json -->
     <section class="latest" id="latest" aria-labelledby="latest-title">
-      <p class="eyebrow">
+      <p class="eyebrow" id="latest-eyebrow">
         <span class="live-dot" aria-hidden="true"></span>
-        Latest episode
+        <span id="eyebrow-text">Latest episode</span>
       </p>
 
       <h1 class="latest-title" id="latest-title">Friday 11 December</h1>
@@ -39,7 +39,14 @@
         <span id="latest-date">2026-12-11</span>
         <span class="sep" aria-hidden="true">·</span>
         <span id="latest-duration">27 min</span>
+        <button class="share-btn" id="share-btn" type="button">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 16a3 3 0 0 0-2.4 1.2l-6.7-3.4a3 3 0 0 0 0-1.6l6.7-3.4A3 3 0 1 0 15 7c0 .3 0 .5.1.8L8.4 11.2a3 3 0 1 0 0 1.6l6.7 3.4c-.1.3-.1.5-.1.8a3 3 0 1 0 3-3z"/></svg>
+          Share
+        </button>
+        <span class="share-status" id="share-status" role="status" aria-live="polite"></span>
       </p>
+
+      <p class="badges" id="latest-badges" hidden></p>
 
       <ul class="headlines" id="latest-headlines">
         <li>Cyber attack wave: Woolworths online still down, ASD warns on .NET bug</li>
@@ -84,8 +91,16 @@
         </div>
       </div>
 
+      <p class="shortcut-hint" aria-hidden="true">
+        <kbd>Space</kbd> play/pause · <kbd>←</kbd> <kbd>→</kbd> skip · <kbd>1</kbd>–<kbd>4</kbd> speed
+      </p>
+
       <details class="transcript" id="transcript">
         <summary>Read the script</summary>
+        <label class="follow">
+          <input type="checkbox" id="follow-toggle" checked>
+          Follow along
+        </label>
         <div class="transcript-body" id="transcript-body">
           <p class="line"><span class="speaker speaker-sam">Sam</span> G'day and welcome to AU Daily…</p>
           <p class="line"><span class="speaker speaker-riley">Riley</span> And I'm Riley…</p>
@@ -93,6 +108,7 @@
       </details>
     </section>
 
+    <aside class="sidebar">
     <!-- ARCHIVE: your JS renders one item per episode using the template below -->
     <section class="archive" aria-labelledby="archive-title">
       <div class="section-head">
@@ -125,11 +141,11 @@
               <span class="month"></span>
             </span>
             <span class="episode-info">
-            <span class="episode-info">
+              <span class="episode-theme"></span>
               <span class="episode-title"></span>
               <span class="episode-sub"></span>
+              <span class="episode-headlines"></span>
               <span class="episode-progress"><span class="episode-progress-fill"></span></span>
-            </span>
             </span>
             <span class="episode-duration"></span>
           </button>
@@ -140,7 +156,28 @@
       <p class="error" id="error-state" hidden>Couldn't load episodes. Try refreshing.</p>
     </section>
 
+    <!-- WEEKLY SCHEDULE: js/week.js fills the list from js/themes.js -->
+    <section class="week" aria-labelledby="week-title">
+      <h2 class="week-title" id="week-title">This week on AU Daily</h2>
+      <ol class="week-list" id="week-list"></ol>
+      <p class="week-note" id="week-note">New episodes every weekday morning.</p>
+    </section>
+    </aside>
+
   </main>
+
+  <!-- MINI PLAYER: js/mini-player.js shows this when the main player is off screen -->
+  <div class="mini-player" id="mini-player" data-state="paused" hidden>
+    <button class="mini-play" id="mini-play" type="button" aria-label="Play">
+      <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+      <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>
+    </button>
+    <button class="mini-info" id="mini-info" type="button" aria-label="Back to the player">
+      <span class="mini-title" id="mini-title"></span>
+      <span class="mini-time" id="mini-time">0:00</span>
+    </button>
+    <span class="mini-progress" aria-hidden="true"><span class="mini-progress-fill" id="mini-progress-fill"></span></span>
+  </div>
 
   <footer class="site-footer">
     <div class="wrap">

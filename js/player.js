@@ -19,6 +19,11 @@ export function play() {
     audio.play().catch((err) => console.error("Couldn't play:", err));
 }
 
+export function togglePlay() {
+    if (audio.paused) play();
+    else audio.pause();
+}
+
 // Jump to a time in seconds, dropping any seek still waiting to apply
 export function seekTo(seconds) {
     cancelPendingSeek();
@@ -41,20 +46,21 @@ export function loadAudio(src) {
 // ---------------------------------------------------------------
 // STEP 1 — Play / pause
 
-playBtn.addEventListener("click", () => {
-    if (audio.paused) play();
-    else audio.pause();
-});
+playBtn.addEventListener("click", togglePlay);
 
 audio.addEventListener("play", () => {
     player.dataset.state = "playing";
     playBtn.setAttribute("aria-label", "Pause");
 });
 
-audio.addEventListener("pause", () => {
+function showPaused() {
     player.dataset.state = "paused";
     playBtn.setAttribute("aria-label", "Play");
-});
+}
+
+audio.addEventListener("pause", showPaused);
+// Loading a new episode's audio stops playback without a "pause" event
+audio.addEventListener("emptied", showPaused);
 
 // ---------------------------------------------------------------
 // STEP 2 — Time display
@@ -121,7 +127,7 @@ seek.addEventListener("change", () => {
 // ---------------------------------------------------------------
 // STEP 4 — Skip buttons and speed
 
-function skipBy(delta) {
+export function skipBy(delta) {
     if (seekTimer !== null) commitSeek();   // apply a half-finished drag first
     seekTo(audio.currentTime + delta);
 }
@@ -129,14 +135,17 @@ function skipBy(delta) {
 skipBack.addEventListener("click", () => skipBy(-15));
 skipFwd.addEventListener("click", () => skipBy(30));
 
-speedGroup.addEventListener("click", (event) => {
-    const btn = event.target.closest(".speed-btn");
-    if (!btn) return;
-
+// Set the speed from one of the speed buttons (also used by keyboard shortcuts)
+export function setSpeed(btn) {
     const rate = Number(btn.dataset.speed);   // data-speed="1.25" -> 1.25
     audio.playbackRate = rate;
     audio.defaultPlaybackRate = rate;         // keeps the speed when a new episode loads
 
     speedGroup.querySelector(".is-active")?.classList.remove("is-active");
     btn.classList.add("is-active");
+}
+
+speedGroup.addEventListener("click", (event) => {
+    const btn = event.target.closest(".speed-btn");
+    if (btn) setSpeed(btn);
 });

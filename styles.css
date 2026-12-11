@@ -622,3 +622,391 @@ button {
   font-size: 11px;
   font-weight: 700;
 }
+/* =========================================================
+   Additions: badges, share, follow toggle, row headlines,
+   weekly schedule, mini player, shortcut hint, desktop layout
+   ========================================================= */
+
+/* ---------- Theme badges ---------- */
+
+.badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 12px 0 0;
+}
+
+.badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  background: var(--surface-2);
+  color: var(--ink);
+}
+
+.badge-retro {
+  background: var(--gum);
+  color: var(--surface);
+}
+
+.episode-theme {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--gum);
+}
+
+.episode-theme:empty { display: none; }
+
+/* ---------- Share ---------- */
+
+.latest-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 8px;
+}
+
+.share-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-left: 6px;
+  padding: 2px 10px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: transparent;
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink-soft);
+}
+
+.share-btn:hover { color: var(--ink); border-color: var(--ink-soft); }
+
+.share-btn svg { width: 13px; height: 13px; fill: currentColor; }
+
+.share-status {
+  font-family: var(--font-body);
+  font-size: 12px;
+  color: var(--gum);
+}
+
+/* ---------- Transcript: follow-along toggle ---------- */
+
+.follow {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin: 10px 0 0;
+  font-size: 13px;
+  color: var(--ink-soft);
+  cursor: pointer;
+}
+
+.follow input { accent-color: var(--accent); margin: 0; }
+
+/* ---------- Archive rows: headlines on hover (desktop) ---------- */
+
+.episode-headlines { display: none; }
+
+.episode-headlines span {
+  display: block;
+  font-size: 13px;
+  color: var(--ink-soft);
+}
+
+.episode-headlines span::before { content: "· "; }
+
+@media (hover: hover) and (min-width: 1024px) {
+  .episode-btn:hover .episode-headlines,
+  .episode-btn:focus-visible .episode-headlines {
+    display: grid;
+    gap: 2px;
+    margin-top: 4px;
+  }
+}
+
+/* ---------- Weekly schedule card ---------- */
+
+.week {
+  margin: 0 0 48px;
+  padding: 18px 18px 14px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.week-title {
+  margin: 0 0 10px;
+  font-family: var(--font-display);
+  font-size: 16px;
+  letter-spacing: -0.01em;
+}
+
+.week-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 2px;
+}
+
+.week-list li {
+  display: grid;
+  grid-template-columns: 44px 1fr;
+  align-items: baseline;
+  padding: 6px 8px;
+  margin: 0 -8px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.week-day {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--ink-soft);
+}
+
+.week-list li.is-today {
+  background: var(--surface-2);
+  box-shadow: inset 3px 0 0 var(--accent);
+  font-weight: 600;
+}
+
+.week-detail {
+  display: block;
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--ink-soft);
+}
+
+.week-list li.is-today .week-day { color: var(--accent); }
+
+.week-note {
+  margin: 10px 0 0;
+  font-size: 12px;
+  color: var(--ink-soft);
+}
+
+/* ---------- Mini player ---------- */
+
+.mini-player {
+  position: fixed;
+  left: 50%;
+  bottom: 14px;
+  z-index: 10;
+  width: min(560px, calc(100% - 24px));
+  transform: translateX(-50%);
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 12px;
+  padding: 8px 14px 12px 8px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  animation: mini-in 0.18s ease-out;
+}
+
+@keyframes mini-in {
+  from { opacity: 0; transform: translate(-50%, 12px); }
+  to   { opacity: 1; transform: translate(-50%, 0); }
+}
+
+.mini-play {
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--accent-ink);
+  display: grid;
+  place-items: center;
+}
+
+.mini-play svg { width: 22px; height: 22px; fill: currentColor; }
+
+.mini-player .icon-pause { display: none; }
+.mini-player[data-state="playing"] .icon-play { display: none; }
+.mini-player[data-state="playing"] .icon-pause { display: block; }
+
+.mini-info {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  text-align: left;
+}
+
+.mini-title {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.mini-time {
+  flex-shrink: 0;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--ink-soft);
+}
+
+.mini-progress {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 3px;
+  background: var(--line);
+}
+
+.mini-progress-fill {
+  display: block;
+  height: 100%;
+  width: var(--pct, 0%);
+  background: var(--accent);
+}
+
+/* Leave room so the mini player never covers the footer text */
+body:has(.mini-player:not([hidden])) .site-footer { padding-bottom: 96px; }
+
+/* ---------- Shortcut hint (desktop with a keyboard only) ---------- */
+
+.shortcut-hint { display: none; }
+
+kbd {
+  display: inline-block;
+  min-width: 1.6em;
+  padding: 0 5px;
+  border: 1px solid var(--line);
+  border-bottom-width: 2px;
+  border-radius: 5px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  text-align: center;
+  color: var(--ink);
+  background: var(--surface);
+}
+
+/* ---------- Desktop: two columns ----------
+   Phones and tablets keep the single-column layout above.
+   From 1024px wide: the episode card (player, headlines, script) on the left,
+   past episodes and the weekly schedule as a sidebar on the right. */
+
+@media (min-width: 1024px) {
+  .wrap {
+    max-width: 1200px;
+    padding: 0 40px;
+  }
+
+  .header-inner {
+    align-items: center;
+    padding-top: 22px;
+    padding-bottom: 18px;
+  }
+
+  main.wrap {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 360px;
+    gap: 40px;
+    align-items: start;
+    padding-top: 32px;
+    padding-bottom: 56px;
+  }
+
+  .latest {
+    margin-top: 0;
+    padding: 32px 36px 28px;
+  }
+
+  .latest-title { font-size: clamp(38px, 3.3vw, 50px); }
+
+  .headlines { gap: 10px; }
+  .headlines li { font-size: 16px; }
+
+  /* Player: big controls on the left, seek bar and speed stacked on the right */
+  .player {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    grid-template-areas:
+      "controls seek"
+      "controls speed";
+    align-items: center;
+    column-gap: 28px;
+    row-gap: 8px;
+    margin-top: 26px;
+    padding: 18px 24px;
+  }
+
+  .player-row { grid-area: controls; gap: 10px; }
+  .seek-row { grid-area: seek; margin-top: 0; min-width: 0; }
+  .seek { min-width: 0; }
+  .speed { grid-area: speed; margin-top: 0; justify-content: flex-end; }
+
+  .btn-play { width: 64px; height: 64px; }
+  .btn-play svg { width: 30px; height: 30px; }
+
+  /* More room for the script on a big screen */
+  .transcript-body { max-height: 560px; }
+
+  /* Sidebar: past episodes + schedule stay in view while you scroll */
+  .sidebar {
+    position: sticky;
+    top: 24px;
+    max-height: calc(100vh - 48px);
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .archive {
+    margin: 0;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .archive .episode-list {
+    overflow-y: auto;
+    min-height: 0;
+  }
+
+  .week { margin: 0; flex-shrink: 0; }
+
+  .episode-btn {
+    padding: 12px 6px;
+    border-radius: var(--radius-sm);
+  }
+
+  .episode-btn:hover { background: var(--surface); }
+}
+
+@media (min-width: 1024px) and (hover: hover) {
+  .shortcut-hint {
+    display: block;
+    margin: 10px 0 0;
+    font-size: 12px;
+    color: var(--ink-soft);
+    text-align: right;
+  }
+}
+
+/* Very wide screens: a bit more space for the sidebar */
+@media (min-width: 1400px) {
+  main.wrap { grid-template-columns: minmax(0, 1fr) 400px; gap: 56px; }
+}
+
+/* Archive episode in the card: no pulsing "live" dot */
+.eyebrow.is-archive .live-dot { display: none; }
