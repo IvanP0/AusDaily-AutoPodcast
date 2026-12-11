@@ -15,6 +15,21 @@
     ]
   },
   {
+    "date": "2026-12-10",
+    "title": "Thursday 10 December",
+    "summary": "Cyber attacks, rates on hold, Stage Tour",
+    "durationSeconds": 1577,
+    "audio": "https://audio.audaily.site/2026-12-10.mp3",
+    "script": "episodes/2026-12-10.txt",
+    "headlines": [
+      "Woolworths and Australia Post hit by cyber attacks",
+      "RBA holds the cash rate at 4.85%, mid-year budget due Friday",
+      "Under-16 social media ban turns one as TikTok is fined",
+      "Canva launches Cora, Microsoft warns AI is slipping out of control",
+      "Stage Tour, Layton and Attack on Titan 3 out, Game Awards preview"
+    ]
+  },
+  {
     "date": "2000-01-01",
     "title": "TEST episode (safe to delete)",
     "summary": "Pipeline test, ignore",

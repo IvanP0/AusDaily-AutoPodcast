@@ -1,0 +1,213 @@
+Sam: Good morning and welcome to AU Daily, it's Thursday the tenth of December. I'm Sam.
+Riley: And I'm Riley. Sam, before we start, how are you feeling today?
+Sam: Riley, I'm feeling like a man who has been personally hacked by at least three Australian companies this week.
+Riley: That's not a feeling, that's just a statistic now.
+Sam: It's a lifestyle. I've reset my passwords so many times my password manager sent me a sympathy card.
+Riley: Right, quick rundown. Cyber attacks on Woolworths and Australia Post, and the government calling an emergency meeting with the supermarkets. The Reserve Bank holding rates at their highest level since 2008. Labor's polling troubles. The under-sixteen social media ban turns one today. Then in tech, Canva's new AI assistant, Microsoft warning that AI is slipping out of our control, and Kodak bringing back microfilm.
+Sam: Microfilm! The future is the past, Riley.
+Riley: And then the big one. Games. Stage Tour, the new Professor Layton, Attack on Titan 3, GTA 6 sales, and The Game Awards, which happen tomorrow morning our time.
+Sam: I have predictions. I have very confident predictions.
+Riley: You have confident predictions about everything.
+Sam: That's because I'm an expert on everything. I did a short course.
+Riley: A short course in what?
+Sam: In being an expert. It was very short.
+Riley: Okay. Let's get into it.
+Sam: Australian news. And we have to start with the cyber attacks, because this has been a rough week.
+Riley: Very rough. So let's go through it. Woolworths first. Last Friday, the fourth of December, Woolworths revealed that criminals had got into its Everyday Rewards platform and accessed the details of around fourteen million customers.
+Sam: Fourteen million. That's more than half the country. That's basically everyone who has ever scanned a card to get ten cents off a sad cucumber.
+Riley: And then it got worse. Woolworths found what it called a further cyber security incident, and it shut down online shopping. That's Woolworths Supermarkets in Australia and New Zealand, Big W, the Milkrun delivery app, and Everyday Rewards itself.
+Sam: So the website's down, the app's down, the rewards are down. But the shops are open?
+Riley: The shops are open. You can still walk in, put things in a trolley, and pay for them like it's the year two thousand. Woolworths says it's working with the Australian Signals Directorate, the National Office of Cyber Security, and outside cyber experts.
+Sam: And then Australia Post joined the party.
+Riley: Australia Post said on Tuesday that it detected a cyber attack on the fourth of December. Same day as the Woolworths breach, by the way. The data of around five million customers was accessed. That's names, addresses and email addresses. And also data on three hundred and thirty five thousand current and former staff, which reportedly includes salary details.
+Sam: Ooh, the staff one hurts. Customers lose their address, fine, it's on every parcel anyway. But staff salaries? That's the kind of thing you don't even tell your mum.
+Riley: Australia Post says no banking, card or identity document details were included, and the CEO said no ransom demand has been made. The company says the incident has been contained and deliveries aren't affected.
+Sam: Which is important, because it's December, and if my parcels stop I will personally become a cyber threat.
+Riley: So because all this happened at once, on Wednesday morning the Home Affairs and Cyber Security Minister, Tony Burke, held emergency talks with Woolworths, Coles, Aldi and Metcash. And then the government's National Security Committee met.
+Sam: An emergency meeting about groceries. This is the most Australian national security crisis possible.
+Riley: Burke's main message was, the stores are open, the shelves are stocked, the supply lines are open. Don't panic buy toilet paper.
+Sam: He didn't say the toilet paper bit.
+Riley: He didn't say the toilet paper bit. That's me. But he did say something pretty striking. He warned that cyber attacks that used to take two and a half years to put together can now take just thirty one minutes, because attackers have access to tools that were previously unheard of.
+Sam: Thirty one minutes. That's shorter than this podcast.
+Riley: That's shorter than this podcast. So by the time we sign off today, someone could have built a whole attack from scratch.
+Sam: Okay, new rule. The thirty one minute rule. Every time something takes longer than thirty one minutes, a hacker could've done a full heist in that time.
+Riley: My bus this morning took forty minutes.
+Sam: A hacker could've robbed a bank and been home for dinner, Riley.
+Riley: Burke also asked people not to take it out on Woolworths staff. His point was, the workers on the floor didn't cause this, and attacks like this are becoming more common.
+Sam: Yeah, fair. The person stacking the shelves did not personally leave the back door of the database open.
+Riley: Comment section time.
+Sam: Ooh, the comment section.
+Riley: So this one's real. Reporting on the Australia Post breach noted that a lot of people online were asking the same question, which is, who can we actually trust with our details now? Because it's been Qantas, it's been Woolworths, it's been Australia Post, and people are tired.
+Sam: And I've got an imagined comment, clearly made up: "I gave my details to Woolworths, Australia Post and Qantas. Basically my identity is now a group project."
+Riley: That's grim and accurate.
+Sam: What's the practical advice for someone listening on the walk to work?
+Riley: The usual. Watch for scam emails and texts pretending to be Australia Post or Woolworths, especially with parcel season. Don't click links about a missed delivery. Turn on two factor login where you can. And don't reuse passwords.
+Sam: Hang on, so I shouldn't use the same password for everything?
+Riley: Sam.
+Sam: I'm joking. Mostly. I'm going to go change some things after this.
+Riley: Okay. Money. The Reserve Bank met on Tuesday and kept the cash rate on hold at four point eight five per cent.
+Sam: Four point eight five. That's an eighteen year high, right?
+Riley: Yep. The shadow treasurer, Tim Wilson, pointed out it's the highest since two thousand and eight. The board decision was unanimous. So the hold is a bit of breathing room for mortgage holders, but nobody's calling it relief. There are reports that Treasury data shows fears of a jump in unemployment, and the Treasurer, Jim Chalmers, said the prospect of rising unemployment was one of the reasons a hold made sense.
+Sam: And when do people think rates actually come down?
+Riley: According to the reporting, the futures market was pricing in a rate cut around August next year.
+Sam: August. So that's, what, a whole winter of eating home brand two minute noodles.
+Riley: And speaking of Chalmers, the mid-year budget update is coming out on Friday. He's expected to show narrower deficits, but he's also been flagging savings, including public service efficiencies and infrastructure cuts and delays.
+Sam: Infrastructure cuts. Did he name anything?
+Riley: He hinted at cuts that could include Melbourne's Suburban Rail Loop.
+Sam: Oh. Oh, that's going to start a fight in Melbourne.
+Riley: We'll see on Friday what actually ends up in there. No point guessing.
+Sam: I will guess anyway, because I'm an expert.
+Riley: Please don't.
+Sam: Fine. Politics.
+Riley: Politics. So it's been a bad run for federal Labor in the polls. The Nightly reported this week that Labor's primary vote has dropped sharply and the Coalition has moved ahead, though Anthony Albanese is still narrowly the preferred prime minister.
+Sam: And at state level?
+Riley: A New South Wales survey reported by The Australian had Labor on thirty three per cent, One Nation on twenty seven, and the Coalition on twenty one. That One Nation number is a big one. And on the weekend, the Prime Minister went on the ABC's Insiders and said he'll lead Labor to the next federal election, which is due in May twenty twenty eight. He described his government as good and scandal-free.
+Sam: And the opposition loved that.
+Riley: The Liberals' Jane Hume disputed the scandal-free claim pretty much immediately, listing a few things they've been attacking the government over. And for context, all this comes a couple of weeks after the Victorian election, where Labor lost government after twelve years. Jess Wilson became premier, and the Greens are set to be the official opposition.
+Sam: Which is still a wild sentence to say out loud. The Greens. Official opposition.
+Riley: It's a first for the Greens in any state. Okay, we'll leave the politics there. Polls go up and down, and the next federal election is still a long way off.
+Sam: Very balanced of you.
+Riley: I'm extremely balanced. I did a short course.
+Sam: Hey. That's my bit.
+Riley: Next one. Australia's social media ban for under-sixteens turns one today.
+Sam: Happy birthday, social media ban. You're one. You can almost walk.
+Riley: And the report card is, let's say, mixed. Reuters summed it up as the ban turning one with little to show for it. Studies are finding that teenagers' use of these apps has barely changed.
+Sam: So the kids are still on TikTok.
+Riley: A lot of them are, yes. One study that followed more than four hundred teens found around eighty six per cent still accessed at least one restricted platform in the past week. eSafety's own evaluation found the share of under-sixteens holding an account did fall, from fifty two point four per cent to forty two point one. So, a modest drop.
+Sam: A modest drop. So one in ten kids went, okay, fine, I'll go outside.
+Riley: Kind of. And there's an enforcement angle now too. On Wednesday, eSafety announced that TikTok is being fined three hundred and sixty four thousand dollars for allegedly withholding documents in one of its investigations. It's the first ever penalty against a social media company under these rules.
+Sam: Three hundred and sixty four thousand dollars. For TikTok, isn't that like, a coffee?
+Riley: It's not nothing, but no, it's not going to bankrupt them.
+Sam: And the age checks? Because I heard the selfie age check thing is a bit easy to fool.
+Riley: One study mentioned in the reporting found only about a third of under-sixteens had been asked to do a selfie test, and about half of those passed when they shouldn't have.
+Sam: So half of them looked old enough. That's the most teenage thing I've ever heard. They've finally achieved their dream of looking older.
+Riley: Comment section. Real one. SBS spoke to a teenager who said the age check had judged them to be fifty three. They were fifteen.
+Sam: Fifty three! That's not a fail, that's a compliment to their life experience.
+Riley: And Britain is planning its own under-sixteen restrictions from May twenty twenty seven, so the rest of the world is still watching what happens here.
+Sam: The whole world is copying our homework. And our homework is a C minus.
+Riley: Okay. A few quick serious stories now.
+Sam: Yep.
+Riley: An Australian army veteran, Shane Hudson, who was working as head of security at a mine, was among eight people killed in an attack on Barrick's Reko Diq mining site in Pakistan. The Prime Minister spoke with Pakistan's Prime Minister about it. Queensland Premier David Crisafulli described his death as tremendously sad. Our thoughts are with his family and friends.
+Sam: Yeah. That's awful news. Thinking of them.
+Riley: In Sydney, the Australian Federal Police have charged a forty year old accountant with two foreign interference offences. Police allege he gathered information for China's Ministry of State Security about Hong Kong activists, religious leaders and Australian officials. Those are allegations, and the case is before the courts.
+Sam: And there's an anniversary coming up early next week.
+Riley: There is. Monday the fourteenth is one year since the Bondi Beach terrorist attack, where fifteen people were killed at a Hanukkah gathering. Leaders have been marking it this week, and there's been criticism that the Prime Minister met survivors by video call rather than in person. It's going to be a hard few days for a lot of people, especially in Sydney's Jewish community.
+Sam: Yeah. Look after each other.
+Riley: And one bit of good news from the health side. You might have seen earlier this week that a man from the New South Wales Mid North Coast was being tested for Ebola after returning from working in the Democratic Republic of the Congo.
+Sam: That was a scary headline.
+Riley: Very scary headline. But the test came back negative on Tuesday. He turned out to have malaria, which is still serious, and he's being treated at Westmead. Health authorities had said the risk to the community was very low the whole time.
+Sam: Good. Okay. Good outcome. Right, I need a palate cleanser.
+Riley: Tech news.
+Sam: Tech news! My favourite. Because this is where I'm the most expert.
+Riley: You say that about every section.
+Sam: And I'm right every time. What's first?
+Riley: An Aussie one. Canva, the Sydney design company, launched a new AI assistant called Cora on Tuesday.
+Sam: Cora. Sounds like a nice lady who runs a bakery.
+Riley: Cora replaces the old Canva AI. Canva says it's one assistant that can build whole projects for you. Presentations, documents, spreadsheets, websites, social posts, videos. You describe what you want, and it builds it, and everything stays editable.
+Sam: So I say, Cora, make me a birthday invite for the social media ban, and she just does it?
+Riley: In theory, yes. And the really interesting part is the money. Canva says Cora is more than ninety per cent cheaper to run than the assistant it launched back in April.
+Sam: Why was the April one so expensive?
+Riley: Because people used it heaps. Canva relaunched its AI in April, usage roughly tripled almost overnight, and the costs blew out. So they spent about eight months rebuilding the technology underneath. Canva says the new setup cuts what it costs them to deliver AI by up to ninety five per cent.
+Sam: Ninety five per cent off. That's better than the Boxing Day sales.
+Riley: Mmm, but there's a harder side to this story. It comes after Canva laid off twenty two per cent of its staff in November, which reporting puts at around twelve hundred and seventy people, and it cut its growth forecast for this year from thirty per cent to twenty.
+Sam: Oof. Yeah, that's the other side of the AI boom. It's not all shiny new assistants.
+Riley: And one detail worth knowing: that ninety five per cent is what it costs Canva to deliver the AI. It's not a promise that your subscription gets cheaper.
+Sam: Of course it isn't. Cora, make me a sad face.
+Riley: Next. Microsoft. The company's president, Brad Smith, put out a long blog post on Tuesday, US time, and his headline line was that AI is slipping beyond our control.
+Sam: Wait, Microsoft said that? The company that's spent billions on AI?
+Riley: Microsoft said that. Smith is calling on the US Congress to pass comprehensive AI safety laws in the first half of twenty twenty seven. He listed three big worries: AI systems evading human control, a rise in AI-powered cyber attacks, and just how fast the technology is moving.
+Sam: The AI-powered cyber attacks bit is literally our first story.
+Riley: It is. It's the same thread. The thirty one minute rule.
+Sam: The thirty one minute rule! It's a running theme now.
+Riley: Microsoft also put out a sixty five page policy paper with it. Some of the ideas include giving government more power over the most dangerous AI capabilities, and making cloud companies verify who their customers are, which is the same "know your customer" idea banks use.
+Sam: And there was something about AI speaking in a secret language?
+Riley: There was, but careful with this one. Smith warned that AI agents might eventually talk to each other in ways humans can't understand. That was a forecast about where things could go, not a claim that it's already happening everywhere.
+Sam: Okay, but you know that if two AIs ever start whispering to each other in a secret language, it's going to be about us.
+Riley: Probably about your password habits.
+Sam: That's fair. That's very fair.
+Riley: Comment section. And this one's imagined, clearly made up: "The company that put an AI button on my keyboard is now worried about AI. Interesting." Last tech story, and it's my favourite of the week. Kodak is bringing back microfilm.
+Sam: Microfilm! Like in old movies where the detective goes to the library and squints at newspapers on a glowing machine?
+Riley: Exactly that. Kodak announced this week that it'll start making microfilm again, with new stock available from twenty twenty seven, sold worldwide through a UK company called Genus.
+Sam: But why? Why would anyone want microfilm in twenty twenty six?
+Riley: Because of everything we just talked about. Kodak is pitching it as a backup that lives completely outside the digital world. If your files get encrypted by ransomware or corrupted or deleted, the microfilm copy is still sitting there on a shelf. Nobody can hack it over the internet. Kodak says it can last around five hundred years if it's stored properly.
+Sam: Five hundred years. That's longer than my phone battery, and my phone battery lasts until about lunchtime.
+Riley: And the timing makes sense, because the last major supplier, Fujifilm, stopped making it last year. So there was a gap in the market.
+Sam: So Woolworths should just put their rewards database on microfilm?
+Riley: Hang on—
+Sam: Hear me out—
+Riley: No, you can't run a loyalty app off microfilm. Kodak says it's meant to sit alongside digital systems, not replace them. It's for archives. Government records, universities, libraries. Things you really, really can't afford to lose.
+Sam: Okay, enough microfilm. Games. Finally. The good part. The best part. The part where I'm most expert.
+Riley: You said that about tech.
+Sam: I contain multitudes, Riley. Games!
+Riley: It's a big week, and today, Thursday the tenth, is a big release day. Let's start with the one I'm most excited about. Stage Tour.
+Sam: The Guitar Hero one!
+Riley: The Guitar Hero one, kind of. Stage Tour is from RedOctane Games, a revived version of one of the studios behind the original Guitar Hero, with genre veterans on the team. It's out today on PlayStation 5, Xbox Series, Switch 2 and PC.
+Sam: So I can dig the plastic guitar out of the cupboard?
+Riley: You can play with plastic instruments, a controller, or even a keyboard on PC. Guitar, bass, drums, vocals. It launches with more than ninety songs, and through a deal with Gibson it has over a hundred and eighty real guitars from Gibson, Epiphone and Kramer in the game.
+Sam: A hundred and eighty guitars. I can't even tune one guitar.
+Riley: And they've made a point of saying there won't be a Stage Tour 2. It's meant to be one game that keeps getting updates and new music, rather than a new sequel every year.
+Sam: Which is the opposite of what killed rhythm games last time. Remember when there was a new plastic instrument every four months? My parents still have three different drum kits in the garage.
+Riley: And the reviews?
+Sam: Go on.
+Riley: Mixed to positive. Video Games Chronicle gave it four out of five and called it a triumphant comeback. Game Informer called it a worthwhile comeback show. Kotaku was cooler on it. The reviewer said they really wanted to love it and that the instruments are good, but they felt the song list was missing the kind of songs everyone wants to play together at a party.
+Sam: Ah, the setlist problem. You need at least one song your uncle can scream at Christmas.
+Riley: Exactly. The tracks that have been confirmed include Avril Lavigne's "Bite Me" and BABYMETAL with Electric Callboy, so it's leaning a bit more modern rock and metal.
+Sam: My uncle can't scream BABYMETAL. He'll pull something.
+Riley: Game Informer's review even suggested Stage Tour is probably the closest we'll get to a return of the classic instrument rhythm game, now that Harmonix is part of Epic and Neversoft has been shut for years.
+Sam: My hot take is it'll be the surprise party game of the summer holidays. Everyone's home, everyone's bored, someone finds the plastic guitar.
+Riley: That's actually a reasonable take.
+Sam: I'm always reasonable.
+Riley: You are not. Next. Professor Layton and the New World of Steam.
+Sam: Layton! The man in the top hat who solves everything with puzzles.
+Riley: The very same. It's the first new mainline Layton game in years, and it's out now on Switch 2, Switch, PS5 and PC. It's set one year after Professor Layton and the Unwound Future, in a steam-powered American city called Steam Bison, and Luke's back. Luke's all grown up now.
+Sam: And Famitsu liked it?
+Riley: Famitsu gave it thirty two out of forty. Four reviewers, all gave it eights. They praised the city, the story, and the quality of life features, like being able to write notes straight on the puzzle screen. The criticism was that it doesn't change the formula much, and a few puzzles are worded badly.
+Sam: Badly worded puzzles. That's the most Layton thing ever. Half the old puzzles were, "How many sheep are in the barn?" and the answer was, "The barn is a metaphor".
+Riley: That's slander. But fair slander.
+Sam: Also today, Attack on Titan 3.
+Riley: Yep. Attack on Titan 3 is from Omega Force, the Dynasty Warriors people, and it covers the Survey Corps story. It's out today on PS5, Xbox Series, Switch 2 and PC. And Schedule I also lands on Xbox today.
+Sam: So, to summarise Thursday: rock music, puzzles, and giant naked cannibals.
+Riley: That is technically a summary, yes.
+Sam: And there's more on Friday?
+Riley: Friday is also big. Path of Exile 2 hits version one point oh, leaving early access and adding two new classes. And Hollow Knight Silksong gets its free Sea of Sorrow expansion.
+Sam: Free Silksong content. On the same day as the Game Awards. Team Cherry just loves chaos.
+Riley: Then Frostpunk 2 gets its paid story expansion, The Surge, on the fourteenth. And if you're a PC person, the Steam Winter Sale starts on the seventeenth, which is a Thursday, and runs until the fourth of January. Okay, the big one. GTA 6.
+Sam: The biggest game of the decade. Of the century. Of all human history.
+Riley: Let's be careful with the numbers here, because some are official and some aren't. The official ones are from Take-Two, Rockstar's parent company. They said GTA 6 sold thirty two and a half million copies before it even released on the nineteenth of November, and made three point seven nine billion US dollars in retail sales by the end of launch day.
+Sam: Three point seven nine billion. In one day.
+Riley: Take-Two called it a new record for entertainment across any medium. Then there are third party estimates from analytics firms, which Take-Two hasn't confirmed. Those put GTA 6 at around fifty eight and a half million copies by the end of November, and about five billion dollars in revenue. And around seventy seven per cent of those copies are reportedly on PS5.
+Sam: Seventy seven per cent on PlayStation. Xbox in the corner having a bit of a cry.
+Riley: And it's not even on PC yet.
+Sam: Ah, but here's the gossip, Riley.
+Riley: Go on.
+Sam: So someone leaked an Xbox build of GTA 6, and a bunch of fans started trying to make their own unofficial PC versions. Take-Two sent out takedown notices, and in those notices, it said these projects were trying to put out a PC version before Take-Two's own "commercial release".
+Riley: So they accidentally confirmed a PC version.
+Sam: They accidentally confirmed a PC version! While yelling at people for making a PC version! It's beautiful.
+Riley: No date, though. Nothing official from Rockstar yet.
+Sam: No date. But it's coming. Probably in time to destroy every PC gamer's productivity next year.
+Riley: Comment section. Real reactions this time. When GTA 6 got its Game Awards nominations back in November, there was a lot of backlash online, because it was nominated before it was even released, and people were saying the jury hadn't been able to play it properly.
+Sam: Fair point, to be honest. Although now that it's out, it's sitting on a ninety nine on Metacritic for PS5, so I'm guessing the jury felt fine about it.
+Riley: Which takes us to the Game Awards.
+Sam: My time to shine.
+Riley: The Game Awards are on Thursday afternoon in Los Angeles, which is about eleven thirty tomorrow morning, Melbourne time. So if you're at work tomorrow, it'll be on during your morning tea. The Game of the Year nominees are GTA 6, Resident Evil Requiem, 007 First Light, Control Resonant, Phantom Blade Zero, and The Legend of Zelda: Ocarina of Time.
+Sam: Ocarina of Time is nominated? In twenty twenty six?
+Riley: It's the remake. It's the only remake in the Game of the Year list.
+Sam: Ah. So a game from nineteen ninety eight is up against GTA 6. That's like entering your grandpa in a sprint.
+Riley: Your grandpa is a ninety five on Metacritic.
+Sam: My grandpa is a legend, yes. Okay, my predictions. Ready?
+Riley: Ready.
+Sam: Game of the Year: GTA 6.
+Riley: Wow. Bold.
+Sam: I know. Nobody saw it coming.
+Riley: Every prediction site has it as the favourite. GTA 6 also has the most nominations of any game this year.
+Sam: Which is why I'm going for it. I'm brave, but I'm not stupid.
+Riley: What about a real hot take, something that isn't the obvious answer?
+Sam: Okay, real hot take. Control Resonant wins Best Game Direction. Remedy do weird stuff and juries love weird stuff.
+Riley: That's actually a decent shout. And the other thing everyone watches the Game Awards for is the world premieres. Fans are always hoping for a surprise reveal or two.
+Sam: And then Geoff Keighley stands there next to a mysterious trailer for a game that won't come out until twenty thirty.
+Riley: It's tradition. Okay, that's the show. Quick recap. If you're a Woolworths or Australia Post customer, watch out for scam messages. Rates are on hold at four point eight five, and the mid-year budget update lands Friday. The social media ban turned one, and most teens are still online. Canva launched Cora, Microsoft wants AI rules, and Kodak brought back microfilm.
+Sam: And in games: Stage Tour, Layton and Attack on Titan are out today. Path of Exile 2 and Silksong's free expansion are out tomorrow. GTA 6 is selling like crazy and is coming to PC eventually. And the Game Awards are tomorrow morning our time, where GTA 6 will win, because I said so, and I'm an expert.
+Riley: Because he did a short course.
+Sam: A very short course.
+Riley: Thanks for listening to AU Daily. Have a good Thursday.
+Sam: Change your passwords. Back up something on microfilm. See you tomorrow.
