@@ -15,19 +15,32 @@ const session = navigator.mediaSession;
 
 if (session) {
     const artwork = [
+        { src: new URL("artwork-512.png", location.href).href, sizes: "512x512", type: "image/png" },
         { src: new URL("apple-touch-icon.png", location.href).href, sizes: "180x180", type: "image/png" },
-        { src: new URL("favicon.svg", location.href).href, sizes: "any", type: "image/svg+xml" },
     ];
 
+    let current = null;
+
     // Title and artwork for the current episode
-    document.addEventListener(EPISODE_CHANGE, ({ detail: ep }) => {
+    function applyMetadata() {
+        if (!current) return;
         session.metadata = new MediaMetadata({
-            title: ep.title,
+            title: current.title,
             artist: "AU Daily",
-            album: themeFor(ep) ?? "AU Daily",
+            album: themeFor(current) ?? "AU Daily",
             artwork,
         });
+    }
+
+    document.addEventListener(EPISODE_CHANGE, ({ detail: ep }) => {
+        current = ep;
+        applyMetadata();
     });
+
+    // iPhone Safari drops metadata that was set before the audio loaded or
+    // started, so set it again whenever playback actually begins.
+    audio.addEventListener("loadedmetadata", applyMetadata);
+    audio.addEventListener("play", applyMetadata);
 
     // Buttons on the lock screen / headphones. Each one is optional, so a
     // browser that doesn't know an action throws and we just skip it.
