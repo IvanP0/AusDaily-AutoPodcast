@@ -1,25 +1,45 @@
 // "Listen in your podcast app" card.
 //
-// The Apple Podcasts and Pocket Casts buttons are plain links (podcast:// and
-// pktc://) that open the app's subscribe screen. This file only handles
-// "Copy feed link", for every other podcast app.
+// Pocket Casts is a plain pktc:// link that opens its subscribe screen.
+// Apple Podcasts only auto-follows shows listed in Apple's directory, and AU Daily
+// is a private feed, so its button copies the feed link first, explains where to
+// paste it, then opens the app. "Copy feed link" covers every other app.
 
-const btn = document.getElementById("copy-feed");
+const FEED = "https://audaily.site/feed.xml";
+const copyBtn = document.getElementById("copy-feed");
+const appleBtn = document.getElementById("apple-podcasts");
 const status = document.getElementById("subscribe-status");
 let timer = null;
 
-function show(text) {
+function show(text, ms = 3000) {
     status.textContent = text;
     clearTimeout(timer);
-    timer = setTimeout(() => { status.textContent = ""; }, 3000);
+    timer = setTimeout(() => { status.textContent = ""; }, ms);
 }
 
-btn?.addEventListener("click", async () => {
-    const url = btn.dataset.feed;
+async function copyFeed() {
     try {
-        await navigator.clipboard.writeText(url);
-        show("Copied. Paste it into your podcast app's \"Add by URL\".");
+        await navigator.clipboard.writeText(FEED);
+        return true;
     } catch {
-        show(url);   // clipboard blocked: show it so it can be copied by hand
+        return false;
     }
+}
+
+copyBtn?.addEventListener("click", async () => {
+    if (await copyFeed()) {
+        show("Copied. Paste it into your podcast app's \"Add by URL\".");
+    } else {
+        show(FEED, 8000);   // clipboard blocked: show it so it can be copied by hand
+    }
+});
+
+appleBtn?.addEventListener("click", async (event) => {
+    event.preventDefault();
+    const copied = await copyFeed();
+    show(copied
+        ? "Feed link copied. In Apple Podcasts: Library → ⋯ (top right) → Follow a Show by URL → paste."
+        : `In Apple Podcasts: Library → ⋯ → Follow a Show by URL, and paste ${FEED}`, 15000);
+    // Give the message a moment to appear before the app takes over
+    setTimeout(() => { location.href = appleBtn.href; }, 600);
 });
