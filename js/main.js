@@ -10,6 +10,7 @@
 //   shortcuts.js                  keyboard shortcuts
 //   share.js                      share button and #date links
 //   week.js                       "This week on AU Daily" card
+//   subscribe.js                  "Listen in your podcast app" card
 // Shared pieces: dom.js (elements), state.js (shared data + the episode-change
 // event), format.js (helpers), themes.js (the weekly formats).
 //
@@ -22,6 +23,7 @@ import "./mini-player.js";
 import "./shortcuts.js";
 import "./share.js";
 import "./week.js";
+import "./subscribe.js";
 import { loadEpisodes } from "./episodes.js";
 
 loadEpisodes();

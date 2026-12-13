@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:podcast="https://podcastindex.org/namespace/1.0">
+  <channel>
+    <title>AU Daily</title>
+    <link>https://audaily.site/</link>
+    <atom:link href="https://audaily.site/feed.xml" rel="self" type="application/rss+xml"/>
+    <language>en-au</language>
+    <description>A daily news podcast for the walk to work: Australian news, tech and games, with two hosts who are completely confident they're experts on everything. New episodes every weekday morning. The hosts and callers are AI voices.</description>
+    <itunes:summary>A daily news podcast for the walk to work: Australian news, tech and games, with two hosts who are completely confident they're experts on everything. New episodes every weekday morning. The hosts and callers are AI voices.</itunes:summary>
+    <itunes:author>AU Daily</itunes:author>
+    <itunes:image href="https://audaily.site/podcast-artwork.jpg"/>
+    <image>
+      <url>https://audaily.site/podcast-artwork.jpg</url>
+      <title>AU Daily</title>
+      <link>https://audaily.site/</link>
+    </image>
+    <itunes:category text="News">
+      <itunes:category text="Daily News"/>
+    </itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <lastBuildDate>Fri, 11 Dec 2026 09:30:00 +1100</lastBuildDate>
+    <item>
+      <title>Cyber Attack Wave | Mid-Year Budget | Game Awards</title>
+      <itunes:title>Cyber Attack Wave | Mid-Year Budget | Game Awards</itunes:title>
+      <itunes:subtitle>Fri 11 Dec</itunes:subtitle>
+      <guid isPermaLink="false">audaily-2026-12-11</guid>
+      <link>https://audaily.site/#2026-12-11</link>
+      <pubDate>Fri, 11 Dec 2026 09:30:00 +1100</pubDate>
+      <description>Cyber attack wave, mid-year budget, The Game Awards Cyber attack wave: Woolworths online still down, ASD warns on .NET bug · Mid-year budget update and the RBA on hold at 4.85% · Almost 4,000 older Australians stuck in hospital · AI finds cracks in encryption · The Game Awards, GTA 6 sales, Sony discs, Steam Next Fest</description>
+      <content:encoded><![CDATA[<p>Cyber attack wave, mid-year budget, The Game Awards</p><ul><li>Cyber attack wave: Woolworths online still down, ASD warns on .NET bug</li><li>Mid-year budget update and the RBA on hold at 4.85%</li><li>Almost 4,000 older Australians stuck in hospital</li><li>AI finds cracks in encryption</li><li>The Game Awards, GTA 6 sales, Sony discs, Steam Next Fest</li></ul><p><a href="https://audaily.site/#2026-12-11">Transcript and headlines on audaily.site</a></p>]]></content:encoded>
+      <enclosure url="https://audio.audaily.site/2026-12-11.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>1615</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://audaily.site/episodes/2026-12-11.txt" type="text/plain"/>
+    </item>
+    <item>
+      <title>Woolworths Hacked | RBA Holds | Stage Tour</title>
+      <itunes:title>Woolworths Hacked | RBA Holds | Stage Tour</itunes:title>
+      <itunes:subtitle>Thu 10 Dec</itunes:subtitle>
+      <guid isPermaLink="false">audaily-2026-12-10</guid>
+      <link>https://audaily.site/#2026-12-10</link>
+      <pubDate>Thu, 10 Dec 2026 09:30:00 +1100</pubDate>
+      <description>Cyber attacks, rates on hold, Stage Tour Woolworths and Australia Post hit by cyber attacks · RBA holds the cash rate at 4.85%, mid-year budget due Friday · Under-16 social media ban turns one as TikTok is fined · Canva launches Cora, Microsoft warns AI is slipping out of control · Stage Tour, Layton and Attack on Titan 3 out, Game Awards preview</description>
+      <content:encoded><![CDATA[<p>Cyber attacks, rates on hold, Stage Tour</p><ul><li>Woolworths and Australia Post hit by cyber attacks</li><li>RBA holds the cash rate at 4.85%, mid-year budget due Friday</li><li>Under-16 social media ban turns one as TikTok is fined</li><li>Canva launches Cora, Microsoft warns AI is slipping out of control</li><li>Stage Tour, Layton and Attack on Titan 3 out, Game Awards preview</li></ul><p><a href="https://audaily.site/#2026-12-10">Transcript and headlines on audaily.site</a></p>]]></content:encoded>
+      <enclosure url="https://audio.audaily.site/2026-12-10.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>1577</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://audaily.site/episodes/2026-12-10.txt" type="text/plain"/>
+    </item>
+    <item>
+      <title>Spotify Wrapped | Harry Potter on HBO | Cliff Booth</title>
+      <itunes:title>Spotify Wrapped | Harry Potter on HBO | Cliff Booth</itunes:title>
+      <itunes:subtitle>Thu 3 Dec</itunes:subtitle>
+      <guid isPermaLink="false">audaily-2026-12-03</guid>
+      <link>https://audaily.site/#2026-12-03</link>
+      <pubDate>Thu, 03 Dec 2026 09:30:00 +1100</pubDate>
+      <description>Pop Culture Thursday: a Victoria Cross for David Hore, David Jones store closures and the economy, then Spotify Wrapped, Harry Styles at Marvel Stadium, the Cliff Booth film, HBO's Harry Potter series and The Apothecary Diaries movie. David Hore awarded the Victoria Cross for Australia · David Jones begins closing stores from 19 December · Unemployment up to 4.9%; RBA meets Tuesday · Warren Buffett dies aged 96 · Drake tops Spotify Wrapped in Australia; Tame Impala top local act · Harry Styles plays four shows at Marvel Stadium · The Further Mis-Adventures of Cliff Booth hits Netflix 23 December · HBO's Harry Potter premieres Christmas Day, 7pm AEDT · Apothecary Diaries film opens in Japan 11 December</description>
+      <content:encoded><![CDATA[<p>Pop Culture Thursday: a Victoria Cross for David Hore, David Jones store closures and the economy, then Spotify Wrapped, Harry Styles at Marvel Stadium, the Cliff Booth film, HBO's Harry Potter series and The Apothecary Diaries movie.</p><ul><li>David Hore awarded the Victoria Cross for Australia</li><li>David Jones begins closing stores from 19 December</li><li>Unemployment up to 4.9%; RBA meets Tuesday</li><li>Warren Buffett dies aged 96</li><li>Drake tops Spotify Wrapped in Australia; Tame Impala top local act</li><li>Harry Styles plays four shows at Marvel Stadium</li><li>The Further Mis-Adventures of Cliff Booth hits Netflix 23 December</li><li>HBO's Harry Potter premieres Christmas Day, 7pm AEDT</li><li>Apothecary Diaries film opens in Japan 11 December</li></ul><p><a href="https://audaily.site/#2026-12-03">Transcript and headlines on audaily.site</a></p>]]></content:encoded>
+      <enclosure url="https://audio.audaily.site/2026-12-03.mp3" length="0" type="audio/mpeg"/>
+      <itunes:duration>1487</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://audaily.site/episodes/2026-12-03.txt" type="text/plain"/>
+    </item>
+  </channel>
+</rss>

@@ -844,6 +844,61 @@ button {
   color: var(--ink-soft);
 }
 
+/* ---------- Podcast app card ---------- */
+
+.subscribe {
+  margin: 0 0 48px;
+  padding: 18px 18px 16px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.subscribe-title {
+  margin: 0 0 4px;
+  font-family: var(--font-display);
+  font-size: 16px;
+  letter-spacing: -0.01em;
+}
+
+.subscribe-note {
+  margin: 0 0 12px;
+  font-size: 13px;
+  color: var(--ink-soft);
+}
+
+.subscribe-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.subscribe-btn {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 0 14px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--bg);
+  color: var(--ink);
+  font: 500 13px/1 var(--font-body);
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.subscribe-btn:hover { border-color: var(--accent); color: var(--accent); }
+.subscribe-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.subscribe-status {
+  display: block;
+  margin-top: 8px;
+  font-size: 12px;
+  color: var(--ink-soft);
+}
+
+.subscribe-status:empty { display: none; }
+
 /* ---------- Mini player ---------- */
 
 .mini-player {
@@ -1034,7 +1089,14 @@ kbd {
     min-height: 0;
   }
 
-  .week { margin: 0; flex-shrink: 0; }
+  .week, .subscribe { margin: 0; flex-shrink: 0; }
+
+  /* Compact on desktop so the episode list keeps its room */
+  .subscribe { padding: 14px 16px 14px; }
+  .subscribe-title { margin-bottom: 10px; }
+  .subscribe-note { display: none; }
+  .subscribe-links { gap: 6px; flex-wrap: nowrap; }
+  .subscribe-btn { min-height: 32px; padding: 0 11px; font-size: 12.5px; white-space: nowrap; }
 
   .episode-btn {
     padding: 12px 6px;

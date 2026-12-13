@@ -8,6 +8,7 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="alternate" type="application/rss+xml" title="AU Daily" href="https://audaily.site/feed.xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
@@ -166,6 +167,18 @@
       <h2 class="week-title" id="week-title">This week on AU Daily</h2>
       <ol class="week-list" id="week-list"></ol>
       <p class="week-note" id="week-note">New episodes every weekday morning.</p>
+    </section>
+
+    <!-- PODCAST APPS: js/subscribe.js handles the copy button -->
+    <section class="subscribe" aria-labelledby="subscribe-title">
+      <h2 class="subscribe-title" id="subscribe-title">Listen in your podcast app</h2>
+      <p class="subscribe-note">New episodes download to your phone on their own.</p>
+      <div class="subscribe-links">
+        <a class="subscribe-btn" href="podcast://audaily.site/feed.xml">Apple Podcasts</a>
+        <a class="subscribe-btn" href="pktc://subscribe/audaily.site/feed.xml">Pocket Casts</a>
+        <button class="subscribe-btn" id="copy-feed" type="button" data-feed="https://audaily.site/feed.xml">Copy feed link</button>
+      </div>
+      <span class="subscribe-status" id="subscribe-status" role="status" aria-live="polite"></span>
     </section>
     </aside>
 

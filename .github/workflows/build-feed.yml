@@ -1,0 +1,57 @@
+name: Rebuild podcast feed
+
+# The publish workflow rebuilds feed.xml with every new episode. This one covers
+# changes made by hand: editing episodes.json or the feed script, or a manual run
+# from the Actions tab. (Pushes made by the publish workflow itself don't trigger
+# other workflows, so the two never run on top of each other's commits.)
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - episodes.json
+      - scripts/build_feed.py
+      - .github/workflows/build-feed.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-episode   # same group as the publish workflow
+  cancel-in-progress: false
+
+jobs:
+  feed:
+    runs-on: ubuntu-latest
+    env:
+      BUCKET: audaily-audio
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Rebuild feed.xml
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: auto
+          AWS_REQUEST_CHECKSUM_CALCULATION: when_required
+          R2_ENDPOINT: https://${{ secrets.R2_ACCOUNT_ID }}.r2.cloudflarestorage.com
+        run: |
+          # Path-style URLs and the classic client, as in the publish workflow
+          aws configure set default.s3.addressing_style path
+          aws configure set default.s3.preferred_transfer_client classic
+          python3 scripts/build_feed.py
+
+      - name: Commit if anything changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add feed.xml episodes.json
+          if git diff --cached --quiet; then echo "Feed already up to date"; exit 0; fi
+          git commit -m "Rebuild podcast feed"
+          for attempt in 1 2 3; do
+            git push origin HEAD:main && exit 0
+            git pull --rebase origin main
+          done
+          echo "Could not push to main"; exit 1

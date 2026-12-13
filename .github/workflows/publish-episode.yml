@@ -109,6 +109,8 @@ jobs:
               "audio": f'{os.environ["AUDIO_BASE"]}/{date}.mp3',
               "script": f"episodes/{date}.txt",
               "headlines": list(new["headlines"]),
+              # Podcast apps need the MP3's size for the feed
+              "bytes": os.path.getsize(f"../inbox/incoming/{date}.mp3"),
           }
           # Optional: the game covered in Monday's Retro Review (plain text)
           retro = new.get("retro")
@@ -124,12 +126,23 @@ jobs:
           json.dump(episodes, open("episodes.json", "w"), indent=2, ensure_ascii=False)
           EOF
 
+      - name: Rebuild the podcast feed
+        working-directory: site
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: auto
+          AWS_REQUEST_CHECKSUM_CALCULATION: when_required
+          R2_ENDPOINT: https://${{ secrets.R2_ACCOUNT_ID }}.r2.cloudflarestorage.com
+        # Older episodes without a size get it from R2 (aws is already set up above)
+        run: python3 scripts/build_feed.py
+
       - name: Commit and push to main
         working-directory: site
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git add episodes.json "episodes/$DATE.txt"
+          git add episodes.json "episodes/$DATE.txt" feed.xml
           if git diff --cached --quiet; then echo "Nothing to commit"; exit 0; fi
           git commit -m "Episode $DATE"
           for attempt in 1 2 3; do
