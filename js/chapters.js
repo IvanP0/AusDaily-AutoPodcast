@@ -14,7 +14,7 @@ import { EPISODE_CHANGE } from "./state.js";
 import { formatTime } from "./format.js";
 import { play, seekTo } from "./player.js";
 
-const { audio } = dom;
+const { audio, seek } = dom;
 const section = document.getElementById("chapters");
 const list = document.getElementById("chapter-list");
 const toggle = document.getElementById("chapters-toggle");
@@ -80,12 +80,33 @@ function drawTicks() {
     for (const ch of chapters.slice(1)) {   // no tick at 0:00
         const tick = document.createElement("span");
         tick.className = "seek-tick";
+        tick.dataset.at = ch.start / total;
         tick.style.left = `${(ch.start / total) * 100}%`;
         ticks.append(tick);
     }
+    hideUnderThumb();
 }
 
 audio.addEventListener("loadedmetadata", drawTicks);
+
+// The ticks sit on top of the bar, so hide the one the round thumb is over
+const THUMB_RADIUS = 9;   // px: half the 16px thumb, plus a pixel to spare
+
+function hideUnderThumb() {
+    const width = ticks.clientWidth;          // the span the thumb's centre travels
+    if (!width) return;
+    const at = (Number(seek.value) - Number(seek.min)) / ((Number(seek.max) - Number(seek.min)) || 1);
+    for (const tick of ticks.children) {
+        const gap = Math.abs(Number(tick.dataset.at) - at) * width;
+        tick.classList.toggle("is-under-thumb", gap < THUMB_RADIUS);
+    }
+}
+
+for (const type of ["timeupdate", "seeked", "loadedmetadata"]) {
+    audio.addEventListener(type, hideUnderThumb);
+}
+seek.addEventListener("input", hideUnderThumb);     // while dragging
+window.addEventListener("resize", hideUnderThumb);
 
 // ---------------------------------------------------------------
 // Current chapter
