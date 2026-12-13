@@ -1,9 +1,22 @@
 name: Publish episode
+run-name: Publish ${{ inputs.date }}
 
+# Started by queue-episode.yml when inbox/YYYY-MM-DD is pushed, always from main.
+# The secrets (Gemini key, R2) live in the "publish" environment, which only main
+# may use, so a pushed branch can't edit this file to read them.
+#
+# The inbox branch carries incoming/DATE.txt (the script) and incoming/episode.json.
+# Without an incoming/DATE.mp3, this workflow voices the script itself with
+# Gemini TTS (scripts/tts.py from main). With one, it publishes that MP3 as is.
 on:
-  push:
-    branches:
-      - 'inbox/**'
+  workflow_dispatch:
+    inputs:
+      date:
+        description: Episode date (YYYY-MM-DD)
+        required: true
+      sha:
+        description: The inbox commit to publish
+        required: true
 
 permissions:
   contents: write          # commit to main and delete the inbox branch
@@ -14,55 +27,109 @@ concurrency:
 
 jobs:
   publish:
-    if: github.event.deleted == false
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
+    environment: publish
+    timeout-minutes: 40
     env:
-      BRANCH: ${{ github.ref_name }}
-      PUSHED_SHA: ${{ github.sha }}
+      INPUT_DATE: ${{ inputs.date }}
+      INPUT_SHA: ${{ inputs.sha }}
       BUCKET: audaily-audio
       AUDIO_BASE: https://audio.audaily.site
     steps:
-      - name: Work out the date from the branch name
+      - name: Check the date and commit
         run: |
-          if [[ ! "$BRANCH" =~ ^inbox/([0-9]{4}-[0-9]{2}-[0-9]{2})$ ]]; then
-            echo "Bad branch name: $BRANCH"; exit 1
-          fi
-          DATE="${BASH_REMATCH[1]}"
+          [[ "$INPUT_DATE" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]] || { echo "Bad date: $INPUT_DATE"; exit 1; }
           # Reject impossible dates like 2026-13-45
-          [[ "$(date -u -d "$DATE" +%F 2>/dev/null)" == "$DATE" ]] || { echo "Not a real date: $DATE"; exit 1; }
-          echo "DATE=$DATE" >> "$GITHUB_ENV"
+          [[ "$(date -u -d "$INPUT_DATE" +%F 2>/dev/null)" == "$INPUT_DATE" ]] || { echo "Not a real date"; exit 1; }
+          [[ "$INPUT_SHA" =~ ^[0-9a-f]{40}$ ]] || { echo "Bad commit id"; exit 1; }
+          echo "DATE=$INPUT_DATE" >> "$GITHUB_ENV"
+          echo "BRANCH=inbox/$INPUT_DATE" >> "$GITHUB_ENV"
 
-      - name: Check out the pushed inbox commit
-        uses: actions/checkout@v4
+      - name: Check out the inbox commit (data only, nothing in it is run)
+        uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5   # v4.3.1
         with:
-          ref: ${{ github.sha }}
+          ref: ${{ inputs.sha }}
           path: inbox
+          fetch-depth: 0
+          persist-credentials: false
 
-      - name: Check the episode files are there
+      - name: Check the inbox branch
+        working-directory: inbox
         run: |
-          for f in "$DATE.mp3" "$DATE.txt" episode.json; do
-            test -s "inbox/incoming/$f" || { echo "Missing incoming/$f"; exit 1; }
+          # The commit must still be the tip of inbox/DATE (a newer push gets its own run)
+          TIP=$(git ls-remote "https://github.com/$GITHUB_REPOSITORY" "refs/heads/$BRANCH" | cut -f1)
+          [ "$TIP" = "$INPUT_SHA" ] || { echo "$BRANCH has moved on or is gone; nothing to do."; exit 1; }
+
+          # It may only add or change files in incoming/
+          git fetch -q origin main
+          OUTSIDE=$(git diff --name-only "$(git merge-base origin/main HEAD)" HEAD | grep -v '^incoming/' || true)
+          if [ -n "$OUTSIDE" ]; then
+            echo "::error::The inbox branch changes files outside incoming/:"; echo "$OUTSIDE"; exit 1
+          fi
+
+          # Only the expected files, with sane sizes
+          cd incoming
+          for f in *; do
+            case "$f" in
+              "$DATE.txt"|episode.json|"$DATE.mp3") ;;
+              *) echo "::error::Unexpected file incoming/$f"; exit 1 ;;
+            esac
           done
+          test -s "$DATE.txt" || { echo "Missing incoming/$DATE.txt"; exit 1; }
+          test -s episode.json || { echo "Missing incoming/episode.json"; exit 1; }
+          [ "$(stat -c%s "$DATE.txt")" -le 200000 ] || { echo "Script too big"; exit 1; }
+          [ "$(stat -c%s episode.json)" -le 20000 ] || { echo "episode.json too big"; exit 1; }
+          iconv -f utf-8 -t utf-8 "$DATE.txt" > /dev/null || { echo "Script isn't UTF-8"; exit 1; }
+          python3 -c "import json; json.load(open('episode.json'))" || { echo "episode.json isn't valid JSON"; exit 1; }
+          if [ -e "$DATE.mp3" ]; then
+            [ "$(stat -c%s "$DATE.mp3")" -le 80000000 ] || { echo "MP3 too big"; exit 1; }
+            echo "HAVE_MP3=yes" >> "$GITHUB_ENV"
+          fi
 
       - name: Make sure no secrets leaked into the episode
         working-directory: inbox
         run: |
           # API keys and tokens that must never be published: Google (AIza / AQ.),
-          # GitHub, AWS, private keys. -a also scans inside the MP3's metadata.
+          # GitHub, AWS, private keys. -a also scans inside an MP3's metadata.
           PATTERN='AIza[0-9A-Za-z_-]{35}|AQ\.[A-Za-z0-9_-]{30,}|gh[pousr]_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16}|-----BEGIN [A-Z ]*PRIVATE KEY'
           LEAKED=$(grep -a -l -E "$PATTERN" incoming/* || true)
           if [ -n "$LEAKED" ]; then
-            echo "::error::Possible secret found in: $LEAKED. Not publishing, deleting $BRANCH."
-            git push origin --delete "$BRANCH" || true
+            echo "::error::Possible secret found in: $LEAKED. Not publishing."
             exit 1
           fi
           echo "No secrets found."
 
       - name: Check out main
-        uses: actions/checkout@v4
+        uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5   # v4.3.1
         with:
           ref: main
           path: site
+
+      - name: Make sure ffmpeg is installed
+        run: command -v ffmpeg >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg; }
+
+      - name: Voice the script with Gemini TTS
+        if: env.HAVE_MP3 != 'yes'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          [ -n "$GEMINI_API_KEY" ] || { echo "::error::GEMINI_API_KEY isn't set in the publish environment"; exit 1; }
+          mkdir -p work
+          # tts.py comes from main, never from the inbox branch
+          python3 site/scripts/tts.py "inbox/incoming/$DATE.txt" "work/$DATE.mp3"
+
+      - name: Use the uploaded MP3
+        if: env.HAVE_MP3 == 'yes'
+        run: |
+          mkdir -p work
+          cp "inbox/incoming/$DATE.mp3" "work/$DATE.mp3"
+
+      - name: Measure the episode
+        run: |
+          DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "work/$DATE.mp3")
+          echo "DURATION=${DUR%.*}" >> "$GITHUB_ENV"
+          echo "Length: ${DUR%.*} seconds"
 
       - name: Upload MP3 to R2
         env:
@@ -87,7 +154,7 @@ jobs:
           # The classic transfer client honours this setting; the CRT client may not.
           aws configure set default.s3.addressing_style path
           aws configure set default.s3.preferred_transfer_client classic
-          aws s3 cp "inbox/incoming/$DATE.mp3" "s3://$BUCKET/$DATE.mp3" \
+          aws s3 cp "work/$DATE.mp3" "s3://$BUCKET/$DATE.mp3" \
             --endpoint-url "$R2_ENDPOINT" \
             --content-type audio/mpeg \
             --cache-control "public, max-age=31536000, immutable"
@@ -101,32 +168,42 @@ jobs:
           import json, os
           date = os.environ["DATE"]
           new = json.load(open("../inbox/incoming/episode.json"))
+
+          def text(value, limit):
+              # Plain text only: collapse whitespace, drop control characters, cap the length
+              value = value if isinstance(value, str) else ""
+              value = "".join(ch for ch in value if ch.isprintable() or ch == " ")
+              return " ".join(value.split())[:limit]
+
+          duration = int(os.environ["DURATION"])
           entry = {
               "date": date,
-              "title": new["title"],
-              "summary": new["summary"],
-              "durationSeconds": int(new["durationSeconds"]),
+              "title": text(new.get("title"), 100) or date,
+              "summary": text(new.get("summary"), 300),
+              "durationSeconds": duration,
               "audio": f'{os.environ["AUDIO_BASE"]}/{date}.mp3',
               "script": f"episodes/{date}.txt",
-              "headlines": list(new["headlines"]),
+              "headlines": [h for h in (text(h, 140) for h in (new.get("headlines") or [])[:10]) if h],
               # Podcast apps need the MP3's size for the feed
-              "bytes": os.path.getsize(f"../inbox/incoming/{date}.mp3"),
+              "bytes": os.path.getsize(f"../work/{date}.mp3"),
           }
           # Optional: the game covered in Monday's Retro Review (plain text)
-          retro = new.get("retro")
-          if isinstance(retro, str) and retro.strip():
-              entry["retro"] = retro.strip()[:120]
-          # Optional: story chapters [{"start": seconds, "title": "..."}] from tts.py.
-          # Keep only well-formed ones, in order, inside the episode.
+          retro = text(new.get("retro"), 120)
+          if retro:
+              entry["retro"] = retro
+
+          # Story chapters: from tts.py when this workflow voiced the episode,
+          # otherwise whatever came with the uploaded MP3.
+          chapters_file = f"../work/{date}.chapters.json"
+          raw = json.load(open(chapters_file)) if os.path.exists(chapters_file) else new.get("chapters")
           chapters = []
-          for ch in new.get("chapters") or []:
+          for ch in raw or []:
               if not isinstance(ch, dict):
                   continue
-              start, title = ch.get("start"), ch.get("title")
+              start, title = ch.get("start"), text(ch.get("title"), 80)
               if (isinstance(start, (int, float)) and not isinstance(start, bool)
-                      and 0 <= start <= entry["durationSeconds"]
-                      and isinstance(title, str) and title.strip()):
-                  chapters.append({"start": round(float(start), 1), "title": " ".join(title.split())[:80]})
+                      and 0 <= start <= duration and title):
+                  chapters.append({"start": round(float(start), 1), "title": title})
           chapters.sort(key=lambda c: c["start"])
           chapters = [c for i, c in enumerate(chapters) if i == 0 or c["start"] > chapters[i - 1]["start"]][:30]
           if chapters:
@@ -136,6 +213,7 @@ jobs:
               json.dump({"version": "1.2.0",
                          "chapters": [{"startTime": c["start"], "title": c["title"]} for c in chapters]},
                         open(f"episodes/{date}.chapters.json", "w"), indent=2, ensure_ascii=False)
+
           try:
               episodes = json.load(open("episodes.json"))
           except FileNotFoundError:
@@ -172,12 +250,19 @@ jobs:
           done
           echo "Could not push to main"; exit 1
 
+      - name: Keep the MP3 for a few days (so the morning run can fetch it)
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02   # v4.6.2
+        with:
+          name: episode-${{ inputs.date }}
+          path: work/
+          retention-days: 3
+
       - name: Delete the inbox branch
         working-directory: site
         run: |
           # Only delete if the branch still points at the commit this run handled.
           # If a newer commit landed meanwhile, its own run will publish and delete.
-          if git push --force-with-lease="refs/heads/$BRANCH:$PUSHED_SHA" origin ":refs/heads/$BRANCH"; then
+          if git push --force-with-lease="refs/heads/$BRANCH:$INPUT_SHA" origin ":refs/heads/$BRANCH"; then
             echo "Deleted $BRANCH"
           else
             echo "$BRANCH moved on since this run started; leaving it for the newer run"
