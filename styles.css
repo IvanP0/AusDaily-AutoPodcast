@@ -368,6 +368,61 @@ button {
   color: var(--bg);
 }
 
+/* ---------- Chapters ---------- */
+
+.chapters {
+  margin-top: 16px;
+  border-top: 1px solid var(--line);
+  padding-top: 12px;
+}
+
+.chapters-title {
+  margin: 0 0 6px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.chapter-list {
+  list-style: none;
+  margin: 0 -8px;
+  padding: 0;
+  display: grid;
+  gap: 1px;
+}
+
+.chapter-btn {
+  display: grid;
+  grid-template-columns: 56px 1fr;
+  align-items: baseline;
+  width: 100%;
+  padding: 7px 8px;
+  border: 0;
+  border-radius: 8px;
+  background: none;
+  color: var(--ink);
+  font: 400 14px/1.35 var(--font-body);
+  text-align: left;
+  cursor: pointer;
+}
+
+.chapter-btn:hover { background: var(--surface-2); }
+.chapter-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+
+.chapter-time {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--ink-soft);
+}
+
+.chapter-list li.is-current .chapter-btn {
+  background: var(--surface-2);
+  box-shadow: inset 3px 0 0 var(--accent);
+  font-weight: 600;
+}
+
+.chapter-list li.is-current .chapter-time { color: var(--accent); }
+
 /* ---------- Transcript ---------- */
 
 .transcript {
@@ -406,6 +461,16 @@ button {
   margin: 0 0 10px;
   font-size: 15px;
 }
+
+.transcript-chapter {
+  margin: 18px 0 8px;
+  font-family: var(--font-display);
+  font-size: 14px;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+
+.transcript-chapter:first-child { margin-top: 0; }
 
 .speaker {
   display: inline-block;

@@ -54,11 +54,25 @@ def pub_date(date):
     return format_datetime(day)
 
 
+def clock(seconds):
+    seconds = int(seconds)
+    h, rest = divmod(seconds, 3600)
+    m, s = divmod(rest, 60)
+    return f"{h}:{m:02d}:{s:02d}" if h else f"{m}:{s:02d}"
+
+
 def item(ep):
     date = ep["date"]
+    chapters_tag = (f'\n      <podcast:chapters url="{SITE}/episodes/{date}.chapters.json" '
+                    'type="application/json+chapters"/>') if ep.get("chapters") else ""
     weekday = datetime.strptime(date, "%Y-%m-%d").strftime("%a %-d %b")
     headlines = "".join(f"<li>{escape(h)}</li>" for h in ep.get("headlines", []))
     extra = f"<p>Retro Review: {escape(ep['retro'])}</p>" if ep.get("retro") else ""
+    chapters = ep.get("chapters") or []
+    if chapters:
+        # Timestamps in show notes are tappable in most podcast apps
+        extra += "<p>Chapters:<br>" + "<br>".join(
+            f"{clock(c['start'])} {escape(c['title'])}" for c in chapters) + "</p>"
     html = (
         f"<p>{escape(ep.get('summary', ''))}</p>"
         + (f"<ul>{headlines}</ul>" if headlines else "")
@@ -81,7 +95,7 @@ def item(ep):
       <itunes:duration>{int(ep.get("durationSeconds", 0))}</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
-      <podcast:transcript url="{SITE}/{escape(ep["script"])}" type="text/plain"/>
+      <podcast:transcript url="{SITE}/{escape(ep["script"])}" type="text/plain"/>{chapters_tag}
     </item>"""
 
 

@@ -6,6 +6,13 @@ Script lines start with a speaker label:
     Riley: ...    host
     Caller: ...   a made-up listener on the phone (third voice, phone-line sound)
 
+Optional chapter markers, on their own line, start a new chapter:
+    Chapter: Woolworths hack
+They aren't spoken. Each chapter starts a fresh TTS request, so its start time
+is exact. The chapters are written next to the MP3 as <name>.chapters.json
+([{"start": seconds, "title": ...}]) and embedded in the MP3 itself as ID3
+chapters, which Apple Podcasts and other apps show.
+
 Gemini's multi-speaker mode takes at most two voices per request, so the hosts
 are generated together and each run of caller lines is generated on its own,
 then filtered to sound like a phone call.
@@ -24,6 +31,7 @@ MAX_CHARS = 2500
 URL = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent"
 
 LINE_RE = re.compile(r"^(" + "|".join(SPEAKERS) + r"):\s*(.+)$")
+CHAPTER_RE = re.compile(r"^Chapter:\s*(.+)$", re.IGNORECASE)
 # Narrow band, a little grit: sounds like a phone line
 PHONE_FILTER = "highpass=f=300,lowpass=f=3400,acompressor=threshold=-18dB:ratio=3,volume=1.1"
 
@@ -32,19 +40,39 @@ def speaker(line):
     return line.split(":", 1)[0]
 
 
-def segments(lines):
-    """Split the script into runs of host lines and runs of caller lines, each under MAX_CHARS."""
-    buf, size, kind = [], 0, None
-    for ln in lines:
+def segments(items):
+    """Split the script into runs of host lines and runs of caller lines, each under
+    MAX_CHARS. A chapter marker always starts a new run; the run carries its title."""
+    buf, size, kind, chapter, pending = [], 0, None, None, None
+    for item in items:
+        if isinstance(item, tuple):          # ("chapter", title)
+            if buf:
+                yield kind, "\n".join(buf), chapter
+                buf, size, chapter = [], 0, None
+            pending = item[1]
+            continue
+        ln = item
         k = "caller" if speaker(ln) == CALLER[0] else "hosts"
         if buf and (k != kind or size + len(ln) > MAX_CHARS):
-            yield kind, "\n".join(buf)
-            buf, size = [], 0
+            yield kind, "\n".join(buf), chapter
+            buf, size, chapter = [], 0, None
+        if not buf and pending:
+            chapter, pending = pending, None
         kind = k
         buf.append(ln)
         size += len(ln) + 1
     if buf:
-        yield kind, "\n".join(buf)
+        yield kind, "\n".join(buf), chapter
+
+
+def duration(path):
+    out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration",
+                          "-of", "csv=p=0", path], capture_output=True, text=True, check=True)
+    return float(out.stdout.strip())
+
+
+def ffmeta_escape(text):
+    return re.sub(r"([=;#\\\n])", r"\\\1", text)
 
 
 def request(body, key):
@@ -99,12 +127,18 @@ def main(script_path, out_mp3):
         m = LINE_RE.match(raw.strip())
         if m:
             lines.append(f"{m.group(1)}: {m.group(2)}")
-    if not lines:
+            continue
+        c = CHAPTER_RE.match(raw.strip())
+        if c:
+            lines.append(("chapter", c.group(1).strip()[:80]))
+    if not any(isinstance(ln, str) for ln in lines):
         sys.exit("no speaker lines found (expected " + ", ".join(f"'{s}:'" for s in SPEAKERS) + ")")
 
     tmp = tempfile.mkdtemp()
-    wavs = []
-    for i, (kind, text) in enumerate(segments(lines), 1):
+    wavs, chapters, elapsed = [], [], 0.0
+    for i, (kind, text, chapter) in enumerate(segments(lines), 1):
+        if chapter:
+            chapters.append({"start": round(elapsed, 1), "title": chapter})
         print(f"segment {i} ({kind}): {len(text)} chars", file=sys.stderr)
         audio, mime = (synth_caller if kind == "caller" else synth_hosts)(text, key)
         raw = os.path.join(tmp, f"s{i:03d}.bin")
@@ -115,12 +149,32 @@ def main(script_path, out_mp3):
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *src, "-af", filters + "apad=pad_dur=0.4",
                         "-ar", "44100", "-ac", "1", wav], check=True)
         wavs.append(wav)
+        elapsed += duration(wav)
     lst = os.path.join(tmp, "list.txt")
     open(lst, "w").write("".join(f"file '{w}'\n" for w in wavs))
+
+    # Lines before the first marker get an "Intro" chapter, so chapters cover the whole episode
+    if chapters and chapters[0]["start"] > 0:
+        chapters.insert(0, {"start": 0.0, "title": "Intro"})
+    meta = []
+    if chapters:
+        meta_path = os.path.join(tmp, "chapters.txt")
+        body = [";FFMETADATA1"]
+        for n, ch in enumerate(chapters):
+            end = chapters[n + 1]["start"] if n + 1 < len(chapters) else elapsed
+            body += ["[CHAPTER]", "TIMEBASE=1/1000", f"START={int(ch['start'] * 1000)}",
+                     f"END={int(end * 1000)}", f"title={ffmeta_escape(ch['title'])}"]
+        open(meta_path, "w", encoding="utf-8").write("\n".join(body) + "\n")
+        meta = ["-i", meta_path, "-map", "0:a", "-map_chapters", "1", "-id3v2_version", "3"]
+
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst,
-                    "-af", "loudnorm=I=-16:TP=-1.5", "-ar", "44100",
+                    *meta, "-af", "loudnorm=I=-16:TP=-1.5", "-ar", "44100",
                     "-codec:a", "libmp3lame", "-b:a", "96k", out_mp3], check=True)
     print(f"wrote {out_mp3}", file=sys.stderr)
+    if chapters:
+        chapters_path = os.path.splitext(out_mp3)[0] + ".chapters.json"
+        json.dump(chapters, open(chapters_path, "w", encoding="utf-8"), indent=2, ensure_ascii=False)
+        print(f"wrote {chapters_path} ({len(chapters)} chapters)", file=sys.stderr)
 
 
 if __name__ == "__main__":

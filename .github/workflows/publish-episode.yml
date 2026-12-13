@@ -116,6 +116,26 @@ jobs:
           retro = new.get("retro")
           if isinstance(retro, str) and retro.strip():
               entry["retro"] = retro.strip()[:120]
+          # Optional: story chapters [{"start": seconds, "title": "..."}] from tts.py.
+          # Keep only well-formed ones, in order, inside the episode.
+          chapters = []
+          for ch in new.get("chapters") or []:
+              if not isinstance(ch, dict):
+                  continue
+              start, title = ch.get("start"), ch.get("title")
+              if (isinstance(start, (int, float)) and not isinstance(start, bool)
+                      and 0 <= start <= entry["durationSeconds"]
+                      and isinstance(title, str) and title.strip()):
+                  chapters.append({"start": round(float(start), 1), "title": " ".join(title.split())[:80]})
+          chapters.sort(key=lambda c: c["start"])
+          chapters = [c for i, c in enumerate(chapters) if i == 0 or c["start"] > chapters[i - 1]["start"]][:30]
+          if chapters:
+              chapters[0]["start"] = 0.0
+              entry["chapters"] = chapters
+              # Podcasting 2.0 chapters file, linked from the feed
+              json.dump({"version": "1.2.0",
+                         "chapters": [{"startTime": c["start"], "title": c["title"]} for c in chapters]},
+                        open(f"episodes/{date}.chapters.json", "w"), indent=2, ensure_ascii=False)
           try:
               episodes = json.load(open("episodes.json"))
           except FileNotFoundError:
@@ -143,6 +163,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
           git add episodes.json "episodes/$DATE.txt" feed.xml
+          [ -f "episodes/$DATE.chapters.json" ] && git add "episodes/$DATE.chapters.json"
           if git diff --cached --quiet; then echo "Nothing to commit"; exit 0; fi
           git commit -m "Episode $DATE"
           for attempt in 1 2 3; do
