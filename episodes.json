@@ -117,27 +117,5 @@
       "Apothecary Diaries film opens in Japan 11 December"
     ],
     "bytes": 17843663
-  },
-  {
-    "date": "2000-01-02",
-    "title": "Pipeline Test | Please Ignore | Back Soon",
-    "summary": "Test of the new publishing setup",
-    "durationSeconds": 12,
-    "audio": "https://audio.audaily.site/2000-01-02.mp3",
-    "script": "episodes/2000-01-02.txt",
-    "headlines": [
-      "Test episode, will be removed"
-    ],
-    "bytes": 148441,
-    "chapters": [
-      {
-        "start": 0.0,
-        "title": "Test Start"
-      },
-      {
-        "start": 6.8,
-        "title": "The Call"
-      }
-    ]
   }
 ]
