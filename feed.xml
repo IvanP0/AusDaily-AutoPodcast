@@ -55,6 +55,22 @@
       <podcast:transcript url="https://audaily.site/episodes/2026-12-10.txt" type="text/plain"/>
     </item>
     <item>
+      <title>Dawn of War IV | Game Informer Vault | Soul Teaser</title>
+      <itunes:title>Dawn of War IV | Game Informer Vault | Soul Teaser</itunes:title>
+      <itunes:subtitle>Fri 4 Dec</itunes:subtitle>
+      <guid isPermaLink="false">audaily-2026-12-04</guid>
+      <link>https://audaily.site/#2026-12-04</link>
+      <pubDate>Fri, 04 Dec 2026 09:30:00 +1100</pubDate>
+      <description>Heatwave, Monash IVF breach, Dawn of War IV, Game Informer Vault. Headlines: Extreme heatwave warning across NSW, total fire bans; Monash IVF confirms patient data was copied; Dawn of War IV launches to strong reviews; Rayman Legends Retold and Thief Remastered out; GameStop auctions the Game Informer Vault on eBay; Keighley teases 'Soul' tech for The Game Awards.</description>
+      <content:encoded><![CDATA[<p>Heatwave, Monash IVF breach, Dawn of War IV, Game Informer Vault</p><ul><li>Extreme heatwave warning across NSW, total fire bans</li><li>Monash IVF confirms patient data was copied</li><li>Dawn of War IV launches to strong reviews</li><li>Rayman Legends Retold and Thief Remastered out</li><li>GameStop auctions the Game Informer Vault on eBay</li><li>Keighley teases 'Soul' tech for The Game Awards</li></ul><p>Chapters:<br>0:00 Cold Open<br>0:59 Heatwave and New Cabinet<br>2:27 Monash IVF Breach<br>3:33 Economy and Gadgets<br>4:25 Dawn of War IV<br>7:19 Rayman Legends Retold<br>8:54 More New Releases<br>11:38 Game Informer Vault<br>14:53 The Soul Teaser<br>16:49 One-Star Corner<br>20:12 Predictions<br>22:09 Weekend Picks</p><p><a href="https://audaily.site/#2026-12-04">Transcript and headlines on audaily.site</a></p>]]></content:encoded>
+      <enclosure url="https://audio.audaily.site/2026-12-04.mp3" length="17194920" type="audio/mpeg"/>
+      <itunes:duration>1433</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://audaily.site/episodes/2026-12-04.txt" type="text/plain"/>
+      <podcast:chapters url="https://audaily.site/episodes/2026-12-04.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
       <title>Spotify Wrapped | Harry Potter on HBO | Cliff Booth</title>
       <itunes:title>Spotify Wrapped | Harry Potter on HBO | Cliff Booth</itunes:title>
       <itunes:subtitle>Thu 3 Dec</itunes:subtitle>

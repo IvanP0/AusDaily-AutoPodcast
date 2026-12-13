@@ -1,0 +1,53 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Cold Open"
+    },
+    {
+      "startTime": 59.6,
+      "title": "Heatwave and New Cabinet"
+    },
+    {
+      "startTime": 147.7,
+      "title": "Monash IVF Breach"
+    },
+    {
+      "startTime": 213.5,
+      "title": "Economy and Gadgets"
+    },
+    {
+      "startTime": 265.6,
+      "title": "Dawn of War IV"
+    },
+    {
+      "startTime": 439.6,
+      "title": "Rayman Legends Retold"
+    },
+    {
+      "startTime": 534.5,
+      "title": "More New Releases"
+    },
+    {
+      "startTime": 698.9,
+      "title": "Game Informer Vault"
+    },
+    {
+      "startTime": 893.0,
+      "title": "The Soul Teaser"
+    },
+    {
+      "startTime": 1009.4,
+      "title": "One-Star Corner"
+    },
+    {
+      "startTime": 1212.9,
+      "title": "Predictions"
+    },
+    {
+      "startTime": 1329.5,
+      "title": "Weekend Picks"
+    }
+  ]
+}

@@ -32,6 +32,73 @@
     "bytes": 18932028
   },
   {
+    "date": "2026-12-04",
+    "title": "Dawn of War IV | Game Informer Vault | Soul Teaser",
+    "summary": "Heatwave, Monash IVF breach, Dawn of War IV, Game Informer Vault",
+    "durationSeconds": 1433,
+    "audio": "https://audio.audaily.site/2026-12-04.mp3",
+    "script": "episodes/2026-12-04.txt",
+    "headlines": [
+      "Extreme heatwave warning across NSW, total fire bans",
+      "Monash IVF confirms patient data was copied",
+      "Dawn of War IV launches to strong reviews",
+      "Rayman Legends Retold and Thief Remastered out",
+      "GameStop auctions the Game Informer Vault on eBay",
+      "Keighley teases 'Soul' tech for The Game Awards"
+    ],
+    "bytes": 17194920,
+    "chapters": [
+      {
+        "start": 0.0,
+        "title": "Cold Open"
+      },
+      {
+        "start": 59.6,
+        "title": "Heatwave and New Cabinet"
+      },
+      {
+        "start": 147.7,
+        "title": "Monash IVF Breach"
+      },
+      {
+        "start": 213.5,
+        "title": "Economy and Gadgets"
+      },
+      {
+        "start": 265.6,
+        "title": "Dawn of War IV"
+      },
+      {
+        "start": 439.6,
+        "title": "Rayman Legends Retold"
+      },
+      {
+        "start": 534.5,
+        "title": "More New Releases"
+      },
+      {
+        "start": 698.9,
+        "title": "Game Informer Vault"
+      },
+      {
+        "start": 893.0,
+        "title": "The Soul Teaser"
+      },
+      {
+        "start": 1009.4,
+        "title": "One-Star Corner"
+      },
+      {
+        "start": 1212.9,
+        "title": "Predictions"
+      },
+      {
+        "start": 1329.5,
+        "title": "Weekend Picks"
+      }
+    ]
+  },
+  {
     "date": "2026-12-03",
     "title": "Spotify Wrapped | Harry Potter on HBO | Cliff Booth",
     "summary": "Pop Culture Thursday: a Victoria Cross for David Hore, David Jones store closures and the economy, then Spotify Wrapped, Harry Styles at Marvel Stadium, the Cliff Booth film, HBO's Harry Potter series and The Apothecary Diaries movie.",
