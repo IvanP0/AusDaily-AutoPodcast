@@ -1,0 +1,6 @@
+Chapter: Test Start
+Sam: This is a short test of the new publishing setup.
+Riley: The key now lives in GitHub, not in our scripts.
+Chapter: The Call
+Caller: Hi, it's Dave from Geelong, just checking the phone line works.
+Sam: Thanks Dave. See you tomorrow.
