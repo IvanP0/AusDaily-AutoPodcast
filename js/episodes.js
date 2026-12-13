@@ -132,7 +132,9 @@ function renderList() {
         item.querySelector(".month").textContent =
             d.toLocaleDateString("en-AU", { month: "short" });  // "Dec"
         item.querySelector(".episode-theme").textContent = themeFor(ep) ?? "";
-        renderTitle(item.querySelector(".episode-title"), ep.title);
+        // In the list, topics read as one line of text: "A · B · C"
+        item.querySelector(".episode-title").textContent =
+            ep.title.split("|").map((t) => t.trim()).filter(Boolean).join(" · ");
         item.querySelector(".episode-sub").textContent = ep.summary;
         item.querySelector(".episode-duration").textContent =
             formatMinutes(ep.durationSeconds);

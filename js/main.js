@@ -11,7 +11,8 @@
 //   share.js                      share button and #date links
 //   week.js                       "This week on AU Daily" card
 //   subscribe.js                  "Listen in your podcast app" card
-//   chapters.js                   "In this episode" chapter list
+//   chapters.js                   chapter list, seek bar ticks, current chapter
+//   layout.js                     three-column layout on wide screens
 // Shared pieces: dom.js (elements), state.js (shared data + the episode-change
 // event), format.js (helpers), themes.js (the weekly formats).
 //
@@ -26,6 +27,7 @@ import "./share.js";
 import "./week.js";
 import "./subscribe.js";
 import "./chapters.js";
+import "./layout.js";
 import { loadEpisodes } from "./episodes.js";
 
 loadEpisodes();

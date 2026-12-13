@@ -301,10 +301,49 @@ button {
   font-variant-numeric: tabular-nums;
 }
 
+/* Seek bar plus the chapter ticks drawn over its track */
+.seek-wrap {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+}
+
+.seek-ticks {
+  position: absolute;
+  left: 8px;              /* the thumb's centre travels from 8px to width - 8px */
+  right: 8px;
+  top: 50%;
+  height: 6px;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+.seek-tick {
+  position: absolute;
+  top: 0;
+  width: 2px;
+  height: 100%;
+  margin-left: -1px;
+  background: var(--surface-2);   /* a small gap cut into the track */
+}
+
+.now-chapter {
+  margin: 6px 0 0;
+  font-size: 12.5px;
+  color: var(--ink-soft);
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
 /* Range slider. JS sets --progress (e.g. "37%") so the filled part shows. */
 .seek {
   --progress: 0%;
   flex: 1;
+  width: 100%;
   height: 28px;
   margin: 0;
   background: transparent;
@@ -375,6 +414,26 @@ button {
   border-top: 1px solid var(--line);
   padding-top: 12px;
 }
+
+.chapters-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.chapters-toggle {
+  padding: 2px 0;
+  border: 0;
+  background: none;
+  color: var(--gum);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.chapters-toggle:hover { text-decoration: underline; }
+
+.chapters.is-collapsed .chapter-list li.is-far { display: none; }
 
 .chapters-title {
   margin: 0 0 6px;
@@ -570,6 +629,13 @@ button {
 .episode-title {
   font-weight: 600;
   transition: color 0.12s ease;
+  /* "Topic · Topic · Topic", three lines at most */
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  font-size: 15px;
+  line-height: 1.35;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
 }
 
 .episode-sub {
@@ -1113,6 +1179,7 @@ kbd {
     grid-template-columns: auto minmax(0, 1fr);
     grid-template-areas:
       "controls seek"
+      "controls now"
       "controls speed";
     align-items: center;
     column-gap: 28px;
@@ -1124,7 +1191,15 @@ kbd {
   .player-row { grid-area: controls; gap: 10px; }
   .seek-row { grid-area: seek; margin-top: 0; min-width: 0; }
   .seek { min-width: 0; }
-  .speed { grid-area: speed; margin-top: 0; justify-content: flex-end; }
+  .speed { grid-area: speed; margin-top: 0; justify-content: flex-end; justify-self: end; }
+
+  /* Current chapter under the seek bar, lined up with it */
+  .now-chapter {
+    grid-area: now;
+    margin: -4px 0 0;
+    padding-left: 50px;     /* past the current-time label */
+    text-align: left;
+  }
 
   .btn-play { width: 64px; height: 64px; }
   .btn-play svg { width: 30px; height: 30px; }
@@ -1181,8 +1256,90 @@ kbd {
   }
 }
 
+/* Mid-size desktops: chapters in two columns inside the episode card, all shown */
+@media (min-width: 1024px) and (max-width: 1599.98px) {
+  .chapter-list {
+    display: block;
+    columns: 2;
+    column-gap: 16px;
+  }
+  .chapter-list li { break-inside: avoid; }
+  .chapters.is-collapsed .chapter-list li.is-far { display: list-item; }
+  .chapters-toggle { display: none; }
+}
+
+/* Wide layout slots stay out of the way below 1600px */
+.script-slot, .panel { display: none; }
+
+/* ---------- Wide screens: three columns ---------- */
+/* Left: past episodes. Middle: the episode card, then the script.
+   Right: chapters, this week, podcast apps. js/layout.js moves the pieces. */
+@media (min-width: 1600px) {
+  .wrap { max-width: 1840px; }
+
+  main.wrap {
+    grid-template-columns: 380px minmax(0, 1fr) 400px;
+    grid-template-rows: auto 1fr;
+    column-gap: 40px;
+    row-gap: 24px;
+  }
+
+  .sidebar { grid-column: 1; grid-row: 1 / span 2; align-self: start; }
+
+  /* Room to spare: the current chapter shares the row with the speed buttons */
+  .player { grid-template-areas: "controls seek" "controls speed"; }
+  .now-chapter {
+    grid-area: speed;
+    justify-self: start;
+    align-self: center;
+    max-width: calc(100% - 250px);
+    margin: 0;
+  }
+  .latest { grid-column: 2; grid-row: 1; }
+  .script-slot { display: block; grid-column: 2; grid-row: 2; min-width: 0; }
+
+  .panel {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    grid-column: 3;
+    grid-row: 1 / span 2;
+    align-self: start;
+    position: sticky;
+    top: 24px;
+    max-height: calc(100vh - 48px);
+    overflow-y: auto;
+  }
+
+  /* Chapters as their own card, always the full list */
+  .panel .chapters {
+    margin: 0;
+    padding: 18px 18px 12px;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--surface);
+  }
+  .panel .chapters-title { font-family: var(--font-display); font-size: 16px; letter-spacing: -0.01em; margin-bottom: 8px; }
+  .panel .chapters.is-collapsed .chapter-list li.is-far { display: list-item; }
+  .panel .chapters-toggle { display: none; }
+
+  /* The script as a card under the episode */
+  .script-slot .transcript {
+    margin: 0;
+    padding: 18px 28px 20px;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--surface);
+    box-shadow: var(--shadow);
+  }
+  .script-slot .transcript-body { max-height: 70vh; }
+
+  /* The episode list gets the whole left column */
+  .archive .episode-list { max-height: none; }
+}
+
 /* Very wide screens: a bit more space for the sidebar */
-@media (min-width: 1400px) {
+@media (min-width: 1400px) and (max-width: 1599.98px) {
   main.wrap { grid-template-columns: minmax(0, 1fr) 400px; gap: 56px; }
 }
 
