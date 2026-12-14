@@ -13,6 +13,16 @@ is exact. The chapters are written next to the MP3 as <name>.chapters.json
 ([{"start": seconds, "title": ...}]) and embedded in the MP3 itself as ID3
 chapters, which Apple Podcasts and other apps show.
 
+Optional music, when MUSIC_DIR points at a folder of MP3s (fetched from the
+private R2 music bucket; the files are licensed for use in the show, never
+published on their own):
+    Music: break
+on its own line plays one full song there, with its own chapter
+("Music: Artist - Title"). Songs rotate by episode date. The theme track named
+in scripts/music.json opens the show under the first lines and closes it after
+the last. Without MUSIC_DIR (or with no songs in it), "Music:" lines are
+skipped and there's no intro or outro, so an episode always gets made.
+
 Gemini's multi-speaker mode takes at most two voices per request, so the hosts
 are generated together and each run of caller lines is generated on its own,
 then filtered to sound like a phone call.
@@ -21,7 +31,7 @@ Used by the AU Daily scheduled task each morning:
     GEMINI_API_KEY=... python3 scripts/tts.py script.txt "AU Daily YYYY-MM-DD.mp3"
 Needs ffmpeg. The API key comes from the environment; never commit it.
 """
-import base64, json, os, re, subprocess, sys, tempfile, time, urllib.request, urllib.error
+import base64, datetime, glob, json, os, random, re, subprocess, sys, tempfile, time, urllib.request, urllib.error
 
 MODEL = os.environ.get("TTS_MODEL", "gemini-3.8-flash-tts")
 HOSTS = {"Sam": "Puck", "Riley": "Zephyr"}
@@ -32,6 +42,10 @@ URL = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generate
 
 LINE_RE = re.compile(r"^(" + "|".join(SPEAKERS) + r"):\s*(.+)$")
 CHAPTER_RE = re.compile(r"^Chapter:\s*(.+)$", re.IGNORECASE)
+MUSIC_RE = re.compile(r"^Music:", re.IGNORECASE)
+MUSIC_CONFIG = os.path.join(os.path.dirname(os.path.abspath(__file__)), "music.json")
+VOICE_LUFS = -18      # each speech run, before the final loudnorm
+MUSIC_LUFS = -21      # songs and theme sit a little under the voices
 # Narrow band, a little grit: sounds like a phone line
 PHONE_FILTER = "highpass=f=300,lowpass=f=3400,acompressor=threshold=-18dB:ratio=3,volume=1.1"
 
@@ -42,14 +56,18 @@ def speaker(line):
 
 def segments(items):
     """Split the script into runs of host lines and runs of caller lines, each under
-    MAX_CHARS. A chapter marker always starts a new run; the run carries its title."""
+    MAX_CHARS. A chapter marker always starts a new run; the run carries its title.
+    A music marker ends the current run and yields ("music", None, None)."""
     buf, size, kind, chapter, pending = [], 0, None, None, None
     for item in items:
-        if isinstance(item, tuple):          # ("chapter", title)
+        if isinstance(item, tuple):          # ("chapter", title) or ("music",)
             if buf:
                 yield kind, "\n".join(buf), chapter
                 buf, size, chapter = [], 0, None
-            pending = item[1]
+            if item[0] == "music":
+                yield "music", None, None
+            else:
+                pending = item[1]
             continue
         ln = item
         k = "caller" if speaker(ln) == CALLER[0] else "hosts"
@@ -69,6 +87,72 @@ def duration(path):
     out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration",
                           "-of", "csv=p=0", path], capture_output=True, text=True, check=True)
     return float(out.stdout.strip())
+
+
+def ff(*args):
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *args], check=True)
+
+
+def song_title(path):
+    """'Wheres_LuLu_-_Make_It_Sound_Cool.mp3' -> 'Wheres LuLu - Make It Sound Cool';
+    'osynthw-80s-vice-synthwave-647709.mp3' -> 'osynthw - 80s Vice Synthwave'."""
+    name = os.path.splitext(os.path.basename(path))[0]
+    if "_-_" in name:
+        artist, title = name.split("_-_", 1)
+        return f"{artist.replace('_', ' ')} - {title.replace('_', ' ')}"
+    name = re.sub(r"-\d+$", "", name)
+    artist, _, title = name.partition("-")
+    title = " ".join(w if w[:1].isdigit() else w.capitalize() for w in title.split("-"))
+    artist = artist.replace("_", " ")
+    return f"{artist} - {title}" if title else artist
+
+
+def load_music(n_breaks, episode_date):
+    """Theme path and the songs for this episode, or (None, []) without music."""
+    folder = os.environ.get("MUSIC_DIR", "")
+    files = sorted(glob.glob(os.path.join(folder, "*.mp3"))) if folder else []
+    if not files:
+        if n_breaks:
+            print("no music available: skipping music breaks, intro and outro", file=sys.stderr)
+        return None, []
+    cfg = json.load(open(MUSIC_CONFIG)) if os.path.exists(MUSIC_CONFIG) else {}
+    theme = os.path.join(folder, cfg.get("theme", ""))
+    theme = theme if cfg.get("theme") and os.path.exists(theme) else None
+    if not theme:
+        print("theme track not found: no intro or outro", file=sys.stderr)
+    songs = [f for f in files if f != theme] or files
+    random.Random(2026).shuffle(songs)     # a fixed order, so the rotation is stable
+    start = episode_date.toordinal() * 3   # consecutive days use consecutive songs
+    picks = [songs[(start + j) % len(songs)] for j in range(n_breaks)] if n_breaks else []
+    return theme, picks
+
+
+def make_song(src, wav):
+    d = duration(src)
+    ff("-i", src, "-af", f"loudnorm=I={MUSIC_LUFS}:TP=-2,afade=t=in:d=1,"
+       f"afade=t=out:st={max(d - 3, 0):.2f}:d=3,apad=pad_dur=0.6", "-ar", "44100", "-ac", "1", wav)
+
+
+def add_intro(theme, first_wav, out_wav, lead=8.0):
+    """Theme opens the show; the first lines start over it as it fades away."""
+    ff("-t", f"{lead + 6:.1f}", "-i", theme, "-i", first_wav, "-filter_complex",
+       f"[0]loudnorm=I={MUSIC_LUFS}:TP=-2,afade=t=out:st={lead - 1:.1f}:d=6,aresample=44100,"
+       f"aformat=channel_layouts=mono[m];[1]adelay={int(lead * 1000)}:all=1[v];"
+       "[m][v]amix=inputs=2:duration=longest:normalize=0",
+       "-ar", "44100", "-ac", "1", out_wav)
+
+
+def make_outro(theme, wav, length=20.0):
+    """The end of the theme, after the sign-off."""
+    d = duration(theme)
+    ss = max(d - length, 0)
+    ff("-ss", f"{ss:.2f}", "-i", theme, "-af", f"loudnorm=I={MUSIC_LUFS}:TP=-2,afade=t=in:d=2,"
+       f"afade=t=out:st={max(d - ss - 4, 0):.2f}:d=4", "-ar", "44100", "-ac", "1", wav)
+
+
+def episode_date(script_path):
+    m = re.search(r"\d{4}-\d{2}-\d{2}", os.environ.get("EPISODE_DATE", "") or os.path.basename(script_path))
+    return datetime.date.fromisoformat(m.group(0)) if m else datetime.date.today()
 
 
 def ffmeta_escape(text):
@@ -131,25 +215,53 @@ def main(script_path, out_mp3):
         c = CHAPTER_RE.match(raw.strip())
         if c:
             lines.append(("chapter", c.group(1).strip()[:80]))
+            continue
+        if MUSIC_RE.match(raw.strip()):
+            lines.append(("music",))
     if not any(isinstance(ln, str) for ln in lines):
         sys.exit("no speaker lines found (expected " + ", ".join(f"'{s}:'" for s in SPEAKERS) + ")")
 
+    runs = list(segments(lines))
+    theme, songs = load_music(sum(1 for r in runs if r[0] == "music"), episode_date(script_path))
+    songs = iter(songs)
+
     tmp = tempfile.mkdtemp()
     wavs, chapters, elapsed = [], [], 0.0
-    for i, (kind, text, chapter) in enumerate(segments(lines), 1):
+    for i, (kind, text, chapter) in enumerate(runs, 1):
+        wav = os.path.join(tmp, f"s{i:03d}.wav")
+        if kind == "music":
+            song = next(songs, None)
+            if not song:
+                continue
+            print(f"segment {i} (music): {os.path.basename(song)}", file=sys.stderr)
+            make_song(song, wav)
+            chapters.append({"start": round(elapsed, 1), "title": "Music: " + song_title(song)})
+            wavs.append(wav)
+            elapsed += duration(wav)
+            continue
         if chapter:
             chapters.append({"start": round(elapsed, 1), "title": chapter})
         print(f"segment {i} ({kind}): {len(text)} chars", file=sys.stderr)
         audio, mime = (synth_caller if kind == "caller" else synth_hosts)(text, key)
         raw = os.path.join(tmp, f"s{i:03d}.bin")
         open(raw, "wb").write(audio)
-        wav = os.path.join(tmp, f"s{i:03d}.wav")
         src = ["-i", raw] if "wav" in mime else ["-f", "s16le", "-ar", "24000", "-ac", "1", "-i", raw]
         filters = (PHONE_FILTER + ",") if kind == "caller" else ""
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *src, "-af", filters + "apad=pad_dur=0.4",
-                        "-ar", "44100", "-ac", "1", wav], check=True)
+        if theme:   # level speech against the music
+            filters += f"loudnorm=I={VOICE_LUFS}:TP=-2,"
+        ff(*src, "-af", filters + "apad=pad_dur=0.4", "-ar", "44100", "-ac", "1", wav)
+        if theme and not wavs:   # the very first speech run: start it over the intro
+            intro = os.path.join(tmp, "intro.wav")
+            add_intro(theme, wav, intro)
+            wav = intro
         wavs.append(wav)
         elapsed += duration(wav)
+    if theme:
+        outro = os.path.join(tmp, "outro.wav")
+        make_outro(theme, outro)
+        chapters.append({"start": round(elapsed, 1), "title": "Outro"})
+        wavs.append(outro)
+        elapsed += duration(outro)
     lst = os.path.join(tmp, "list.txt")
     open(lst, "w").write("".join(f"file '{w}'\n" for w in wavs))
 

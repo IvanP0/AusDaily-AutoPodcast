@@ -109,10 +109,37 @@ jobs:
       - name: Make sure ffmpeg is installed
         run: command -v ffmpeg >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg; }
 
+      - name: Fetch the music
+        # The songs and theme live in the private R2 bucket audaily-music (licensed
+        # for use in the show, never published on their own). If anything goes
+        # wrong here the episode is still voiced, just without music.
+        if: env.HAVE_MP3 != 'yes'
+        continue-on-error: true
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: auto
+          AWS_REQUEST_CHECKSUM_CALCULATION: when_required
+          R2_ENDPOINT: https://${{ secrets.R2_ACCOUNT_ID }}.r2.cloudflarestorage.com
+          MUSIC_BUCKET: audaily-music
+        run: |
+          aws configure set default.s3.addressing_style path
+          aws configure set default.s3.preferred_transfer_client classic
+          mkdir -p music
+          aws s3 sync "s3://$MUSIC_BUCKET" music --endpoint-url "$R2_ENDPOINT" --exclude "*" --include "*.mp3" --only-show-errors
+          COUNT=$(ls music/*.mp3 2>/dev/null | wc -l)
+          echo "Music tracks: $COUNT"
+          if [ "$COUNT" -gt 0 ]; then
+            echo "MUSIC_DIR=$PWD/music" >> "$GITHUB_ENV"
+          else
+            echo "::warning::No music in $MUSIC_BUCKET; this episode has no music."
+          fi
+
       - name: Voice the script with Gemini TTS
         if: env.HAVE_MP3 != 'yes'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          EPISODE_DATE: ${{ env.DATE }}
         run: |
           [ -n "$GEMINI_API_KEY" ] || { echo "::error::GEMINI_API_KEY isn't set in the publish environment"; exit 1; }
           mkdir -p work
