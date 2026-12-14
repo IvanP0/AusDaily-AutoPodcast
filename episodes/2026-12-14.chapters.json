@@ -1,0 +1,45 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Cold Open"
+    },
+    {
+      "startTime": 92.3,
+      "title": "Bondi, One Year On"
+    },
+    {
+      "startTime": 179.6,
+      "title": "Record Low for Labor"
+    },
+    {
+      "startTime": 254.9,
+      "title": "Woolworths Still Offline"
+    },
+    {
+      "startTime": 350.6,
+      "title": "Heatwave Across the Country"
+    },
+    {
+      "startTime": 448.9,
+      "title": "AI Bosses at the G20"
+    },
+    {
+      "startTime": 608.1,
+      "title": "Predictions Check"
+    },
+    {
+      "startTime": 810.4,
+      "title": "Game Awards Reveals"
+    },
+    {
+      "startTime": 1089.6,
+      "title": "Retro Review: BioShock"
+    },
+    {
+      "startTime": 1485.8,
+      "title": "Wrap Up"
+    }
+  ]
+}

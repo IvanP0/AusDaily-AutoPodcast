@@ -1,5 +1,65 @@
 [
   {
+    "date": "2026-12-14",
+    "title": "Bondi One Year On | GTA 6 Wins GOTY | BioShock",
+    "summary": "Bondi anniversary, Game Awards, BioShock",
+    "durationSeconds": 1544,
+    "audio": "https://audio.audaily.site/2026-12-14.mp3",
+    "script": "episodes/2026-12-14.txt",
+    "headlines": [
+      "Australia marks one year since the Bondi terror attack",
+      "Newspoll: Labor's primary vote hits a record low of 25%",
+      "Woolworths online still down, cyber attacks cost $180m in sales",
+      "Heatwave: Birdsville hits 47.4C, Queensland heat peaks Wednesday",
+      "PM meets AI bosses at G20; OpenAI says no link to Aussie attacks",
+      "Game Awards: GTA 6 wins GOTY, Witcher 4, KOTOR and BioShock reveals"
+    ],
+    "bytes": 18536774,
+    "retro": "BioShock (2007)",
+    "chapters": [
+      {
+        "start": 0.0,
+        "title": "Cold Open"
+      },
+      {
+        "start": 92.3,
+        "title": "Bondi, One Year On"
+      },
+      {
+        "start": 179.6,
+        "title": "Record Low for Labor"
+      },
+      {
+        "start": 254.9,
+        "title": "Woolworths Still Offline"
+      },
+      {
+        "start": 350.6,
+        "title": "Heatwave Across the Country"
+      },
+      {
+        "start": 448.9,
+        "title": "AI Bosses at the G20"
+      },
+      {
+        "start": 608.1,
+        "title": "Predictions Check"
+      },
+      {
+        "start": 810.4,
+        "title": "Game Awards Reveals"
+      },
+      {
+        "start": 1089.6,
+        "title": "Retro Review: BioShock"
+      },
+      {
+        "start": 1485.8,
+        "title": "Wrap Up"
+      }
+    ]
+  },
+  {
     "date": "2026-12-11",
     "title": "Cyber Attack Wave | Mid-Year Budget | Game Awards",
     "summary": "Cyber attack wave, mid-year budget, The Game Awards",

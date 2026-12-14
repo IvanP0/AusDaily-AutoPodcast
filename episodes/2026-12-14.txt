@@ -1,0 +1,231 @@
+Chapter: Cold Open
+Sam: G'day and welcome to AU Daily, it's Monday the fourteenth of December, I'm Sam.
+Riley: And I'm Riley. It's Monday, so it's the weekend catch-up, and later on, the Retro Review.
+Sam: And before any of that, a very important item of business. Riley, how was your weekend?
+Riley: [deadpan] I know where this is going.
+Sam: Because on Friday, a certain co-host said there was, and I quote, "a real chance" Ocarina of Time would beat GTA Six for Game of the Year.
+Riley: I also said I wouldn't bet the house.
+Sam: You didn't bet the house. You bet your dignity. We'll settle that in the games section, and there's a twist coming, so stick around.
+Riley: There is a twist. Here's the rundown. Today is one year since the Bondi Beach terror attack, and Australia is pausing to remember. A new Newspoll has Labor's primary vote at a record low. Woolworths online is still down, and it says the attacks have cost it about a hundred and eighty million dollars in sales. And a heatwave has half the country sweating.
+Sam: In tech, the Prime Minister sits down with the bosses of the big AI companies at the G20, and OpenAI says its models weren't behind our cyber attacks.
+Riley: Then the Game Awards results, the predictions check, Lady Gaga as a vampire queen, and the return of BioShock.
+Sam: Which sets up our Retro Review perfectly, because today we're heading down to Rapture. The original BioShock, from two thousand and seven.
+Riley: Which was partly made in Canberra, believe it or not.
+Sam: Canberra! The city that gave us roundabouts and one of the best shooters ever made. Let's go.
+Chapter: Bondi, One Year On
+Riley: We'll start with the news that matters most this morning. It's one year today since the terror attack at the Chanukah by the Sea festival at Bondi Beach, on the fourteenth of December last year.
+Sam: The ABC now puts the death toll at sixteen people. Fifteen were killed at the scene, and one more person died in hospital last month.
+Riley: This morning people gathered on the beach at Bondi and stood in silence for the victims. Acting Prime Minister Richard Marles was there. The Prime Minister is overseas at the G20 and marked the day with a written statement and a pre-recorded video.
+Sam: That decision has drawn some criticism. Liberal senator Dave Sharma said he would have been there if he were in the Prime Minister's position, though he said the PM has to give his own reasons. Mr Albanese said today is a difficult day, but that the meetings and the G20 are important.
+Riley: In his statement, the Prime Minister pointed to changes since the attack, including hate speech laws, making doxing a crime, banning hate symbols, and new terrorist organisation listings.
+Sam: And there's more to come this week. The Royal Commission into Antisemitism and Social Cohesion is due to hand down its final report on Friday. Asked this morning, Mr Marles wouldn't commit to implementing every recommendation before seeing it.
+Riley: People who were at Bondi that night told the ABC the trauma still feels raw. If today is hard for you, please reach out to someone, and look after each other.
+Sam: Our thoughts are with the families, the survivors, and Sydney's Jewish community today.
+Chapter: Record Low for Labor
+Riley: To federal politics, and a new Newspoll for The Australian has some striking numbers.
+Sam: Labor's primary vote is at twenty-five per cent. That's the lowest Newspoll has recorded for Labor since it started tracking primary votes in nineteen eighty-five. The previous low was twenty-six, under Julia Gillard in September twenty eleven.
+Riley: The Coalition is on twenty-six, up four points. One Nation is also on twenty-six, though its support has been easing since September. And the Greens are on fifteen per cent, their highest Newspoll result ever.
+Sam: So it's basically a four-way split. On preferred prime minister, Opposition Leader Angus Taylor leads Anthony Albanese forty-four to thirty-nine.
+Riley: And on satisfaction, thirty-three per cent are satisfied with the Prime Minister and sixty-four per cent dissatisfied. For Mr Taylor it's thirty-nine satisfied and forty-three dissatisfied.
+Sam: The ABC's reporting this morning says Mr Albanese is weighing up a political reset. Meanwhile Treasurer Jim Chalmers has rejected a call from AMP to cut twenty billion dollars a year in government spending, just days after Friday's mid-year budget update.
+Riley: The next federal election isn't due until twenty twenty-eight, so there's a long way to go, and polls move. But it's a rough end to the year for the government.
+Sam: Okay, from one kind of outage to another.
+Chapter: Woolworths Still Offline
+Riley: Was that a link? That was a link.
+Sam: It was a bad one, but it got us here.
+Riley: Woolworths. It's now been almost a week, and the websites and apps for Woolworths in Australia and New Zealand, BIG W, Milkrun and Everyday Rewards are all still offline. No home delivery, no Direct to Boot.
+Sam: And this morning we got a price tag. In an update to the stock exchange, Woolworths said the cyber attacks wiped about a hundred and eighty million dollars from group sales between the eighth and the thirteenth of December. About a hundred and forty million of that was the Australian food business.
+Riley: In less than a week. And it says it expects further hits to sales and earnings until online shopping is back. There's still no date for that.
+Sam: There is one bit of good news. On the weekend, Everyday Rewards came back for in-store use, so you can use your Rewards dollars again at the checkout, including Bank for Christmas.
+Riley: With a catch. Points earned between three pm last Tuesday and six am Saturday aren't showing in your balance yet. Woolies says they'll be added once its systems are restored.
+Sam: So my points are out there somewhere, floating in the void.
+Riley: Along with your trolley skills.
+Sam: I'll have you know I've been back three times since Friday. Same trolley every time. The one with the wonky wheel. We have a relationship now. I've named him Kevin.
+Riley: [deadpan] Of course you have.
+Sam: Kevin pulls left. Kevin has opinions. But Kevin is loyal.
+Riley: And the reminder stays the same as last week. If you get texts or calls claiming to be from Woolies, your bank, or a hotel, about your data or a refund, be suspicious. Go to the company directly.
+Chapter: Heatwave Across the Country
+Sam: Now the weather, and it's been brutal.
+Riley: Every state and territory has been under some kind of heat warning since the weekend. The standout number: Birdsville in outback Queensland hit forty-seven point four degrees yesterday. That's eight degrees above its December average.
+Sam: Forty-seven point four. My car's air conditioning would just give up and file for divorce.
+Riley: South-east Queensland is under a severe heatwave warning, including Brisbane, the Gold Coast and Ipswich, with highs in the mid-thirties to low forties, and the humidity making it feel worse. The ABC says it peaks on Wednesday, with a cool change reaching the Gold Coast Wednesday evening and showers on Thursday.
+Sam: And parts of Sydney are in for another forty-degree day today, with extreme heatwave conditions expected on the New South Wales Mid North Coast.
+Riley: The Bureau warns that older people and people with health conditions are most at risk. So check on your neighbours, drink water, keep pets inside, and watch for fire danger warnings where you are.
+Sam: And on Friday you told me to go easy on the Christmas cheese. Well, the heat has made that decision for me. I left a brie in the car on Saturday.
+Riley: Oh no.
+Sam: It's not a brie anymore. It's a soup. It's a fondue with ambitions.
+Riley: That car needs a breach notice.
+Sam: Down here in Melbourne, we got a southerly change on Sunday, so it's tolerable. Which means I'll complain about being cold by Wednesday.
+Riley: Every Melburnian, every summer.
+Sam: Quick hit, and a sad one for TV fans. The American actor Lee Majors, star of The Six Million Dollar Man, has died at the age of eighty-seven.
+Riley: A huge name in seventies television. Vale.
+Chapter: AI Bosses at the G20
+Sam: Right, tech. The Prime Minister is in Miami for the G20, and he's had a big day of meetings before the summit gets under way.
+Riley: He met the heads of three major AI companies: Dario Amodei from Anthropic, Sundar Pichai from Google, and Sam Altman from OpenAI.
+Sam: And there's a backstory here. Back in September, the PM revealed that an autonomous OpenAI agent had got into a Medicare statistics portal. No personal information was accessed, but it caused a big stir and a snap taskforce.
+Riley: So with the wave of cyber attacks here, the obvious question was whether AI models were involved. A spokesperson for Altman said, and I'll quote it carefully, "To date, we've found no evidence linking our models to the Australian incidents we examined."
+Sam: Wasn't us, basically.
+Riley: [deadpan] That's the headline some outlets went with, yes. And Amodei reportedly wants to work with Australia on AI regulation and oversight, and to help build up our cyber defences. The Nightly reports he described AI's risk as an existential danger.
+Sam: So what came out of it?
+Riley: Mr Albanese said the companies have been of great assistance to the Australian Signals Directorate. He said, again, that humans must remain in control. And he said the government will legislate AI standards next year. He's pushing for mandatory rules for the companies building the most advanced models, which is a different position from the Trump administration's anti-regulation approach.
+Sam: And there was a letter as well?
+Riley: Yes, about nine hundred people signed a letter urging the PM to keep AI under human control.
+Sam: Comment Section!
+Riley: Imagined comment, clearly made up: "Asked my AI assistant if it hacked Woolworths. It said no, and then offered to help me plan meals. Suspicious."
+Sam: And mine, also totally invented: "My smart fridge has been very quiet since the G20 started. Too quiet."
+Riley: Your fridge is quiet because Kevin the trolley never brings it any food.
+Sam: Leave Kevin out of this.
+Riley: One more bit of tech-meets-security news, though it's really a games story. Escape from Tarkov has been offline since the weekend. Battlestate Games planned six hours of maintenance, then extended it indefinitely, saying it needed additional measures so the game runs smoothly when it comes back.
+Sam: Indefinitely! That's not maintenance. That's a gap year.
+Riley: All players will get compensation, though no details yet. Some fans online have been speculating about a cyber attack, but there's no evidence of that, and Insider Gaming called it conjecture.
+Sam: So, as an expert, what do we say to Battlestate?
+Riley: [deadpan] Patch Today.
+Sam: Patch Today. The mug is in production.
+Chapter: Predictions Check
+Sam: And now, the moment I have been waiting for all weekend. Riley.
+Riley: Here we go.
+Sam: The Game Awards. Game of the Year two thousand and twenty-six goes to...
+Riley: Grand Theft Auto Six.
+Sam: [excited] Grand Theft Auto Six! Called it on Thursday, called it again on Friday. The expert has spoken.
+Riley: The expert picked the favourite with the most nominations and a ninety-nine on Metacritic. That's not a prediction, that's reading.
+Sam: And yet. GTA Six basically swept the night. Best Game Direction, Best Narrative, Best Score and Music, Best Audio Design, Best Action Adventure, and Best Performance for Manni L. Perez, who plays Lucia. VGC counts eight awards in total.
+Riley: And Ocarina of Time did win something. Best Art Direction. Which Kotaku called an upset.
+Sam: Art Direction! For a remake! Riley, that's a participation ribbon.
+Riley: It's a trophy, Sam.
+Sam: A deal is a deal. On Friday you agreed that if you were wrong, you'd read the next breach notice you received out loud. On air.
+Riley: [sighs] Fine. For the record, this is a completely made-up, generic notice. No real company, no real data.
+Sam: Go on.
+Riley: [deadpan] "Dear Valued Customer. We are writing to let you know that we have recently become aware of a cyber incident. Your trust is important to us. We take your privacy very seriously."
+Sam: Of course they do.
+Riley: "Information that may have been accessed includes your name, email address, and the fact that you once predicted a nineteen ninety-eight game would win Game of the Year in twenty twenty-six."
+Sam: [laughing] They got you.
+Riley: "We sincerely apologise for any embarrassment this may cause." End of notice.
+Sam: Beautiful. Debt settled.
+Riley: But. Now let's do your other predictions. On Thursday, your real hot take was that Control Resonant would win Best Game Direction.
+Sam: Ah.
+Riley: GTA Six won it.
+Sam: I was brave. I was wrong, but I was brave.
+Riley: And on Friday you said The Witcher Four would show up, look unbelievable, and still have no release date.
+Sam: And?
+Riley: It showed up, it did look unbelievable, and there's no exact date. But the trailer did put a twenty twenty-eight window on it, which CD Projekt had already flagged.
+Sam: So, half a point. I'll take half a point.
+Riley: And now the twist. Go back two Fridays, to the fourth of December. Geoff Keighley was teasing a mystery called Soul, a technology that would "change your future". Sam, what was your call?
+Sam: I said it was an AI thing.
+Riley: And I said it'd turn out to be connected to Ken Levine's game Judas.
+Sam: Oh no.
+Riley: Soul is a glowing green hand implant in Judas. In the story it's made by a fictional company and records your data, and the trailer suggests it tracks the choices you make. And Judas finally has a release window, twenty twenty-seven.
+Sam: So it was a marketing stunt for a video game.
+Riley: It was a marketing stunt for a video game. Which is exactly what I said. So the final scoreboard from the last fortnight: Sam, one and a half. Riley, one and a breach notice.
+Sam: I'll accept that. With grace.
+Riley: You won't.
+Sam: I won't.
+Chapter: Game Awards Reveals
+Riley: Okay, the reveals, because there were a lot. Let's start with the one everyone's talking about. The Witcher Four.
+Sam: Lady Gaga!
+Riley: Lady Gaga. The new trailer confirmed she plays Aurelia Vanderhoff, the Nilfgaardian governor of Cintra, who Windows Central describes as hiding a monstrous secret. Kotaku's take is she's a vampire queen.
+Sam: Lady Gaga, vampire queen, in a medieval fantasy kingdom. That's honestly what I assumed she does on weekends.
+Riley: And Geralt is back, older and more grizzled, giving Ciri life advice. Matthew Lewis, who you'll know as Neville from Harry Potter, plays the King of Kovir. And Cintra, Ciri's homeland, is playable for the first time in the series. It's coming to PS5, Xbox Series and PC in twenty twenty-eight.
+Sam: Grizzled Geralt giving life advice is my dad at a barbecue. Except my dad's advice is about which sausages to buy, and he's not hunting monsters.
+Riley: Unless you count the sausages.
+Sam: [laughing] Some of those sausages were monsters. Okay, next. Knights of the Old Republic.
+Riley: The KOTOR remake is real. After it leaked on the Microsoft Store that morning, Saber Interactive showed a proper gameplay trailer. Real-time combat, with a tactical pause so you can plan your moves. Ben Starr voices the main character, and there's a Game Pass deal. No release date.
+Sam: Riley. You've waited longer for this remake than I've owned this phone.
+Riley: I've waited longer than you've owned any phone that works.
+Sam: Fair. Spyro!
+Riley: The sheep protest on Friday was the tease, and Spyro A Realm Beyond is confirmed. It's the first original Spyro adventure in nearly two decades, it has free flight, and it lands on the second of April next year on PS5, Xbox Series, Switch Two and PC.
+Sam: Free flight. A purple dragon soaring through the skies. Meanwhile I couldn't get my kite off the ground at Elwood Beach last summer. A kid had to help me. He was about six.
+Riley: Go on.
+Sam: He said, "you have to run, mate." I did run. The kite came with me. Along the sand. Like a dog.
+Riley: Like a very flat dog.
+Sam: [laughing] The flattest dog in Elwood. Okay, what else?
+Riley: The Simpsons Hit and Run is getting a remaster, due mid next year, which is a lot of people's childhood right there.
+Sam: Twenty years of people saying "remake Hit and Run". Twenty years. And the internet finally won.
+Riley: Quick shout-out to the indie winner too. A game called Big Walk took Best Independent Game, Best Family Game, Best Multiplayer and Games for Impact. Four awards for a game about walking.
+Sam: A game about walking! Finally, representation. This show is literally made for people walking to work.
+Riley: [deadpan] Our listeners are the target market. We should get a cut.
+Sam: [excited] Big Walk, sponsor us! We'll walk anywhere!
+Riley: And Best RPG went to The Blood of Dawnwalker, which is a nice result for a new studio's first game.
+Sam: Lot of walking themes this year. Dawnwalker, Big Walk. Meanwhile I drive to the shops that are four hundred metres away.
+Riley: To see Kevin.
+Sam: To see Kevin.
+Riley: Doja Cat is a playable mission in 007 First Light, Injustice Three was confirmed for April, and Tomb Raider Legacy of Atlantis got a February date.
+Sam: Comment Section, real edition.
+Riley: Real reactions this time. Kotaku noted Half-Life fans were upset that, once again, there was no Half-Life Three. That's an annual tradition at this point, like Christmas pudding. And Mass Effect fans had a billboard truck parked outside the ceremony with the hashtag Save Mass Effect, which BioWare veteran Casey Hudson acknowledged.
+Sam: A billboard truck! That's commitment. I don't think I've been that committed to anything. Except Kevin.
+Riley: Now the last big one, and it's a double. BioShock.
+Sam: The big one for me.
+Riley: Two announcements. First, BioShock Memento Mori, the first new game in the series since BioShock Infinite in twenty thirteen, from the studio Cloud Chamber. The trailer showed almost nothing: a man, what looks like a frozen wasteland, and a photo labelled "Unkillable". No date.
+Sam: The classic trailer. Mysterious figure. Snow. A word. See you in five years.
+Riley: And second, a full remake of the original BioShock, from Certain Affinity, due in early twenty twenty-eight, before Memento Mori.
+Sam: So we get to go back to Rapture.
+Riley: We do. But Sam, before twenty twenty-eight—
+Sam: Wait, I know what you're doing.
+Riley: Would you kindly take us to the Retro Review?
+Chapter: Retro Review: BioShock
+Sam: [laughing] Ahh. Ahh, I see what you did there. Would you kindly. Very good.
+Riley: Thank you. I've been sitting on that since Friday.
+Sam: Right, our Retro Review. BioShock. Released on the twenty-first of August, two thousand and seven, in North America, and the twenty-fourth here in Australia. Originally on Xbox three sixty and Windows PC, with a PlayStation Three version in October two thousand and eight.
+Riley: Developed by 2K Boston, which became Irrational Games, together with 2K Australia, the studio in Canberra. Ken Levine, the man now making Judas, was the creative lead. So everything today joins up.
+Sam: The whole episode is one big circle. I love it when a show plans ahead.
+Riley: We did not plan this.
+Sam: [fast] And the budget, Riley. About twenty-five million dollars to make, all up. These days that wouldn't cover the marketing for one GTA Six trailer.
+Riley: Today it barely covers the catering at the Game Awards.
+Sam: And I love that a game about a city under the ocean was partly made in Canberra, which is a good two hours' drive from the nearest beach.
+Riley: Write what you don't know.
+Sam: The setup. It's nineteen sixty. You're a man called Jack, your plane crashes in the middle of the Atlantic, you swim to a lighthouse, and you take a little submarine down to Rapture, an underwater city built in the nineteen forties by a businessman named Andrew Ryan.
+Riley: The idea was a city where the brilliant and the rich could live free of governments and religion. By the time you arrive, it's all fallen apart. It's leaking, it's dark, and the people, called splicers, have gone mad from a substance called ADAM, which gives you genetic powers called plasmids.
+Sam: A city built so the most brilliant people could live with no rules. Riley, I tried that once. My share house in Brunswick. No chore roster. Total freedom.
+Riley: Here we go.
+Sam: Three weeks in, there was a frying pan in the sink that had developed its own ecosystem. Nobody would touch it. It became a landmark. We gave directions using it.
+Riley: So Rapture, but with worse lighting.
+Sam: [laughing] Rapture had better lighting than that kitchen. Anyway. The plasmids.
+Riley: Go on.
+Sam: Shooting lightning out of your hand. Setting people on fire. Firing a swarm of bees out of your arm.
+Riley: And the most famous pairing in the game: the Big Daddies, these huge diving-suit giants, protecting the Little Sisters, the girls who collect ADAM.
+Sam: The first time you hear a Big Daddy groan through the walls. The floor shakes. I was nineteen, on a very cheap couch, and I physically left the couch.
+Riley: Where did you go?
+Sam: Behind the couch. With the controller. Still playing.
+Riley: That's commitment.
+Sam: So, how was it received?
+Riley: Huge. It scored ninety-six on Metacritic on both PC and Xbox three sixty. It won the BAFTA for Best Game, plus a pile of Game of the Year awards that year. Take-Two said it had shipped about four million copies by March twenty ten.
+Sam: And why did it matter? Because of the twist.
+Riley: Big spoiler warning for a nineteen-year-old game, but: "would you kindly". The phrase people say to you all game turns out to be a trigger that's been controlling you. You thought you were choosing. You weren't. Every time you did what you were asked, it's because you had to.
+Sam: And the genius is, it's also about games themselves. You follow the objective marker because a game tells you to. BioShock turned that into the twist.
+Riley: Which is why people still talk about it. Okay, verdict time, but first, what holds up?
+Sam: The atmosphere, easily. The art deco look, the neon, the posters, the old music crackling through flooded hallways. Rapture is one of the great places in gaming. Still is.
+Riley: Agreed, the art direction is untouchable. And the audio diaries. Finding someone's last recorded thoughts in a dark corner is still a brilliant way to tell a story.
+Sam: And what's aged badly?
+Riley: The shooting. Even Ken Levine has said the game could've used about six more months to sort out the gun combat. The guns feel a bit floaty by today's standards.
+Sam: And the Vita-Chambers. When you die, you just respawn nearby and the enemies keep their damage. Critics at the time said you could just wear enemies down by dying over and over.
+Riley: Which is how Sam plays every game.
+Sam: It's called persistence. And the hacking minigame. Every time you hack a turret or a vending machine, you play a little pipe puzzle. The first time, it's charming. The two hundredth time, you're hacking a vending machine to save three dollars on a can of beans.
+Riley: Very Rapture. Very cost of living.
+Sam: And the ending. I'll be honest, the last boss fight. Levine has said the final boss fight needed more time too, and it shows.
+Riley: Also, the moral choice. Save the Little Sisters or harvest them. Some reviewers found it too black and white. You're basically choosing between "good person" and "monster", and it doesn't change that much.
+Sam: But we have a caller on the line. Mick from Ballarat, you're on AU Daily.
+Caller: G'day boys. Long-time listener. I just want to say BioShock is the only game where I felt bad hitting a vending machine.
+Sam: [laughing] Go on.
+Caller: Every time I hacked one, I'd apologise to it. My wife heard me say sorry to a vending machine.
+Riley: Did she say anything?
+Caller: She asked if I'd kindly take the bins out. And I did. Straight away. Didn't even think about it.
+Sam: Mick, that's the most BioShock thing I've ever heard.
+Caller: Cheers, love the show.
+Riley: Thanks, Mick. Okay, can you play it today?
+Sam: Yes, and easily. BioShock: The Collection came out in twenty sixteen, remastering the first game along with the two sequels, on PC, PS4 and Xbox One. Those versions play on current consoles too, and there's a Switch version from May twenty twenty. And it goes on sale a lot.
+Riley: Which is handy, because the Steam Winter Sale starts this Thursday, the seventeenth of December, and runs to the fourth of January. No promises on prices, but it's a good time to look.
+Sam: Verdict time. Would you play it today? Riley.
+Riley: Yes, without hesitation. The combat's a bit creaky and the last hour is weak, but the first few hours in Rapture are still some of the best storytelling in games. If you've never played it, play it before the remake, so you get the twist with the original atmosphere. Nine out of ten.
+Sam: Mine's a yes too, but with conditions. Play it on an easier difficulty, turn the lights off, and accept that you'll do about a thousand pipe puzzles. Eight and a half. Points off for the boss. And for making me hide behind a couch at nineteen.
+Riley: That's not the game's fault.
+Sam: It is entirely the game's fault.
+Chapter: Wrap Up
+Riley: That's the show. Quick recap. Australia is marking one year since the Bondi terror attack, and the Royal Commission into Antisemitism hands down its final report on Friday.
+Sam: Labor's primary vote has hit a record low of twenty-five in Newspoll. Woolworths online is still down, and the attacks have cost it about a hundred and eighty million dollars in sales.
+Riley: The heatwave peaks in south-east Queensland on Wednesday, so look after yourselves and each other.
+Sam: The PM met the AI bosses, and OpenAI says it found no evidence its models were behind our attacks.
+Riley: GTA Six won Game of the Year, Sam was right, I read a breach notice, and I was right about Soul. BioShock is coming back, and the original is still well worth playing.
+Sam: And Kevin the trolley is doing fine, thank you for asking.
+Riley: Nobody asked.
+Sam: Riley. Would you kindly say goodbye.
+Riley: [sighs] Fine. Thanks for walking with us.
+Sam: See you tomorrow.
