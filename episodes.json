@@ -1,5 +1,80 @@
 [
   {
+    "date": "2026-12-15",
+    "title": "Australia Post Data Listed | Woolworths Slides | KOTOR",
+    "summary": "Australia Post data, Woolworths fallout, Tarkov",
+    "durationSeconds": 2406,
+    "audio": "https://audio.audaily.site/2026-12-15.mp3",
+    "script": "episodes/2026-12-15.txt",
+    "headlines": [
+      "Stolen Australia Post data advertised on the dark web",
+      "Woolworths shares fall again as online shopping stays down",
+      "Treasury paper floats cuts to home building rules",
+      "State of the Climate: Australia 1.6 degrees warmer since 1910",
+      "NemesIIS: critical Microsoft IIS bug exploited within hours",
+      "KOTOR remake details, Tarkov returns, Nintendo targets eShop junk"
+    ],
+    "bytes": 28883789,
+    "chapters": [
+      {
+        "start": 0.0,
+        "title": "Cold Open"
+      },
+      {
+        "start": 114.2,
+        "title": "Woolworths Fallout Grows"
+      },
+      {
+        "start": 289.1,
+        "title": "Building Code Shake-Up"
+      },
+      {
+        "start": 452.7,
+        "title": "Climate Report and G20"
+      },
+      {
+        "start": 655.3,
+        "title": "Quick Hits and the Walk"
+      },
+      {
+        "start": 749.3,
+        "title": "Music: osynthw - 80s Vice Synthwave"
+      },
+      {
+        "start": 864.6,
+        "title": "Australia Post Breach"
+      },
+      {
+        "start": 1124.7,
+        "title": "NemesIIS Bug and an Arrest"
+      },
+      {
+        "start": 1386.0,
+        "title": "iOS 27.3 and Health Age"
+      },
+      {
+        "start": 1606.8,
+        "title": "Music: lnplusmusic - Jazz Jazz Music"
+      },
+      {
+        "start": 1698.6,
+        "title": "Tarkov Returns"
+      },
+      {
+        "start": 1795.3,
+        "title": "KOTOR Remake Details"
+      },
+      {
+        "start": 1925.2,
+        "title": "Nintendo's Junk Crackdown"
+      },
+      {
+        "start": 2191.7,
+        "title": "Steam Sale and Lumines"
+      }
+    ]
+  },
+  {
     "date": "2026-12-14",
     "title": "Bondi One Year On | GTA 6 Wins GOTY | BioShock",
     "summary": "Bondi anniversary, Game Awards, BioShock",

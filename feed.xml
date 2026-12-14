@@ -23,7 +23,23 @@
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Mon, 14 Dec 2026 09:30:00 +1100</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 09:30:00 +1100</lastBuildDate>
+    <item>
+      <title>Australia Post Data Listed | Woolworths Slides | KOTOR</title>
+      <itunes:title>Australia Post Data Listed | Woolworths Slides | KOTOR</itunes:title>
+      <itunes:subtitle>Tue 15 Dec</itunes:subtitle>
+      <guid isPermaLink="false">audaily-2026-12-15</guid>
+      <link>https://audaily.site/#2026-12-15</link>
+      <pubDate>Tue, 15 Dec 2026 09:30:00 +1100</pubDate>
+      <description>Australia Post data, Woolworths fallout, Tarkov. Headlines: Stolen Australia Post data advertised on the dark web; Woolworths shares fall again as online shopping stays down; Treasury paper floats cuts to home building rules; State of the Climate: Australia 1.6 degrees warmer since 1910; NemesIIS: critical Microsoft IIS bug exploited within hours; KOTOR remake details, Tarkov returns, Nintendo targets eShop junk.</description>
+      <content:encoded><![CDATA[<p>Australia Post data, Woolworths fallout, Tarkov</p><ul><li>Stolen Australia Post data advertised on the dark web</li><li>Woolworths shares fall again as online shopping stays down</li><li>Treasury paper floats cuts to home building rules</li><li>State of the Climate: Australia 1.6 degrees warmer since 1910</li><li>NemesIIS: critical Microsoft IIS bug exploited within hours</li><li>KOTOR remake details, Tarkov returns, Nintendo targets eShop junk</li></ul><p>Chapters:<br>0:00 Cold Open<br>1:54 Woolworths Fallout Grows<br>4:49 Building Code Shake-Up<br>7:32 Climate Report and G20<br>10:55 Quick Hits and the Walk<br>12:29 Music: osynthw - 80s Vice Synthwave<br>14:24 Australia Post Breach<br>18:44 NemesIIS Bug and an Arrest<br>23:06 iOS 27.3 and Health Age<br>26:46 Music: lnplusmusic - Jazz Jazz Music<br>28:18 Tarkov Returns<br>29:55 KOTOR Remake Details<br>32:05 Nintendo's Junk Crackdown<br>36:31 Steam Sale and Lumines</p><p><a href="https://audaily.site/#2026-12-15">Transcript and headlines on audaily.site</a></p>]]></content:encoded>
+      <enclosure url="https://audio.audaily.site/2026-12-15.mp3" length="28883789" type="audio/mpeg"/>
+      <itunes:duration>2406</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://audaily.site/episodes/2026-12-15.txt" type="text/plain"/>
+      <podcast:chapters url="https://audaily.site/episodes/2026-12-15.chapters.json" type="application/json+chapters"/>
+    </item>
     <item>
       <title>Bondi One Year On | GTA 6 Wins GOTY | BioShock</title>
       <itunes:title>Bondi One Year On | GTA 6 Wins GOTY | BioShock</itunes:title>

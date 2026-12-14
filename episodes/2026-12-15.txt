@@ -1,0 +1,411 @@
+Chapter: Cold Open
+Sam: ...and I'm telling you, Riley, the man looked me in the eye and said, "There is no trolley called Kevin."
+Riley: Because there isn't. You named him. On Saturday.
+Sam: He was right there in the trolley bay. Wonky wheel, pulls left, sense of purpose. I walked in last night and he was gone.
+Riley: Maybe Kevin moved on. Maybe Kevin's at Coles now.
+Sam: You don't know Kevin. Kevin's loyal. Kevin pulls left, and Coles is on the right.
+Riley: That's not how trolleys work.
+Sam: That's exactly how Kevin works.
+Sam: [quietly] Don't even say that.
+Riley: Oh, we're on. Morning, it's Tuesday the fifteenth of December, this is AU Daily, I'm Riley.
+Sam: And I'm Sam, a man in mourning for a shopping trolley.
+Riley: It's Tuesday, so it's Cyber and Tech Tuesday, which this month is less of a theme and more of a weather report.
+Sam: [deadpan] Today's cyber forecast: breaches, with a chance of more breaches.
+Riley: Here's the rundown. Woolworths shares take another tumble as the cost of the cyber attacks grows, and staff are hand-writing hot chicken labels.
+Sam: The hot chickens! We'll get to the hot chickens.
+Riley: The federal government is floating cuts to building rules, and laundries and wheelchair ramps are on the list. The new State of the Climate report is out. And Vladimir Putin turns up at the G20 on a video screen.
+Sam: In tech, our Breach of the Week, explained: Australia Post's stolen data turns up for sale on the dark web, and the price is insultingly low.
+Riley: Plus the Microsoft server bug with a supervillain name, an arrest in Morocco, and the new iPhone update that tells you your Health Age.
+Sam: I'm going to be a hundred and four, I can feel it.
+Riley: And in games, Escape from Tarkov is back from its gap year, new details on the Knights of the Old Republic remake, Nintendo declares war on junk games, and a correction about the Steam sale.
+Sam: A correction? We don't make mistakes. We're experts.
+Riley: We'll get to it. Let's go.
+Chapter: Woolworths Fallout Grows
+Riley: Woolworths first, because the numbers keep getting worse.
+Sam: Yesterday on the show we had the big one. About a hundred and eighty million dollars in lost sales in less than a week.
+Riley: And then the market had its say. Woolworths shares fell about four point seven per cent yesterday. That's on top of losing more than six per cent the week before.
+Sam: So investors heard "a hundred and eighty million" and went, nope.
+Riley: Pretty much. And Woolworths has warned there'll be more hits to sales and earnings until online shopping is back. There's still no date for that.
+Sam: Still nothing? It's been a week since they pulled the plug.
+Riley: The websites and apps for Woolies, Big W and Milkrun are all still offline. The stores are open, but a lot of the systems behind them are running by hand.
+Sam: Which brings us to the hot chickens.
+Riley: It does. The Guardian got hold of a staff notice from last week. It said more than twenty internal systems were down or unavailable.
+Sam: Twenty!
+Riley: Inventory, markdowns, delivery fleet, the scan-and-go trolleys, even CCTV access. And hot food production.
+Sam: The scan-and-go trolleys. The smart trolleys went down. You know which trolley didn't go down?
+Riley: Here we go.
+Sam: Kevin. Kevin is analogue. Kevin can't be hacked. Kevin has one wheel that doesn't work and zero wi-fi.
+Riley: Kevin is the most secure system in the building.
+Sam: And they got rid of him!
+Riley: So the hot chicken bit. Because the automatic temperature monitoring was disrupted, staff were told to record the temperatures of whole chickens and roast products by hand. And hot food labels had to be written out by hand too.
+Sam: That's honestly kind of beautiful. Somewhere in Melbourne, a teenager in a Woolies polo is holding a thermometer in a chook, writing "seventy-five degrees, looks great" on a clipboard.
+Riley: That's the food safety system in twenty twenty-six. A pen.
+Sam: [excited] The pen can't be hacked either. Pens and Kevin. That's the future.
+Riley: Clipboards are back. Microfilm's back. Next week we'll be paying in shillings.
+Riley: On the serious side, it's hurting suppliers too. A South Australian drinks company, Nippy's, told the ABC it could lose up to fifty thousand dollars a week. It's got about twenty-four pallets of juice and milk products sitting there, waiting to be collected.
+Sam: Oof. That's a lot of juice with nowhere to go.
+Riley: And shoppers are still seeing gaps on shelves. Woolworths says the worst-hit areas include south-east Queensland, Adelaide, metro Sydney, and greater Melbourne.
+Sam: So if you're walking past a Woolies this morning and thinking of grabbing milk for the office, maybe have a plan B.
+Riley: Woolworths says stock is flowing into stores, and it has notified its insurers, since it has a policy that covers cyber events.
+Sam: Insurance for cyber attacks. My insurance doesn't even cover the brie I left in the car.
+Riley: Nobody's insurance covers that, Sam. That was a choice.
+Chapter: Building Code Shake-Up
+Riley: Next, housing. And this one's got people arguing.
+Sam: Go on.
+Riley: The ABC has reported on a Treasury options paper about cutting back the National Construction Code. That's the national rulebook for how new homes get built.
+Sam: And the idea is cheaper houses.
+Riley: That's the idea. The Productivity Commission has estimated the code adds well over a hundred thousand dollars to the cost of building a house. The government says some of these changes could cut tens of thousands of dollars.
+Sam: So what's actually on the chopping block?
+Riley: A few things. Laundry connections could become optional.
+Sam: Optional laundries. So I'd wash my clothes where? The shower? Actually, don't answer that, I've done that.
+Riley: [deadpan] I know. You told us at Christmas.
+Sam: It was a tough year.
+Riley: Also on the list, removing the requirements for step-free access, accessible bathrooms and extra internal space for wheelchairs. Homes would be adapted later if needed.
+Sam: Hmm. That one's a bigger deal.
+Riley: It is, and disability groups are not happy. The head of People With Disability Australia said step-free access is a bare minimum, not a luxury.
+Sam: And there's an energy part too?
+Riley: Yes. Right now, new homes need a seven-star energy rating. One option would drop that to five or six stars for small homes, under eighty square metres.
+Sam: So, cheaper to build, but maybe more expensive to cool down in a heatwave.
+Riley: That's the trade-off critics point to. The report out today, which we'll get to in a second, is basically all about hotter days.
+Sam: Right. So less energy-efficient homes in a hotter country. You can see why people are nervous.
+Riley: There's another option in the paper too, a lower star rating for homes that have solar panels.
+Sam: Okay, that one I sort of get. If the roof's making power, the house can be a bit less efficient.
+Riley: That's the argument. And the government's own analysis is interesting. It found the accessibility rules return about thirty-nine cents of benefit for every dollar they cost. The energy rules return about eighty cents.
+Sam: So on paper, they cost more than they give back.
+Riley: On those numbers, yes. But the disability sector would say the benefit of being able to get through your own front door isn't easy to price.
+Sam: Fair. And the builders?
+Riley: Master Builders Australia supports simplifying the code. And the Coalition wants it cut back much more drastically.
+Sam: So when does this happen?
+Riley: Nothing's decided. Consultation runs until mid-January, and any change needs the states and territories to sign on. So it's a long way from your next renovation.
+Sam: My next renovation is putting a hook on the back of a door. I've been planning it since March.
+Riley: Big project.
+Chapter: Climate Report and G20
+Riley: Sticking with home and heat. The State of the Climate report is out today.
+Sam: That's the big one from the Bureau of Meteorology and CSIRO, right? Every two years.
+Riley: That's the one. Headline number: Australia has warmed by about one point six degrees since nineteen ten.
+Sam: One point six doesn't sound like a lot, until you remember Birdsville was forty-seven point four on Sunday.
+Riley: And that's the point the report makes. A small rise in the average means more of the extreme days. The ABC's take was that humid heat is flagged as a major risk.
+Sam: Humid heat. Which is the worst kind of heat. Dry heat, you sweat and it evaporates. Humid heat, you sweat and it just stays there. Like a guest.
+Riley: The report says days of extremely high humid heat have increased across Australia since the nineteen eighties. That matters because your body cools itself by sweating, and when it's humid, that stops working well.
+Sam: Right. So it's not just uncomfortable, it's a health thing.
+Riley: Exactly. And the oceans. Sea temperatures around Australia have warmed about one degree since nineteen hundred, with record highs in twenty twenty-four and twenty twenty-five.
+Sam: And fire?
+Riley: More days of extreme fire weather, and a longer fire season.
+Sam: A longer fire season. So the bit of the year where you're on edge just keeps growing.
+Riley: That's what the trend shows. And it's not just the bush. The report says the oceans are getting more acidic too, about thirty per cent more acidic since the nineteenth century.
+Sam: Which is bad for the reef, and anything with a shell.
+Riley: Right. Corals and shellfish struggle to build their shells and skeletons when the water's more acidic.
+Sam: It's a pretty sobering report card, to be honest.
+Riley: It is. And it lands in a week where every state and territory has had some kind of heat warning.
+Sam: Which lines up with the heatwave this week. South-east Queensland was supposed to peak tomorrow, then a cool change Wednesday night.
+Riley: That's the forecast we had yesterday, yes. Keep an eye on the warnings where you are.
+Riley: Now to the G20 in Miami, where the Prime Minister is, and where there was a strange moment.
+Sam: The video.
+Riley: The video. Vladimir Putin addressed the summit by video link, at Donald Trump's invitation. The ABC reports it was beamed in from Trump's golf club in Florida.
+Sam: And what did he say?
+Riley: He defended the war in Ukraine, and claimed it wasn't an invasion. He criticised European sanctions. And he said Russia was willing to work on a peace settlement, and thanked Trump for his contribution.
+Sam: And Ukraine's President Zelenskyy?
+Riley: Wasn't invited. The other leaders sat silently through the speech.
+Sam: What did Albanese say?
+Riley: He said Putin could end the war tomorrow by simply obeying international law, and that it needs to end now. Leaders from the UK, Italy, Canada, France and Germany also condemned Russia's actions. Ukraine's ambassador to Australia called Putin's remarks ludicrous.
+Sam: And there was ceasefire news as well?
+Riley: Trump said Russia and Ukraine had agreed to a third temporary Christmas ceasefire, after two brief ones announced last week. And he predicted the war would end soon. We'll see.
+Sam: And the PM also raised our cyber attacks at the summit, after meeting those AI company bosses we talked about yesterday.
+Riley: He did. AI and its risks are a big focus of the two-day meeting.
+Chapter: Quick Hits and the Walk
+Riley: A couple of quick ones before tech. Some good news from the tennis. Cruz Hewitt has been given a wildcard into the Australian Open men's singles main draw. His first ever.
+Sam: Lleyton's son! Eighteen years old!
+Riley: Eighteen. He climbed from around number seven hundred and eighty-nine in the world to a high of three hundred and fourteen in October. Alexei Popyrin also got a wildcard. The main draw starts on the seventeenth of January.
+Sam: I can see it now. First round. Cruz hits a winner. The whole of Melbourne Park yells "C'mon!"
+Riley: It's genetic. It's in the contract.
+Sam: When I was eighteen my big achievement was getting my learner's permit on the third go.
+Riley: Third?
+Sam: The first two times I reversed into the same bollard. Same bollard. We had a history.
+Riley: You name things. That's your problem. You name things and then they leave you.
+Sam: [laughing] Kevin. The bollard. All of them.
+Riley: And for your walk this morning, Melbourne's looking cloudy, with a top of twenty-two. Light southerly winds, basically no chance of rain.
+Sam: Twenty-two! Perfect walking weather. Cardigan weather.
+Riley: But here's the catch. The UV index is still forecast to hit twelve. That's extreme.
+Sam: Twelve, under clouds?
+Riley: Under clouds. The Bureau says sun protection from about ten to nine this morning until half past five. So if you're at the lights right now in long sleeves, you're smarter than Sam.
+Sam: Low bar. And tomorrow?
+Riley: Twenty-five and mostly sunny.
+Sam: Right. Quick song, and then it's Cyber Tuesday proper.
+Music: break
+Chapter: Australia Post Breach
+Riley: And we're back. Breach of the Week, explained. And this week, there's an almost endless list to choose from.
+Sam: David Jones, Bunnings, Virgin, Woolies. It's like a Christmas catalogue, but for hackers.
+Riley: We've picked Australia Post, because there's a new twist. Let's do it properly. What happened, how they got in, who's affected, and what you can do.
+Sam: Go.
+Riley: What happened. Australia Post says it identified a cyber attack on the fourth of December. Same day Woolworths' breach came to light, by the way.
+Sam: Busy day for the bad guys.
+Riley: Customer data for around five million people was accessed. Names, addresses and email addresses.
+Sam: Mm.
+Riley: And then the staff side, which is worse. Detailed information about roughly three hundred and thirty-five thousand current and former workers. In some cases that includes salary details and the name of their super fund.
+Sam: That's a lot of posties.
+Riley: It's everyone who's worked there for a long time. What Australia Post says was not taken: banking or credit card details, tax file numbers, or ID documents.
+Sam: Okay. And the new twist?
+Riley: On Monday, someone posted on a dark web forum offering what they say is the Australia Post data for sale.
+Sam: Okay, before you say it. How much? Let me guess. Millions of records. A million dollars?
+Riley: Fifteen thousand. US dollars. And the seller says the price is negotiable.
+Sam: Fifteen thousand! Negotiable! That's less than a second-hand Corolla.
+Riley: And here's the detail that makes it more interesting. According to reports, the same seller had earlier advertised Woolworths data, and was asking up to two hundred thousand US dollars for that.
+Sam: So Woolies data is premium, and Australia Post is the bargain bin.
+Riley: That's how the pricing looks, yes. The listing claims more than six point seven million unique email addresses, and about three point four million more detailed records.
+Sam: Is it real, though? People on those forums lie, don't they?
+Riley: Good question. The ABC says it verified some sample data from the listing. But the full contents haven't been confirmed. And Australia Post says it has no indication the data has been sold.
+Sam: And why so cheap? Is it because it's just names and addresses?
+Riley: We don't know the seller's reasoning, and we're not going to read their mind. But the price isn't really the point. Once data is out there, it can be copied and resold over and over.
+Sam: So even if nobody pays fifteen grand today—
+Riley: The risk doesn't go away. That's why the advice is about being careful for a long time, not just this week.
+Sam: Right. So, how did they get in?
+Riley: This is the honest answer: it hasn't been made public. Australia Post hasn't said how the attackers got access. So we're not going to guess.
+Sam: Which is very unlike us.
+Riley: Very unlike us. We do know it's being investigated with the authorities and outside cyber security experts.
+Sam: And who's affected? Basically anyone who's sent a parcel?
+Riley: Australia Post started notifying affected people from the eighth of December. So if you've had an email or letter from them, you're in it. If you haven't, it's still worth being careful.
+Sam: Okay. The practical bit. What do we actually do?
+Riley: Four things. One. The big risk here isn't someone emptying your bank account. It's scams that use your real name and address to look convincing.
+Sam: Like a fake "your parcel is delayed" text.
+Riley: Exactly. And in December, everyone is waiting for a parcel. So expect fake delivery texts, fake refund offers, and fake Christmas deals. Don't click the link in the message. Go to the official app or website yourself.
+Sam: Two.
+Riley: Two. If someone calls claiming to be from Australia Post, your bank, or a supermarket, hang up and call them back on a number you've looked up yourself.
+Sam: Three.
+Riley: Turn on multi-factor authentication on your email and your banking. Your email is the master key to everything else.
+Sam: And four.
+Riley: If you think your details have been misused, you can contact IDCARE, which is a free support service, or report a scam to Scamwatch.
+Sam: That's good advice. I'll be honest, I've been getting so many "your parcel is waiting" texts this month, I've started replying to them.
+Riley: You've what?
+Sam: Not with links. Just with feelings. Yesterday I wrote back, "I've been waiting too. We're all waiting."
+Riley: [deadpan] I'm sure the scam centre was very moved.
+Chapter: NemesIIS Bug and an Arrest
+Riley: Next, the bug with the supervillain name.
+Sam: NemesIIS. Which is spelt with two capital I's and an S at the end, because it's in Microsoft's IIS web server. Somebody in marketing had a very good day.
+Riley: Quick explainer first. IIS is the web server software that comes with Windows Server. It's what a lot of company websites, internal portals and email systems run on.
+Sam: So it's the plumbing behind a lot of websites.
+Riley: Exactly. And this is a critical flaw in Microsoft's dot NET Framework, specifically in how ASP dot NET websites running on IIS servers handle things. It's got a severity score of nine point eight out of ten.
+Sam: Nine point eight! That's like a ten with a little bit of humility.
+Riley: Here's why it's so bad. Someone with no login can run their own—
+Sam: Wait— no login at all?
+Riley: No login at all. They can run their own code on a server, with a single specially crafted web request.
+Sam: Hang on. That sounds familiar.
+Riley: It should. On Friday we talked about a critical alert from the Australian Signals Directorate about a dot NET code injection bug being actively exploited against Australian organisations. The description matches this one.
+Sam: Patch Today!
+Riley: Patch Today. The mug is still in production, I assume.
+Sam: The mug is in production. It's a slow factory.
+Riley: Now, the bit that's very twenty twenty-six. SecurityWeek reports the bug was found by a researcher at Searchlight Cyber, using OpenAI's Codex and its Daybreak models to help review the code.
+Sam: So the AI found the hole.
+Riley: The AI helped a human find the hole. And that's the double-edged bit we keep coming back to this month. The same tools that help defenders find bugs can help attackers too.
+Sam: Which is what the PM was talking to the AI bosses about at the G20.
+Riley: Right. In this case, the good guys got there first. They reported it to Microsoft on the second of December. Microsoft fixed it in this month's Patch Tuesday.
+Sam: And then?
+Riley: And then, according to security firm watchTowr, attackers started exploiting it within hours of the patch coming out.
+Sam: Within hours? How?
+Riley: That's the uncomfortable truth about patches. When a fix comes out, attackers can study what changed, work out the hole, and go after everyone who hasn't patched yet.
+Sam: So the patch is basically a treasure map.
+Riley: It kind of is. Which is why it's a race. Even a fresh, default Windows server with IIS and ASP dot NET is affected. And on Microsoft Exchange email servers, it's an unauthenticated takeover.
+Sam: Okay, but most people listening don't run a web server.
+Riley: Right. If you don't, this one isn't your job. But if you work in IT, the advice is: patch any internet-facing IIS servers now, then restart them, because Microsoft says the restart matters. The newer ASP dot NET Core isn't affected.
+Sam: And is it linked to our attacks? Woolies, Australia Post?
+Riley: There's no public evidence connecting NemesIIS to those specific breaches. So we're not linking them.
+Sam: Fair. Riley, if you were commenting under this one, what would you type?
+Riley: Here's how I'd comment it: "Patch. Restart. Then patch your restart."
+Sam: That doesn't mean anything.
+Riley: It feels like it does, though.
+Riley: Next, a rare bit of the other kind of cyber news. An arrest.
+Sam: Ooh. We never get those.
+Riley: Authorities in Morocco have arrested a man they suspect of running a ransomware group called KAZU. iTnews reports it was announced on Saturday, and it involved US Homeland Security Investigations, the US Justice Department, and Morocco's Royal Gendarmerie.
+Sam: And what's KAZU accused of?
+Riley: The case is about a breach of ManageMyHealth, a patient portal used in New Zealand, in December last year. About a hundred thousand current and former patients were affected, and the group demanded a ransom of about a hundred and eleven thousand New Zealand dollars.
+Sam: And the Aussie link?
+Riley: ManageMyHealth also sells its portal to Australian GP clinics. But iTnews checked KAZU's leak site listings and didn't find an Australian victim named.
+Sam: Okay. And to be clear, he's a suspect.
+Riley: A suspect. He hasn't been named, and the case will go through the courts.
+Sam: Still, it's a reminder that sometimes these people do get caught.
+Riley: Sometimes. With a lot of countries working together.
+Chapter: iOS 27.3 and Health Age
+Riley: Okay. Something lighter. The iPhone update.
+Sam: Finally! Gadgets!
+Riley: Apple released iOS 27.3 yesterday. The big one is a redesigned Health app.
+Sam: And this is the Health Age thing.
+Riley: This is the Health Age thing. There's a new Longevity section, which includes a Health Age, based on your health data. Plus new Insights and Browse tabs. It needs an iPhone that supports Apple Intelligence, with it turned on.
+Sam: So your phone looks at your steps and your sleep and your heart rate, and then it tells you how old your body is.
+Riley: That's the idea.
+Sam: [excited] Riley, this is the scariest feature Apple has ever made. This is a phone that judges you.
+Riley: It already judges you. It tells you your screen time every Sunday.
+Sam: That's different. Screen time is a number. Health Age is a verdict.
+Riley: What do you think yours will be?
+Sam: Okay. My steps are good. I walk to the shops.
+Riley: You drive to the shops. Four hundred metres. You said so yesterday.
+Sam: I walk around the shops. With Kevin. Well, I did.
+Riley: So that's a no on steps.
+Sam: Sleep. I sleep beautifully. Once I fall asleep. Which is about two am, after one more episode.
+Riley: Here we go.
+Sam: Diet. Last night I had a hot chicken. Hand-labelled. Artisanal.
+Riley: [deadpan] Your phone is going to say ninety.
+Sam: [laughing] My phone is going to call my mum.
+Riley: There's actually a bit of history here. The Health redesign was pulled from the test versions of the last update, 27.2, before it shipped, and it's only arriving now.
+Sam: So Apple delayed it. Which is what I do with my health.
+Sam: Okay, what else is in it?
+Riley: Siri can do more inside Apple's apps. Things like scheduling or unsending messages, and organising files.
+Sam: Unsending messages through Siri. "Hey Siri, unsend everything I said after eleven pm."
+Riley: That's not a feature, that's a dream. And for people with the folding iPhone Duo, there are some specific additions. You can unlock it with the front camera, there's Reachability for the outside screen, and a new setting called Lock When Closed.
+Sam: Lock When Closed. Wait, it didn't already do that?
+Riley: Well, now there's a setting for it.
+Sam: That's like a fridge that only just learned to turn the light off.
+Riley: A few other bits. Safari gets an adaptive dark mode, Fitness Plus gets strength plans for the gym, and the Calendar app moves its search and new event buttons to the bottom, so you can reach them with your thumb.
+Sam: Buttons at the bottom! That's the real headline. My thumb has been asking for this for a decade.
+Riley: And there's a new Apple Music feature called Selfie Sing.
+Sam: Selfie Sing. You sing karaoke and it films your face.
+Riley: Pretty much.
+Sam: That's not a feature. That's evidence.
+Riley: We've got a caller on this one. Greg from Bendigo, you're on AU Daily.
+Caller: Morning, boys. I just want to say, Sam, your take on Health Age is rubbish.
+Sam: Rubbish? Which part?
+Caller: All of it. A phone that tells you you're older than you are is the best motivation there is. I'd walk to Sydney to beat that number.
+Riley: See, that's a healthy attitude.
+Caller: And if it says I'm younger, I'm screenshotting it and sending it to my brother.
+Sam: Greg, that's not health. That's sibling rivalry.
+Caller: Same thing at my age, mate. Cheers.
+Riley: Thanks, Greg. Okay, that's tech. Sam, any final words?
+Sam: Back up your phone before you update. And maybe don't look at your Health Age before work.
+Riley: Good advice. Quick song, then games.
+Music: break
+Chapter: Tarkov Returns
+Sam: And we're back. Games! Riley, yesterday we had a game that went offline indefinitely.
+Riley: Escape from Tarkov. Battlestate Games planned six hours of maintenance, then said it was extended indefinitely.
+Sam: And I said, that's not maintenance, that's a gap year.
+Riley: Well, the gap year is over. Insider Gaming reports the game quietly came back online. Guess how long it was down.
+Sam: Indefinitely is a long time. Four days?
+Riley: About twenty-eight hours.
+Sam: [laughing] Twenty-eight hours! That's not a gap year. That's a long weekend in Lorne.
+Riley: To be fair, when you plan six hours and it takes twenty-eight, that's still a lot.
+Sam: That's every home renovation I've ever done. The hook on the back of the door is now in month nine.
+Riley: It came back around nine pm UK time on Monday, which was about eight o'clock this morning here. When Insider Gaming wrote it up, Battlestate hadn't officially confirmed it yet.
+Sam: So it just sort of wandered back in. Like a cat.
+Riley: Like a cat that won't explain where it's been. Insider Gaming says players of the spin-off, Escape from Tarkov Arena, got loot crates as compensation, and Tarkov players will likely get something similar.
+Sam: Loot crates for being locked out. That's like a restaurant losing your booking and giving you a mint.
+Riley: And Battlestate never said what the maintenance was actually for.
+Sam: [fast] So all those fans online guessing on the weekend, we still don't know.
+Riley: We still don't know. And remember, the cyber attack rumours had no evidence behind them. Insider Gaming called it conjecture.
+Sam: Conjecture. My favourite thing. The whole internet is conjecture.
+Riley: Mind you, some things come back after a day. Some things take twenty-three years.
+Chapter: KOTOR Remake Details
+Sam: Twenty-three years. Ahh. Was that a link? That was a link.
+Riley: That was a link. Knights of the Old Republic, from two thousand and three. After the big trailer at the Game Awards, the developers at Saber Interactive have been talking to Kotaku.
+Sam: Riley's been waiting for this remake longer than I've owned a working phone.
+Riley: That's true and it's sad. Quick refresher for anyone who missed it. The original came out in two thousand and three, from BioWare, on the original Xbox and PC. It's set thousands of years before the films, and it has one of the most famous twists in games.
+Sam: No spoilers. Some people are about to play it for the first time in a remake.
+Riley: No spoilers. Here's what the remake team said. It's largely faithful, and nothing from the original is being removed. But they are adding content.
+Sam: The classic promise. Nothing removed, things added.
+Riley: The main character now has a voice. Ben Starr and Alex Wilton Regan are voicing the player character. The co-director said the original silent hero was down to the technical limits back then, not a creative choice.
+Sam: Ben Starr! The Final Fantasy Sixteen guy.
+Riley: The same. And the Light Side and Dark Side paths are being fleshed out. One of the directors said Dark Side choices are framed around winning, not being cartoonishly evil.
+Sam: Oh, I like that. In the old games, Dark Side was basically kicking a puppy and then cackling.
+Riley: Every Dark Side option was "Give me your money, peasant."
+Sam: [laughing] And you always picked it.
+Riley: I always picked it. I've never been a good person in a video game. I once played a game where you could adopt a dog, and I sold it.
+Sam: You sold the dog?
+Riley: For a gun. It was a good gun.
+Sam: That's the most Dark Side thing you've ever said.
+Riley: Romance options are being expanded too, though no details yet. And Kotaku also reported the developers saying, and I love this line, "We love droids, but we don't use AI."
+Sam: That's a great line. That should be on a T-shirt.
+Riley: Next to Patch Today.
+Sam: We're building a merch empire, Riley.
+Riley: One more detail. None of the original BioWare developers are on this, and the soundtrack is being redone, but they haven't said by whom.
+Sam: Here's how I'd comment it: "I don't care what they change, as long as HK-47 still calls me a meatbag."
+Riley: [deadpan] He will. You are one.
+Chapter: Nintendo's Junk Crackdown
+Riley: Next, Nintendo. Kotaku reports Nintendo is bringing in new content guidelines for the eShop, starting on the sixth of January.
+Sam: The war on eShop slop!
+Riley: The war on slop. They're aiming at low-effort games. Asset flips, which is where someone buys ready-made bits and throws them together. Games that copy another franchise without permission. Store pages that lie about what the game is.
+Sam: Store pages that lie. Riley, I once bought a game on the eShop because the picture showed a giant dragon. It was a fishing game.
+Riley: Was there a dragon?
+Sam: There was a fish. A big fish. Shaped vaguely like a dragon if you squinted.
+Riley: That's exactly what these rules are for. Kotaku also says Nintendo will look at games that seem to be churned out by AI, and publishers that mass-produce similar titles.
+Sam: And what happens if you break the rules?
+Riley: Nintendo can hide or remove a game, keep it out of the New Releases and Great Deals sections, or suspend or terminate a publisher's whole developer account.
+Sam: Ooh. Whole account. That's the nuclear option.
+Riley: And Nintendo can go after publishers it thinks are linked to one it has already punished. So you can't just shut down and pop up under a new name.
+Sam: Very sensible. What did Kotaku think?
+Riley: The writer, Zack Zwiezen, was hopeful, but doubted it'll stop the flood of junk across digital stores.
+Sam: Because the other stores have the same problem.
+Riley: Right. Every digital store is fighting this. Phone app stores, Steam, all of them. Nintendo's just put the clearest rules on paper.
+Sam: And the bit about going after linked publishers is clever. Because the junk makers always just change their name.
+Riley: Like a scammer with a new phone number.
+Sam: Fair. My comment would be: "Finally. Now do the fishing game with the dragon on the box."
+Riley: You should get a refund.
+Sam: It was two dollars. I've had more fun with it than most games I paid eighty for. Big fish. Lots of little islands.
+Sam: Speaking of little islands.
+Riley: [sighs] That was the worst link I've ever heard.
+Sam: And yet, here we are.
+Riley: And yet. Quick couple more. Hollow Knight Silksong's free expansion, Sea of Sorrow, is out, and Kotaku's early impression is mixed.
+Sam: Mixed? It's Silksong! People waited years and years for the main game.
+Riley: The writer felt the exploration is a bit thin, lots of short ferry trips to small islands. But the first boss, called Plasmalax, is described as a welcome punch in the face.
+Sam: [excited] A welcome punch in the face is the whole Silksong experience. That's the brand. They should put it on the box.
+Riley: And it's free, so hard to complain too much.
+Sam: Free punches in the face. Christmas came early.
+Riley: And FromSoftware's next game, The Duskbloods, has a date. The eighteenth of March next year, exclusively on Switch Two.
+Sam: The Dark Souls people! On Nintendo!
+Riley: And there's a special edition Switch Two console to go with it. Sam, guess how much it costs.
+Sam: A special console? Okay. Four hundred US dollars.
+Riley: Five hundred and twenty US dollars. And the game is not—
+Sam: Hang on— not included? You buy the Duskbloods console and you don't get Duskbloods?
+Riley: You have to buy the game separately.
+Sam: That's like buying a Bunnings sausage sizzle with no sausage. It's just bread. Bread with onions.
+Riley: There's also a Collector's Edition, which does include the game, on a Game-Key Card. You get a vinyl record, an art book, eight tarot-style cards, some pins, and a large winged moon figurine.
+Sam: A winged moon figurine. Every collector's edition has one big weird statue that lives on a shelf forever and you're too scared to dust.
+Riley: You don't dust anything.
+Sam: [laughing] That's why I'm scared of it. And the amiibo?
+Riley: It's a rat-like creature called Pteromus.
+Sam: Of course it is. FromSoftware made a rat amiibo. They know us so well.
+Riley: We've got a caller. Tony from Frankston, you're on AU Daily.
+Caller: G'day. Sam, I've got to disagree with you on the console.
+Sam: Which part? The no-game part?
+Caller: Nobody buys the special edition to play it, mate. It goes in the cabinet. Next to the winged moon.
+Riley: So it's a very expensive ornament.
+Caller: It's an investment. My limited edition consoles are my super.
+Sam: Tony, I don't think that's how super works.
+Caller: Neither does mine. Cheers, boys.
+Chapter: Steam Sale and Lumines
+Riley: Now, the correction I promised.
+Sam: I'm ready. I'll accept it with grace.
+Riley: You won't. Yesterday I said the Steam Winter Sale starts on Thursday the seventeenth. That's true in America. It starts at ten am Pacific time on Thursday, which is five am Friday morning here in Melbourne.
+Sam: [deadpan] So you were wrong.
+Riley: I was early. There's a—
+Sam: Hang on— there is no difference.
+Riley: It runs until the fourth of January, US time, so the fifth for us. And the Steam Awards voting opens at the same time.
+Sam: So set your alarm for five am Friday. Or, like a normal person, buy things at lunchtime.
+Riley: And one more payoff, from Friday's show. We mentioned that Camouflaj, the studio that made Batman Arkham Shadow, went independent after Meta's layoffs, and that its first release would be Lumines Arise on Quest Three.
+Sam: Next week, you said.
+Riley: Well, it's out. It launched on Quest Three on the fourteenth of December.
+Sam: Good on them. Getting laid off by a giant company and then shipping a game a couple of weeks later. That's a comeback story.
+Riley: It's a port of an existing game, to be fair, but yes. Nice to see the studio still going.
+Sam: Ooh. And is it good?
+Riley: The game itself got great reviews when it came out earlier on PlayStation VR2 and PC. Game Informer gave it eight point seven five out of ten. UploadVR called it the best entry yet in the series.
+Sam: Lumines is the one with the blocks and the music, right? It's like Tetris, but it's at a rave.
+Riley: That's a fair description.
+Sam: Sorry, that's a terrible description. I've never been to a rave. I went to a silent disco once and my headphones were on the wrong channel. I was doing the macarena to a podcast.
+Riley: Was it this podcast?
+Sam: [laughing] It might have been.
+Riley: And one last one. Capcom has confirmed a brand new Phoenix Wright Ace Attorney game is in development, with series creator Shu Takumi leading it. No date.
+Sam: Objection! Finally!
+Riley: The teaser showed Phoenix in a bar, apparently in-engine. And he'll be voiced by Stephen Fu.
+Sam: Phoenix Wright in a bar. That's every lawyer I know on a Friday.
+Riley: You don't know any lawyers.
+Sam: I know one. He did my car insurance claim for the bollard.
+Riley: That's the first new Ace Attorney since twenty seventeen, if you count the spin-off.
+Sam: I've been practising my objection all year. Ready? Objection!
+Riley: Overruled.
+Riley: That's the show. Quick recap. Woolworths shares fell again, online shopping is still down, and staff are checking hot chicken temperatures by hand.
+Sam: The government is considering cutting building rules, including laundries and accessibility requirements, and disability groups are pushing back. Consultation runs until mid-January.
+Riley: The State of the Climate report says Australia has warmed by about one point six degrees since nineteen ten, with more humid heat and longer fire seasons.
+Sam: Putin addressed the G20 by video and defended the war, and the PM said he could end it tomorrow.
+Riley: Australia Post's stolen data is being advertised on the dark web. Watch out for fake delivery texts, especially this month, and go straight to the official app.
+Sam: Patch Today, if you run IIS servers. A suspected ransomware boss was arrested in Morocco. And the new iPhone update will tell you your Health Age, if you dare.
+Riley: Tarkov's back, KOTOR's Dark Side is about winning, Nintendo's fighting junk games, and the Steam sale starts Friday morning, our time.
+Sam: And if anyone sees a trolley with a wonky wheel that pulls left, and goes by the name of Kevin.
+Riley: Nobody's going to call.
+Sam: Somebody might call.
+Riley: Thanks for walking with us. Take a hat, the UV's extreme.
+Sam: See you tomorrow.
