@@ -190,7 +190,12 @@ jobs:
         working-directory: site
         run: |
           mkdir -p episodes
-          cp "../inbox/incoming/$DATE.txt" "episodes/$DATE.txt"
+          # The transcript with the song names filled in, when tts.py voiced it
+          if [ -s "../work/$DATE.script.txt" ]; then
+            cp "../work/$DATE.script.txt" "episodes/$DATE.txt"
+          else
+            cp "../inbox/incoming/$DATE.txt" "episodes/$DATE.txt"
+          fi
           python3 - <<'EOF'
           import json, os
           date = os.environ["DATE"]

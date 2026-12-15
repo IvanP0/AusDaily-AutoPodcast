@@ -23,6 +23,15 @@ in scripts/music.json opens the show under the first lines and closes it after
 the last. Without MUSIC_DIR (or with no songs in it), "Music:" lines are
 skipped and there's no intro or outro, so an episode always gets made.
 
+The hosts can announce the songs, which are only picked here at voicing time:
+    Riley: Quick song, then it's tech. Here's {song}.
+    Music: break
+    Sam: That was {last_song}. And we're back.
+{song} is the next break's song and {last_song} the previous one's, both read
+as "Title by Artist". A sentence whose song can't be filled in (no music today)
+is dropped, and the line too if nothing is left. The filled-in script is
+written next to the MP3 as <name>.script.txt, for the site's transcript.
+
 Gemini's multi-speaker mode takes at most two voices per request, so the hosts
 are generated together and each run of caller lines is generated on its own,
 then filtered to sound like a phone call.
@@ -43,6 +52,7 @@ URL = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generate
 LINE_RE = re.compile(r"^(" + "|".join(SPEAKERS) + r"):\s*(.+)$")
 CHAPTER_RE = re.compile(r"^Chapter:\s*(.+)$", re.IGNORECASE)
 MUSIC_RE = re.compile(r"^Music:", re.IGNORECASE)
+SONG_RE = re.compile(r"\{(song|last_song)\}")
 MUSIC_CONFIG = os.path.join(os.path.dirname(os.path.abspath(__file__)), "music.json")
 VOICE_LUFS = -18      # each speech run, before the final loudnorm
 MUSIC_LUFS = -21      # songs and theme sit a little under the voices
@@ -105,6 +115,39 @@ def song_title(path):
     title = " ".join(w if w[:1].isdigit() else w.capitalize() for w in title.split("-"))
     artist = artist.replace("_", " ")
     return f"{artist} - {title}" if title else artist
+
+
+def spoken_song(path):
+    """How a host says it: 'Make It Sound Cool by Wheres LuLu'."""
+    artist, _, title = song_title(path).partition(" - ")
+    return f"{title} by {artist}" if title else artist
+
+
+def fill_songs(raw_lines, songs):
+    """Replace {song} / {last_song} in speaker lines with the songs picked for the
+    breaks around them. Sentences that can't be filled are dropped."""
+    out, breaks = [], 0
+    for raw in raw_lines:
+        line = raw.rstrip("\n")
+        if MUSIC_RE.match(line.strip()):
+            breaks += 1
+        m = LINE_RE.match(line.strip())
+        if not m or not SONG_RE.search(line):
+            out.append(line)
+            continue
+        def pick(name):
+            i = breaks if name == "song" else breaks - 1
+            return spoken_song(songs[i]) if 0 <= i < len(songs) else None
+        kept = []
+        for sentence in re.split(r"(?<=[.!?])\s+", m.group(2)):
+            names = SONG_RE.findall(sentence)
+            if names and any(pick(n) is None for n in names):
+                continue
+            kept.append(SONG_RE.sub(lambda t: pick(t.group(1)), sentence))
+        said = " ".join(kept).strip()
+        if re.sub(r"\[[a-z ]+\]", "", said).strip():
+            out.append(f"{m.group(1)}: {said}")
+    return out
 
 
 def load_music(n_breaks, episode_date):
@@ -206,8 +249,14 @@ def synth_caller(text, key):
 
 def main(script_path, out_mp3):
     key = os.environ["GEMINI_API_KEY"]
+    raw_lines = open(script_path, encoding="utf-8").read().splitlines()
+    n_breaks = sum(1 for r in raw_lines if MUSIC_RE.match(r.strip()))
+    theme, songs = load_music(n_breaks, episode_date(script_path))
+    raw_lines = fill_songs(raw_lines, songs)
+    script_out = os.path.splitext(out_mp3)[0] + ".script.txt"
+    open(script_out, "w", encoding="utf-8").write("\n".join(raw_lines) + "\n")
     lines = []
-    for raw in open(script_path, encoding="utf-8"):
+    for raw in raw_lines:
         m = LINE_RE.match(raw.strip())
         if m:
             lines.append(f"{m.group(1)}: {m.group(2)}")
@@ -222,7 +271,6 @@ def main(script_path, out_mp3):
         sys.exit("no speaker lines found (expected " + ", ".join(f"'{s}:'" for s in SPEAKERS) + ")")
 
     runs = list(segments(lines))
-    theme, songs = load_music(sum(1 for r in runs if r[0] == "music"), episode_date(script_path))
     songs = iter(songs)
 
     tmp = tempfile.mkdtemp()
