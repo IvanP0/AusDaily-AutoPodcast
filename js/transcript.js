@@ -5,6 +5,10 @@
 // Lines have no timestamps, so each line's start is estimated from its length.
 // When the episode has chapters ("Chapter: ..." lines with exact start times),
 // the estimate is made within each chapter, which keeps it much closer.
+// Songs ("Music: break") and the outro are their own chapters in the episode:
+// the script's sections are matched to the story chapters, each section ends
+// where the next chapter (story or song) starts, and each song shows as its own
+// "♪" line, highlighted while it plays.
 // "Follow along" (remembered between visits) decides whether it auto-scrolls.
 
 import { dom } from "./dom.js";
@@ -19,7 +23,8 @@ const CUE_WEIGHT = 12;    // a [laughing] or [sighs] cue takes about this long t
 // Delivery cues like "[sighs]" or "[deadpan]" are for the voices, not the reader
 const CUE_RE = /\[[^\]]*\]\s*/g;
 const CHAPTER_RE = /^Chapter:\s*(.+)$/i;
-const MUSIC_RE = /^Music:/i;      // music markers for the audio, never shown
+const MUSIC_RE = /^Music:/i;      // music markers in the script
+const MUSIC_CHAPTER_RE = /^Music:\s*/i;   // "Music: Artist - Title" chapters
 const FOLLOW_KEY = "audaily:follow";
 
 let transcriptFor = null;   // date of the episode whose script is showing
@@ -56,11 +61,19 @@ function renderLines(text, ep) {
 
     // Lines grouped by chapter; anything before the first marker is its own group
     const sections = [{ lines: [], weight: 0, marked: false }];
+    const songs = [];   // one placeholder line per "Music: break", filled in below
 
     for (const raw of text.split("\n")) {
         const cues = (raw.match(CUE_RE) || []).length;
         const line = raw.replace(CUE_RE, "").trim();
-        if (!line || MUSIC_RE.test(line)) continue;
+        if (!line) continue;
+        if (MUSIC_RE.test(line)) {
+            const p = document.createElement("p");
+            p.className = "line transcript-music";
+            songs.push(p);
+            transcriptBody.append(p);
+            continue;
+        }
 
         const chapter = line.match(CHAPTER_RE);
         if (chapter) {
@@ -100,12 +113,34 @@ function renderLines(text, ep) {
     const chapters = ep?.chapters ?? [];
     const total = ep?.durationSeconds;
 
+    // The episode's chapters, split into songs, the outro and the story chapters
+    // that match the script's sections. "next" is when that chapter ends.
+    const timed = chapters.map((ch, i) => ({
+        ...ch,
+        next: i + 1 < chapters.length ? chapters[i + 1].start : total,
+        song: MUSIC_CHAPTER_RE.test(ch.title),
+        outro: ch.title === "Outro" && i === chapters.length - 1,
+    }));
+    const story = timed.filter((ch) => !ch.song && !ch.outro);
+    const songChapters = timed.filter((ch) => ch.song);
+
+    // Songs: named and timed when the audio has them, otherwise not shown
+    songs.forEach((el, i) => {
+        const ch = songChapters[i];
+        if (ch && total > 0 && songs.length === songChapters.length) {
+            el.textContent = "♪ " + ch.title.replace(MUSIC_CHAPTER_RE, "");
+            transcriptLines.push({ el, start: ch.start / total });
+        } else {
+            el.remove();
+        }
+    });
+
     // Second pass: give every line a 0-1 start position
-    if (chapters.length > 0 && chapters.length === used.length && total > 0) {
+    if (story.length > 0 && story.length === used.length && total > 0) {
         // Exact chapter times, estimated position within each chapter
         used.forEach((section, i) => {
-            const from = chapters[i].start;
-            const to = i + 1 < chapters.length ? chapters[i + 1].start : total;
+            const from = story[i].start;
+            const to = story[i].next;
             let soFar = 0;
             for (const { el, weight } of section.lines) {
                 const at = from + (section.weight ? soFar / section.weight : 0) * (to - from);
@@ -113,7 +148,10 @@ function renderLines(text, ep) {
                 soFar += weight;
             }
         });
+        transcriptLines.sort((a, b) => a.start - b.start);
     } else {
+        transcriptLines.length = 0;   // songs can't be placed without chapter times either
+        transcriptBody.querySelectorAll(".transcript-music").forEach((el) => el.remove());
         // No usable chapters: spread the whole script over the episode
         const all = sections.flatMap((s) => s.lines);
         const totalWeight = all.reduce((sum, l) => sum + l.weight, 0) || 1;
