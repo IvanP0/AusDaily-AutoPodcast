@@ -80,21 +80,24 @@ function showEpisode(ep) {
     document.dispatchEvent(new CustomEvent(EPISODE_CHANGE, { detail: ep }));
 }
 
-// "Woolworths Hacked | RBA Holds | Stage Tour": each topic stays on one line,
-// with a styled separator between them. Older date titles have no "|" and
+// "Woolworths Hacked | RBA Holds | Stage Tour": each topic wraps as a whole
+// (see .title-topic), with a styled separator between them. Older date titles have no "|" and
 // just come out as one topic.
 function renderTitle(el, title) {
     el.replaceChildren();
     title.split("|").map((t) => t.trim()).filter(Boolean).forEach((topic, i) => {
-        if (i > 0) {
-            const sep = document.createElement("span");
-            sep.className = "title-sep";
-            sep.textContent = " | ";
-            el.append(sep);
-        }
         const span = document.createElement("span");
         span.className = "title-topic";
-        span.textContent = topic;
+        if (i > 0) {
+            // The separator starts the next topic ("| RBA Holds"), so it never
+            // ends up alone on a line. The space before it is where lines break.
+            el.append(" ");
+            const sep = document.createElement("span");
+            sep.className = "title-sep";
+            sep.textContent = "| ";
+            span.append(sep);
+        }
+        span.append(topic);
         el.append(span);
     });
 }
