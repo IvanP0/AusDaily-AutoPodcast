@@ -709,6 +709,13 @@ button {
 /* Dim everything except the line being spoken */
 .transcript-body:has(.is-speaking) .line { opacity: 0.55; }
 
+/* A song in the transcript: "♪ Artist - Title" */
+.line.transcript-music {
+  color: var(--ink-soft);
+  font-style: italic;
+  font-size: 14px;
+}
+
 .line.is-speaking {
   opacity: 1 !important;
   background: var(--surface-2);
