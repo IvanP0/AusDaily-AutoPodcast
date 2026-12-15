@@ -1350,7 +1350,13 @@ kbd {
 
 /* ---------- Topic titles: "Woolworths Hacked | RBA Holds | Stage Tour" ---------- */
 
-.title-topic { white-space: nowrap; }   /* wrap between topics, not inside one */
+/* Each topic moves to the next line as a whole, like a word. Only a topic that's
+   wider than the screen by itself wraps inside, so it can't run off the edge. */
+.title-topic {
+  display: inline-block;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
 
 .title-sep {
   color: var(--accent);
