@@ -1,5 +1,84 @@
 [
   {
+    "date": "2026-12-16",
+    "title": "Housing Loses $500B | G20 Drops Climate | GTA 6 Bans",
+    "summary": "Housing slide, G20 declaration, AI agents",
+    "durationSeconds": 2867,
+    "audio": "https://audio.audaily.site/2026-12-16.mp3",
+    "script": "episodes/2026-12-16.txt",
+    "headlines": [
+      "Australian homes lose about $500 billion in value this year",
+      "G20 Doral Declaration omits climate change; Brazil refuses to sign",
+      "Russia and Ukraine begin biggest prisoner swap of the war",
+      "Google's Gemini agent arrives in Australia and can make calls",
+      "Xbox reverses GTA 6 achievement suspensions",
+      "Sony sets final deadline for new PlayStation game discs"
+    ],
+    "bytes": 34417849,
+    "chapters": [
+      {
+        "start": 0.0,
+        "title": "Cold Open"
+      },
+      {
+        "start": 107.3,
+        "title": "Housing Market Slide"
+      },
+      {
+        "start": 310.8,
+        "title": "Cyber Crisis and Quick Hits"
+      },
+      {
+        "start": 543.9,
+        "title": "Music: Steven Beddall - the warriors blade"
+      },
+      {
+        "start": 748.2,
+        "title": "G20 Declaration and a Leak"
+      },
+      {
+        "start": 1032.2,
+        "title": "Ukraine Prisoner Swap"
+      },
+      {
+        "start": 1119.2,
+        "title": "Tension in the Strait of Hormuz"
+      },
+      {
+        "start": 1234.8,
+        "title": "World Quick Hits"
+      },
+      {
+        "start": 1439.7,
+        "title": "Music: Flint - lose my mind"
+      },
+      {
+        "start": 1675.8,
+        "title": "AI Agents Arrive"
+      },
+      {
+        "start": 2157.5,
+        "title": "Music: Francesco DAndrea - rise again"
+      },
+      {
+        "start": 2322.2,
+        "title": "GTA Six Achievement Bans"
+      },
+      {
+        "start": 2473.5,
+        "title": "Sony's Disc Deadline"
+      },
+      {
+        "start": 2678.3,
+        "title": "Games Quick Hits"
+      },
+      {
+        "start": 2801.8,
+        "title": "Wrap Up"
+      }
+    ]
+  },
+  {
     "date": "2026-12-15",
     "title": "Australia Post Data Listed | Woolworths Slides | KOTOR",
     "summary": "Australia Post data, Woolworths fallout, Tarkov",

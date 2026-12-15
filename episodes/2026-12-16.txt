@@ -1,0 +1,414 @@
+Chapter: Cold Open
+Sam: Okay, I did it. I updated my phone last night.
+Riley: And?
+Sam: And I opened the new Health app. The Health Age thing. From yesterday's show.
+Riley: You said you'd never look.
+Sam: I said I wouldn't look before work. It was eleven pm. Technically that's after work.
+Riley: So what did it say?
+Sam: I'm not telling you.
+Riley: Sam.
+Sam: Okay. It said fifty-three.
+Riley: [laughing] You're thirty-eight.
+Sam: And then, underneath, it had a little suggestion. It said, "Consider a short walk."
+Riley: Your phone is a better co-host than I am.
+Sam: [quietly] It was so gentle about it. That's what hurt.
+Riley: Oh. Is the light on? The light's on. We're on.
+Sam: Morning! It's Wednesday the sixteenth of December, this is AU Daily, I'm Sam, and my body is fifty-three.
+Riley: I'm Riley, and I'm a normal age. It's Wednesday, so it's World Wednesday. The biggest stories from around the world, and why they matter here.
+Sam: Give us the rundown.
+Riley: At home, Australia's housing market has lost about half a trillion dollars in value this year. The PM is calling a national cabinet on the cyber attacks. And Woolworths is still offline.
+Sam: Then the world. The G20 wraps up in Miami with a statement that, for the first time ever, doesn't mention climate change.
+Riley: Russia and Ukraine begin their biggest prisoner swap of the war. Tensions in the Strait of Hormuz. A leaked British memo about Donald Trump. And the dictionary has picked its word of the year.
+Sam: In tech, Google's new AI agent lands in Australia, and it can make phone calls for you. And Apple hits pause on an Apple Watch feature that listens to your conversations.
+Riley: And in games, GTA Six players got suspended on Xbox for an achievement they didn't name. Sony sets a deadline for the end of game discs. And the Steam sale is nearly here.
+Sam: Let's walk.
+Chapter: Housing Market Slide
+Riley: We'll start with your biggest asset. Or, for a lot of people listening, the thing you can't afford.
+Sam: Housing.
+Riley: Housing. New figures from Cotality, reported by the ABC, show Australia's residential real estate lost about five hundred billion dollars in value in the year to November.
+Sam: Half a trillion. Okay, I need that in a unit I understand.
+Riley: It went from about twelve point two trillion dollars, down to about eleven point seven.
+Sam: That didn't help. Those are both just "a lot".
+Riley: Fair. National home values are down about five point eight per cent over the year. A year earlier, they were up seven and a half.
+Sam: So that's a real turnaround.
+Riley: It is. Now, which capital do you think fell the most?
+Sam: Sydney. It's always Sydney. Everything's bigger in Sydney, including the drop.
+Riley: You're right, actually. Sydney's down eleven point seven per cent over the year. The biggest annual fall of any capital.
+Sam: Eleven point seven! That's a lot of harbour views getting cheaper.
+Riley: And Brisbane and Perth have dropped more than seven per cent in just the last three months.
+Sam: Is anywhere going up?
+Riley: One capital. Darwin, up seven point eight per cent.
+Sam: Darwin! Darwin's just sitting there in the humidity, going, "Told you."
+Riley: So why is this happening? The ABC lists three main reasons. Five interest rate rises this year. Changes to how property investment is taxed. And cost-of-living pressure in general.
+Sam: Five rate rises in one year. That's a lot of letters from the bank.
+Riley: Yeah. And you can see it in the market. Listings are up nearly a quarter. Sales are down about fifteen per cent. So there are more houses for sale, fewer people buying, and sellers are accepting bigger discounts.
+Sam: So who's this good for, and who's it bad for?
+Riley: That's the honest question. If you're a first home buyer with a deposit and a job that feels safe, prices are coming down for you.
+Sam: But your mortgage costs more.
+Riley: Right. Higher rates eat into the savings. And if you bought recently at the peak, falling values can be scary, especially if you need to sell.
+Sam: Mm.
+Riley: And it's not over. AMP's chief economist, Shane Oliver, now expects a total national fall of about eighteen per cent from top to bottom. That's up from his earlier estimate of fifteen.
+Sam: Eighteen. So we're somewhere in the middle of the slide.
+Riley: Mm. And remember, last week the Reserve Bank held rates at an eighteen-year high. So there's no relief coming from that direction just yet.
+Sam: And this is a lot of people's retirement plan, isn't it? The house.
+Riley: For many Australians, yes. Most household wealth here is tied up in property. So when values drop this much, people feel poorer, even if they're not selling. And when people feel poorer, they tend to spend less.
+Sam: Which hits shops, cafes, everything.
+Riley: Right. It flows through the whole economy. That's why economists watch these numbers so closely.
+Riley: That's his view. Cotality's Gerard Burg says a sustained recovery is unlikely until inflation and interest rate expectations improve. And another forecaster, PRD, expects a subdued twenty twenty-seven.
+Sam: Subdued. Which is also how I'd describe my Health Age.
+Riley: Let it go.
+Sam: Never.
+Chapter: Cyber Crisis and Quick Hits
+Riley: Next, the cyber attacks, because there's movement from Canberra.
+Sam: Go on.
+Riley: The Prime Minister says he'll convene a national cabinet next week, with the state and territory leaders, on AI and the cyber attacks. That follows the attacks on Woolworths, Australia Post and NAB.
+Sam: And this comes straight off the G20, where he met the AI bosses.
+Riley: Right. And he's taken a clear line. He says AI is, in his words, "part of the solution" against these attacks. His argument is that AI already exists and is already being used, so switching it off isn't realistic.
+Sam: So the plan is to fight AI with AI.
+Riley: Partly. Bloomberg reports OpenAI told the Prime Minister it will help Australia respond to the attacks, and it's reviewing how hackers have exploited its models and other labs' models.
+Sam: Hang on. On Monday, OpenAI said it found no evidence linking its models to our attacks.
+Riley: To the incidents it had examined, yes. This is a pledge to help, and to look at how hackers use these tools more broadly. It isn't an admission.
+Sam: Got it. And Woolies?
+Riley: Still offline. The websites and apps for Woolworths, Big W and Milkrun are still down, more than a week on, and still no date for a return.
+Sam: More than a week. At this point I've forgotten how to buy groceries online. I'm just wandering the aisles, like it's two thousand and five.
+Riley: The ABC spoke to experts about why it's taking so long. Their view is that the severity of the hack matters. If attackers got deep into the systems, you can't just flick things back on. You have to be sure they're gone, and that it's safe to reconnect.
+Sam: Right. It's like a house with termites. You don't just paint over it.
+Riley: That's actually a good comparison. There's one bit of normal service, though. Everyday Rewards came back for in-store use on the weekend, so you can use your points at the checkout again.
+Sam: Small mercies.
+Riley: And with all these breaches, the advice from last week still stands. Be suspicious of texts and calls about your data, refunds or deliveries. Go to the company directly.
+Sam: One more cyber-adjacent one. AUSTRAC?
+Riley: Yes. Australia's financial crimes watchdog, AUSTRAC, has cancelled the registration of a crypto ATM provider called Cryptolink, according to Bloomberg. It's part of a wider crackdown on the digital asset sector.
+Sam: Crypto ATMs. The machines in the corner of the servo, next to the ice freezer.
+Riley: That's the ones. Regulators here have been worried for a while that they're a favourite tool for scammers.
+Sam: Okay, quick hits. Something nice, please.
+Riley: Cricket. Australia beat Sri Lanka in a one-day international, and Tahlia McGrath took her first five-wicket haul in international cricket.
+Sam: First five-for! Huge. That's a ball you get to keep, isn't it?
+Riley: Traditionally, yes. And from the weather department, a slightly alarming one. The ABC reports the Bureau has had to extend its scale for forecasting ocean heat off Tasmania's east coast.
+Sam: Extend the scale? Like, the scale ran out?
+Riley: Basically. It's added extra levels, up to seven degrees above normal, to cover the warming it's forecasting there.
+Sam: That's a sentence you never want to hear about the ocean. "We needed a bigger ruler."
+Riley: Right. And parts of northern South Australia are still in a severe heatwave this morning, with hot nights too.
+Sam: And here in Melbourne, for the walk?
+Riley: Lovely. Sunny, top of about twenty-six, light southerly winds, no rain.
+Sam: Twenty-six and sunny. Even my fifty-three-year-old knees can handle that.
+Riley: Tomorrow's also around twenty-six, but there's a slight chance of a shower or a thunderstorm in the morning.
+Sam: Classic Melbourne. Sunny Wednesday, storm Thursday, and by Friday we'll be wearing a puffer jacket to the beach.
+Riley: That's the world tour of Melbourne weather. Speaking of world tours. Quick song, then it's World Wednesday proper. Here's  the warriors blade by Steven Beddall .
+Music: break
+Chapter: G20 Declaration and a Leak
+Sam: That was  the warriors blade by Steven Beddall . And we're back, and we're going global.
+Riley: The G20 in Miami has wrapped up. It was held at Donald Trump's golf resort in Doral, and it ended with a statement called the Doral Declaration.
+Sam: Named after a golf course. Very on brand.
+Riley: Here's why it's making news. For the first time in G20 history, the final text doesn't mention climate change at all.
+Sam: At all? Not even a little footnote?
+Riley: Not at all. And that matters, because G20 countries produce about eighty per cent of the world's greenhouse gas emissions.
+Sam: So the room that makes most of the emissions didn't mention them.
+Riley: That's the criticism. Instead, the text says each member has a "sovereign right" to choose its own energy mix, and it lists conventional sources like oil and gas alongside low- and zero-emission technology.
+Sam: And this came out the day after the State of the Climate report here, which we talked about yesterday.
+Riley: Right. One point six degrees of warming since nineteen ten. Quite the contrast in one week.
+Sam: Was everyone on board?
+Riley: No. Brazil refused to endorse it. Its objection was that the text left out climate change. And because Brazil didn't sign, it couldn't be issued as an official joint G20 declaration.
+Sam: So one country said no, and the whole thing gets downgraded.
+Riley: That's how it works. All the other members present backed it, according to the German news agency dpa.
+Sam: And Ukraine?
+Riley: That's the other big omission. There's no explicit reference to Russia's war in Ukraine. That's the first time since the invasion in twenty twenty-two. There's just a general line that resolving wars is essential for economic growth.
+Sam: Even though Putin literally spoke to the summit on a screen.
+Riley: Yes. We covered that yesterday. And there was one line in the text that got a lot of attention. It applauds the US presidency for its contribution to "making the G20 great again".
+Sam: Ah. Subtle.
+Riley: And on AI, which was a big focus, the leaders backed the idea that AI should be adopted in a secure and trustworthy way. But there's a split on rules. Trump said the US "totally rejects" what he called a globalist regime to over-regulate superintelligence.
+Sam: And Australia's position is the opposite, isn't it? The PM wants mandatory rules for the biggest AI models.
+Riley: That's what he said on Monday. Australia's pushing for guardrails, especially after our cyber attacks. So Australia was among the countries backing the declaration, but on AI rules, we're a lot closer to the Europeans than to the Americans.
+Sam: So why does this matter to someone walking to work in Melbourne?
+Riley: Two reasons. On climate, these declarations are a signal. When the biggest economies stop mentioning it, critics worry it makes it easier for everyone to slow down. And on AI, our national cabinet next week will be working out rules while the world's biggest AI power is heading the other way.
+Sam: So we're making our own rules, in a world that can't agree.
+Riley: Pretty much.
+Riley: Staying with the G20, there's a diplomatic headache in London.
+Sam: The memo.
+Riley: The memo. Britain's ambassador in Washington, Sir Christian Turner, wrote a confidential note to the UK Prime Minister, Andy Burnham, before the summit. And it leaked to The Times.
+Sam: What did it say?
+Riley: Among other things, it said Trump's "friendship" with Putin, with friendship in inverted commas, was getting in the way of ending the war in Ukraine.
+Sam: Okay, that's pointed.
+Riley: And it described Trump as "more angry bird than lame duck". That's borrowing from a headline in The Economist.
+Sam: Angry bird. Like the phone game. That's going to stick.
+Riley: It probably will. The memo also described the president's team as defensive about stalemates in Iran and Ukraine.
+Sam: And how has Downing Street reacted?
+Riley: They've launched a leak inquiry. A spokesman for the Prime Minister said they take leaks incredibly seriously, called it regrettable, and said the PM still has confidence in the ambassador.
+Sam: Was anyone hacked? Given the month we're having.
+Riley: A reporter asked exactly that, whether Russia could be behind it. The spokesman said he'd caution against speculation.
+Sam: So, no hack confirmed.
+Riley: No. And there's history here. Back in twenty nineteen, a different British ambassador in Washington had his frank memos about Trump leaked too. He ended up resigning.
+Sam: Oof. So this has happened before, and it didn't end well.
+Riley: It didn't. Ambassadors are paid to give honest assessments in private. The problem is when private becomes public.
+Sam: That's the whole job of a group chat, Riley. Private until someone screenshots it.
+Riley: That's diplomacy, yes.
+Chapter: Ukraine Prisoner Swap
+Riley: Next, Russia and Ukraine. They've started what's expected to be the biggest prisoner of war exchange since Russia's full-scale invasion in twenty twenty-two.
+Sam: How many people?
+Riley: In the first stage on Tuesday, five hundred Ukrainian prisoners of war came home, and Russia says it received five hundred of its soldiers.
+Sam: And there's more to come?
+Riley: Yes. It's happening in stages. Donald Trump says the full deal will let three thousand four hundred and four prisoners return, split evenly between the two sides.
+Sam: Where did it happen?
+Riley: Russian state TV says the exchange took place in the border region with Belarus. The swap was agreed in US-mediated talks in Abu Dhabi in November.
+Sam: And Zelenskyy?
+Riley: He thanked the United States and said the next stages should follow in the very near future.
+Sam: For the families waiting, that's huge news.
+Riley: It is. Some of these soldiers have been held for a long time. There are also holiday pauses in the fighting. Moscow has announced three forty-eight hour pauses over Christmas and New Year, and Zelenskyy says Kyiv supports them and that they could create space for diplomacy.
+Sam: Is this a sign the war's close to ending?
+Riley: Hard to say. The ABC notes the US-led peace efforts haven't produced a breakthrough. But these talks have led to several prisoner exchanges, and to the return of soldiers' bodies to their families.
+Sam: So, real progress on the human side, even if the big deal isn't there yet.
+Riley: That's a fair way to put it.
+Chapter: Tension in the Strait of Hormuz
+Riley: Now to the Middle East, and the war involving Iran, the United States and Israel. The focus this week is the Strait of Hormuz.
+Sam: The narrow bit of sea between Iran and Oman.
+Riley: That's the one. Normally about a fifth of the world's oil passes through it. Iran's Revolutionary Guards claim several tankers have hit sea mines there in recent days, including ships travelling under US military escort.
+Sam: And is that true?
+Riley: That's the issue. The claims can't be independently verified. And US Central Command flatly rejects them. It says no ship has hit a sea mine while transiting the internationally recognised traffic lanes, and that the strait remains clear of mines.
+Sam: So two completely different stories.
+Riley: Yes. What we do know is that there have been real incidents nearby. Earlier this month, a gas tanker was set on fire by a projectile near the coast of Oman, and on Friday another tanker was hit by an unknown projectile in the same area. The crew of that one were reported safe.
+Sam: And Iran is making more threats?
+Riley: Iran's security chief, Mohsen Rezaei, threatened to strike any location used by the US and Israel to attack Iran. And Iran says ships that call at Israeli ports from the first of January will be barred from the strait for two years.
+Sam: And what did Trump say at the G20?
+Riley: He said he wants to, quote, "get Iran done".
+Sam: So why does this matter here?
+Riley: Fuel. Australia imports most of its fuel, and oil prices react to any threat to shipping through Hormuz. Prices rose on the reports of mines over the weekend.
+Sam: So if the bowser price jumps before Christmas, this is part of the reason.
+Riley: It can be. Fuel prices move for lots of reasons, but shipping risk in the Gulf is a big one. And it's not just petrol. Freight, flights, anything that needs fuel to move.
+Sam: Which is basically everything you buy.
+Riley: Pretty much. We'll keep an eye on it.
+Chapter: World Quick Hits
+Riley: A few more from around the world. In Bangladesh, today was meant to be a big day.
+Sam: The former Prime Minister, Sheikh Hasina.
+Riley: Yes. She was ousted in a mass uprising in twenty twenty-four and has been living in exile in India. She'd vowed to return today, the sixteenth of December, which is the anniversary of the end of Bangladesh's nineteen seventy-one liberation war.
+Sam: And she's not going?
+Riley: She's postponed. In an audio message, she said she couldn't get a flight for today, and that she'll return by the thirty-first of December.
+Sam: Why is it such a big deal?
+Riley: Because she's been sentenced to death in absentia for crimes against humanity, over the deadly crackdown on protesters during that uprising. Hundreds of protesters were killed. She rejects the verdict.
+Sam: So if she goes back, she could be arrested.
+Riley: That's the risk. Her aide says she won't announce her travel date or route in advance, to stop the government from blocking her. A newly elected government took office earlier this year. So the next two weeks could be very tense.
+Sam: Next one. Two planes in New York?
+Riley: Yes. At JFK Airport, just after midnight on Tuesday local time, two planes touched tails while on the ground. An El Al Dreamliner heading to Tel Aviv, and a smaller Endeavor Air regional jet.
+Sam: Anyone hurt?
+Riley: Three people had injuries that weren't life-threatening. All the passengers got off safely and went back to the terminal, and El Al cancelled the flight.
+Sam: A ground collision. So basically a very expensive car park bump.
+Riley: With three hundred people inside. Investigators will look at how it happened.
+Riley: And finally, something lighter. The dictionary people have spoken.
+Sam: Word of the year!
+Riley: Merriam-Webster, the big American dictionary, has picked its word of the year for twenty twenty-six. Sam, last year's word, go.
+Sam: Easy. Twenty twenty-five was "rizz". Everyone was saying it. I was saying it. I had rizz.
+Riley: [deadpan] You did not have rizz.
+Sam: I had moderate rizz.
+Riley: It wasn't rizz. Merriam-Webster's word for twenty twenty-five was "slop". As in, low-quality AI junk.
+Sam: Slop? Wait, that's the Nintendo thing from yesterday. The war on eShop slop.
+Riley: Exactly. Last year's word is now an official Nintendo policy.
+Sam: Okay, fine, slop. What's this year's?
+Riley: This year's word is "agency".
+Sam: Agency? Like a travel agency?
+Riley: The meaning they're pointing to is "the ability and freedom to exert one's own will". Basically, being in control of your own choices.
+Sam: Why that one?
+Riley: Merriam-Webster links it to anxiety about AI. Its lexicographer, Peter Sokolowski, told AP, "We are clearly living in a moment of cultural unease." Other words people looked up this year had the same vibe, like "alignment" and "human-made".
+Sam: That's quite a depressing word of the year. I wanted something fun. Like "fifty-three".
+Riley: That's a number.
+Sam: It's my word.
+Riley: And there's a twist. It's not just about humans having agency. It's that AI agents are now doing things on our behalf, sometimes in ways people didn't expect.
+Sam: Agents. Hmm.
+Riley: Agents. Like, for example, one that landed in Australia yesterday. Hold that thought. Song first. This one's  lose my mind by Flint .
+Music: break
+Chapter: AI Agents Arrive
+Sam: Right. You've had a whole song to explain that link.
+Riley: Google's new Gemini agent. It started rolling out in Australia yesterday, and it's free for eligible users over eighteen.
+Sam: So what is an agent, exactly? As opposed to a chatbot?
+Riley: A chatbot answers questions. An agent goes and does things for you. This one can connect to your Gmail, your calendar, your Google Drive. It can give you a morning brief, and warn you about schedule clashes.
+Sam: A morning brief. That's literally this show. Riley, we're being replaced.
+Riley: It can't do the Health Age jokes.
+Sam: Give it a week. What else?
+Riley: Here's the big one. It can make phone calls to businesses for—
+Sam: [excited] Wait— phone calls? So I never have to ring anyone again?
+Riley: That's the pitch. To get a quote, check if something's in stock, or make a booking.
+Sam: Riley, this is the greatest invention since the flat white. I'd rather build flat-pack furniture than ring a plumber.
+Riley: And I think it's a terrible idea.
+Sam: What? Why?
+Riley: Because the person on the other end didn't sign up to chat with a robot. Imagine you work at a hardware store, the week before Christmas, and half your calls are AI agents asking if you've got a specific drill bit.
+Sam: But they'd ask that anyway! At least the AI is polite. When I ring, I panic and say "love you" at the end.
+Riley: You've done that?
+Sam: To a plumber. Twice. Same plumber.
+Riley: [laughing] That's a you problem, not a technology problem.
+Sam: And that's my point! It solves the me problem!
+Riley: Fine. But there's a safety side too. Google says the agent is, quote, "designed to ask you first". There's a one-tap approval before it does anything important.
+Sam: That's good. You don't want it booking things on its own.
+Riley: Right. And some features aren't here yet. In the US it can shop for you, and even check out with Google Pay when there's a deal. In Australia, it can't do the checkout for you yet.
+Sam: So it can't do Chadstone for me at Christmas.
+Riley: No. Nobody can do Chadstone for you at Christmas. You have to face the car park yourself.
+Sam: Level four. Every December. It's my Mordor.
+Riley: And free accounts have caps on the more complex tasks.
+Sam: Okay, but serious question. To do all this, it needs to read my email, my calendar, my documents.
+Riley: That's the trade-off with every agent. The more it can see, the more useful it is. And the more you're trusting the company with.
+Sam: And with all the breaches this month, that's not a small thing.
+Riley: No. So the sensible approach is to start small. Connect the things you're comfortable with, check what it's allowed to do, and keep that approval step on.
+Sam: Good advice. And there's a camera trick too, isn't there?
+Riley: Yes. With the Gemini Live features on your phone, you can point your camera at something, or share your screen, and turn what it sees into a Google Doc or Sheet. That bit isn't available in the UK or Europe, but it is here.
+Sam: So I could point it at my fridge and get a shopping list.
+Riley: In theory. In your case, it would be a very short list.
+Sam: Mustard and regret.
+Riley: Now, the other agent news this week. OpenAI launched something called Skydive.
+Sam: Skydive. Great name for software. Very calm.
+Riley: It's a new mode in the ChatGPT app on Mac. While you talk or type to it, it watches your screen live, and it can move around your apps, open files, type, and finish tasks for you.
+Sam: So it's driving your computer while you sit there.
+Riley: Pretty much. Let me do this one properly. [deadpan] Next stop, your desktop. This AI is now taking control of the mouse. Please stand clear of the spreadsheet.
+Sam: [laughing] Change here for regret.
+Riley: And the real version. OpenAI says it's much faster than its older computer-use tools. Guess how much faster.
+Sam: Twice as fast?
+Riley: About seventeen times faster at the default speed, and up to twenty-six times at the fastest setting.
+Sam: Twenty-six times! I can't even hook turn that fast.
+Riley: Nobody can hook turn fast. That's the point of a hook turn. You wait in the middle of the intersection and think about your life.
+Sam: True.
+Riley: On privacy, OpenAI says it doesn't save the screen images, video or audio, and doesn't plan to train on them. But it may keep a transcript and a record of what it did, if its safety checks flag a concern.
+Sam: So it's watching, but it says it isn't keeping the tape.
+Riley: That's the claim. Right now it's only for the expensive Pro plans and business customers. And there are safety brakes. If you move the mouse, you take back control. You can stop it by pressing Escape twice. And it pauses for your review before things like sending a message or permanently deleting files.
+Sam: Good. Because I can picture it. "Would you like me to tidy your desktop?" And then my whole tax folder's gone.
+Riley: Which brings us back to the word of the year. Agency. Who's actually in control?
+Sam: As HAL said in 2001: A Space Odyssey, "I'm sorry, Dave. I'm afraid I can't do that."
+Riley: That's the nightmare version. Here, the agent's supposed to ask first, and you're supposed to be able to say no.
+Sam: I'd like an agent that says "I'm sorry, Sam. I'm afraid you can't afford that."
+Riley: That's just your bank.
+Riley: We've got a caller on this. Luke from Warrnambool, you're on AU Daily.
+Caller: Morning, boys. Sam, I've got to say, the AI phone call thing is the worst idea I've heard all year.
+Sam: Luke! You're supposed to be on my side!
+Caller: I run a fishing tackle shop, mate. Best part of my day is a bloke ringing to ask what's biting.
+Riley: See? Human connection.
+Caller: If a robot rings me asking about stock, I'm telling it the fish are all on holiday.
+Sam: Luke, that's sabotage.
+Caller: That's customer service in Warrnambool, mate. Cheers.
+Riley: Thanks, Luke. I think he just won the debate for me.
+Sam: He did not. He's one man with a tackle shop.
+Riley: A very persuasive tackle shop.
+Riley: Okay, another agency story. Apple is delaying two Apple Watch features, after a backlash over privacy.
+Sam: These are the listening ones.
+Riley: Yes. One is called Siri Recap. It transcribes conversations and makes AI summaries. The other is Live Rewind, which shows a text snippet on your watch so you can catch up on what someone just said.
+Sam: So if you zone out in a meeting, your watch tells you what you missed.
+Riley: That's the idea. The problem is it's listening to everyday conversations, including from people who never agreed to be recorded.
+Sam: Right. The person across the table didn't sign up for that.
+Riley: Exactly. Apple says it's delaying the public release while it continues to refine them. There's no new date. The features are still in testing.
+Sam: Were they any good, at least?
+Riley: Bloomberg tested an early version and found the summaries rarely justified the potential privacy trade-offs. And 404 Media reports the US state of New Hampshire's Department of Justice is reviewing whether the features could break its consent and recording laws.
+Sam: Hmm. So it's a privacy issue and possibly a legal one.
+Riley: Yes. It's a bit like what Google's agent is doing in reverse. That one asks you first. This one was listening first.
+Sam: I'll be honest, I'm torn on this one. A watch that tells me what my boss just said? Very useful.
+Riley: A watch that records your boss without asking? Less useful when your boss finds out.
+Sam: Fair. My comment under that one: "Finally, a device that listens to me. Oh. It's listening to everyone."
+Riley: One more privacy and AI story, quickly. In the UK, the competition regulator has ordered Meta to let rival companies' AI agents keep operating on WhatsApp, while it investigates whether Meta favours its own AI there. That's from Reuters.
+Sam: So Meta can't kick out other AI chatbots while it's being investigated.
+Riley: Right. Regulators want to make sure the platform owner doesn't lock out the competition.
+Sam: That's tech. Games next, and I've been waiting all morning for this one.
+Riley: Quick song first. This is  rise again by Francesco DAndrea .
+Music: break
+Chapter: GTA Six Achievement Bans
+Riley: Now, speaking of things you shouldn't say out loud near your watch.
+Sam: Was that meant to be a link? That was a ramp into a wall.
+Riley: It got us here. Grand Theft Auto Six. Fresh off winning Game of the Year on the weekend.
+Sam: Eight awards. Sweeping the night. And now, a scandal.
+Riley: VGC reports that some Xbox players got suspended for two days, just for earning an achievement in GTA Six.
+Sam: For playing the game properly!
+Riley: Here's what happened. There's an achievement in chapter two. Its name has some profanity in it.
+Sam: How rude are we talking?
+Riley: It includes a word for a body part, and the words "drug money".
+Sam: It's Grand Theft Auto. That's the most GTA sentence ever written. That's practically the tagline.
+Riley: So when you unlock it, Xbox shares it to your activity feed, where your friends can see it. Other players saw the rude word and reported it. And those reports triggered automatic suspensions.
+Sam: So you get punished for a sentence Rockstar wrote.
+Riley: Exactly. You didn't name it, you just earned it.
+Sam: Okay. Sam's Headline. "Xbox Bans Gamers For Crime Of Being Good At Crime."
+Riley: [deadpan] "Xbox reverses suspensions caused by automated reports of an achievement title."
+Sam: Mine sells more papers.
+Riley: Mine is what happened. The suspensions lasted two days, and they blocked messaging, multiplayer and media uploads.
+Sam: So you could still play, but you couldn't talk to anyone.
+Riley: Right. Like being sent to your room, but your room has a fully detailed Vice City.
+Sam: Honestly, that sounds like a holiday.
+Riley: Players had been reporting this for about a week, VGC says. People posting that they'd been suspended and had no idea why.
+Sam: Imagine getting that email. "You have been suspended." For what? "For finishing a mission."
+Riley: Xbox Support says the accounts were suspended in error. It says it's issued a fix and started removing those suspensions.
+Sam: Good. Captain America would've been on the moderation team. "Language!"
+Riley: That's Avengers: Age of Ultron, yes. And it fits, because the system saw the language and didn't understand the context.
+Sam: This is the agency thing again, isn't it? An automatic system doing things nobody expected.
+Riley: It is. The word of the year keeps finding us. And if you're worried, VGC says you can turn off your activity feed in your Xbox settings, under Preferences, so your achievements aren't shared.
+Sam: Or just don't unlock it.
+Riley: You can't avoid it. It's in the main story.
+Sam: [laughing] So the only way to stay safe is to never finish chapter two. That's how I play every game anyway.
+Chapter: Sony's Disc Deadline
+Riley: Next, a bigger story about the future of games you can actually hold.
+Sam: Discs.
+Riley: Discs. VGC reports Sony has given game publishers a final deadline for ordering brand new PlayStation game discs. It's the first of December, twenty twenty-seven. That was first reported by Game File.
+Sam: So after that, no new games on disc?
+Riley: Not quite. Publishers can order discs before the deadline and release them later, even into twenty twenty-eight. And existing disc games can still be re-ordered. But entirely new games can't get a disc after the deadline.
+Sam: And this follows what Sony said earlier in the year.
+Riley: Yes. Sony announced in the middle of the year that PS5 discs would stop being made for games launching after January twenty twenty-eight.
+Sam: Riley, this is a tragedy. And I'm going to say it. Physical media is better.
+Riley: Here we go.
+Sam: When you buy a disc, you own it. You can lend it. You can sell it. You can find it in a box in twenty years and go, "Oh, I remember this."
+Riley: When was the last time you lent someone a game?
+Sam: Twenty nineteen. I lent my cousin a racing game.
+Riley: And did you get it back?
+Sam: That's not the point.
+Riley: It's exactly the point. Digital games don't get lost, don't get scratched, and can't be kept by your cousin.
+Sam: But digital games can be taken away! Remember those games that got delisted? You buy a licence, not a game.
+Riley: That's a fair point. I'll give you that one.
+Sam: Thank you.
+Riley: But be honest. How many of your discs are still in the right cases?
+Sam: Some.
+Riley: How many?
+Sam: [quietly] My FIFA case has a DVD of Shrek in it.
+Riley: [laughing] That's not an archive, that's a crime scene.
+Sam: It's a time capsule. Look, discs are like family heirlooms. As Darth Vader said, "Luke, I am your father." You pass things down.
+Riley: He never says "Luke" in that line.
+Sam: He absolutely says "Luke". It's the most famous line in movies.
+Riley: The line is, "No, I am your father." No "Luke".
+Sam: That can't be right. Everyone says "Luke".
+Riley: Everyone's wrong. It's one of the most famous misquotes in film. You can check the scene.
+Sam: [sighs] Fine. "No, I am your father." It's less catchy.
+Riley: It's also correct.
+Riley: And to be fair, there's a real argument on your side. Former PlayStation US boss Shawn Layden called dropping discs a significant hit to the brand. He says the roughly one in five players who buy physical copies are super important collectors.
+Sam: One in five! That's a lot of people with shelves.
+Riley: VGC also noted the disc plan drew significant criticism from fans. Sony's response was that it will "cautiously move forward".
+Sam: Cautiously move forward. That's what I say when I'm walking into the sea at Sorrento.
+Riley: So, agree to disagree?
+Sam: No. You're wrong, and I'll prove it at the Steam sale.
+Riley: The Steam sale is all digital, Sam.
+Sam: [deadpan] That's how sure I am.
+Riley: Okay, I'll make you a bet. When the Steam Winter Sale starts, you'll buy at least one game you already own on disc.
+Sam: Never. I'm a man of principle.
+Riley: We'll check on Monday. If you do, you have to read out your Steam purchase history on air.
+Sam: Deal. And if I don't, you have to admit discs are better.
+Riley: [sighs] Deal. On Monday.
+Chapter: Games Quick Hits
+Riley: Quick ones to finish. Halo Campaign Evolved got a free co-op update yesterday, bringing back Firefight.
+Sam: Firefight! Holding off wave after wave of enemies with your mates.
+Riley: Nine Firefight modes for up to four players, including two-player split-screen, ten new arena maps, and crossplay across Xbox, PlayStation and PC. There's also a Theater mode, so you can replay your games with a free camera.
+Sam: Split-screen! I love split-screen. Sitting next to someone, screen-peeking, arguing about who took the rocket launcher.
+Riley: It was you. It was always you.
+Sam: [laughing] I needed it more.
+Riley: If you're on PlayStation Plus Extra or Premium, Astro Bot joined the game catalogue yesterday. That's the twenty twenty-four Game of the Year at the Game Awards, from Team Asobi.
+Sam: Little robot, big heart. If you've got Plus and haven't played it, that's your Christmas sorted.
+Riley: It's a 3D platformer, very much in the Mario tradition, and it's packed with cameos from PlayStation history.
+Sam: It's the one game I've ever played where I smiled the whole way through. Even the hard levels. Especially the hard levels.
+Riley: You cried on the last boss.
+Sam: Happy tears, Riley. Happy tears.
+Riley: A sad one. nWay, the studio behind Power Rangers: Battle for the Grid, is closing after fifteen years. The CEO announced it on LinkedIn. The game is being taken off the stores, and its online services are shutting down by the end of the year.
+Sam: That's tough for the team, right before Christmas.
+Riley: It is. And it's actually a pretty good example of what you were saying. When online services shut down, what you bought can stop working.
+Sam: [excited] See! Thank you!
+Riley: I'm agreeing with one point. Not the whole argument. Don't put that on the scoreboard.
+Sam: It's going on the scoreboard.
+Riley: And finally, the Steam Winter Sale. As we corrected yesterday, it starts at five am on Friday, Melbourne time, and runs until the fourth of January, US time.
+Sam: Five am Friday. Riley's already got an alarm set.
+Riley: I'm going to be watching your purchases. For the bet.
+Sam: You'll be disappointed.
+Chapter: Wrap Up
+Riley: That's the show. Quick recap. Australia's housing market lost about five hundred billion dollars in value this year, and Sydney's had the biggest fall.
+Sam: The PM is calling a national cabinet next week on AI and the cyber attacks, and Woolworths is still offline.
+Riley: The G20 ended with a declaration that doesn't mention climate change, and Brazil refused to sign it.
+Sam: Russia and Ukraine have started their biggest prisoner swap of the war, with five hundred coming home on each side in the first stage.
+Riley: Iran claims tankers have hit mines in the Strait of Hormuz, and the US denies it. A leaked memo has Downing Street hunting for the leaker. And the word of the year is "agency".
+Sam: Google's AI agent can now make phone calls for you in Australia, Apple's pressed pause on the listening watch, and Xbox has reversed the GTA Six achievement suspensions.
+Riley: Sony's set a final deadline for new game discs, and there's a bet riding on Sam's Steam habits.
+Sam: And my Health Age is fifty-three, and my phone thinks I should go for a walk.
+Riley: Good news. You're on one.
+Sam: Thanks for walking with us. Take a hat, it's sunny out there.
+Riley: See you tomorrow.
