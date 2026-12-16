@@ -1,0 +1,433 @@
+Chapter: Cold Open
+Sam: Okay. Ask me where my credit card is.
+Riley: Where's your credit card, Sam?
+Sam: In the freezer. Inside a block of ice. In an old ice cream container.
+Riley: Because of the bet.
+Sam: Because of the bet. The Steam sale starts at five tomorrow morning, and I am not buying a single game I already own on disc. The ice is my willpower.
+Riley: Your card's frozen solid.
+Sam: Solid. I'd need a hair dryer and twenty minutes of shame to get it out.
+Riley: Sam. Your phone has your card saved in it.
+Sam: [quietly] Oh no.
+Riley: [deadpan] Tap to pay. Your phone is the card.
+Sam: So I froze a piece of plastic for nothing.
+Riley: You froze a piece of plastic and a tub of vanilla, by the look of it.
+Sam: The vanilla was a casualty of war.
+Riley: Hang on. Why is the red light— we're live. We're live. Good morning, it's Thursday the seventeenth of December, this is AU Daily, I'm Riley.
+Sam: And I'm Sam, and my willpower is currently in the freezer, next to the peas.
+Riley: It's Thursday, so it's Pop Culture Thursday. A quick spin through the news at home, and then films, TV, anime and music.
+Sam: And today is a huge day for films. Possibly the biggest day of the year.
+Riley: It is. Here's the rundown. Woolworths says online shopping won't be back until next year, and it's gone to court over the stolen data.
+Sam: A US-based gas investor is now the biggest shareholder in Santos, and people are asking questions. And you can soon drive from Melbourne to Brisbane without hitting a single red light. Allegedly.
+Riley: Then the main event. Avengers: Doomsday and Dune: Part Three both open in Australian cinemas today. On the same day.
+Sam: Dunesday!
+Riley: Then One-Star Corner, where we look at Netflix's top ten, and the reviews it got.
+Sam: Plus the anime with the longest titles in history, Jump Festa this weekend, and Nickelback say people just got bored of hating them.
+Riley: Let's get into it.
+Chapter: Woolworths Offline Until 2027
+Riley: We'll start with Woolworths, because there's a big update.
+Sam: Is it back? Tell me it's back.
+Riley: It's not back. In a statement late yesterday, Woolworths said its online shopping won't return until twenty twenty-seven.
+Sam: Twenty twenty-seven. So Christmas shopping on the Woolies app is officially cancelled.
+Riley: For this year, yes. Woolworths says the services "will return in stages once we know they are safe."
+Sam: In stages. So maybe the app comes back, but the delivery comes back later?
+Riley: They haven't said what order it'll happen in. Just that it'll be gradual, and only when it's safe.
+Sam: And this all started on the fourth of December.
+Riley: Right. The reports describe two intrusions, on the fourth and the eighth of December, and about fourteen million records taken.
+Sam: Fourteen million. That's more than half the country.
+Riley: It's a lot of people. What Woolworths has confirmed as affected is names, dates of birth, addresses, email addresses, phone numbers and Everyday Rewards card numbers.
+Sam: Okay, and what's the court thing?
+Riley: Woolworths got an emergency court order. It's an interim injunction from the New South Wales Supreme Court, granted on Sunday.
+Sam: Which does what, exactly?
+Riley: It restricts anyone from accessing, viewing, publishing or sending on the stolen data.
+Sam: Does a court order actually stop hackers, though? They're not exactly checking the New South Wales court lists.
+Riley: Fair question. It won't stop a criminal on the other side of the world. But it does give Woolworths a legal tool against anyone here who tries to publish or share it. Media outlets, websites, platforms.
+Sam: So it's more about the people who might pass it around.
+Riley: That's the idea. And the case goes back to court tomorrow.
+Sam: And there are claims the data has already been published?
+Riley: That's the other bit. A Ukrainian security researcher, Volodymyr Diachenko, told the ABC he found data that appeared to be linked, using a tool that scans the internet for exposed databases. He says it was only visible for a short time, in early December.
+Sam: And Woolworths says?
+Riley: Woolworths says those claims are "unverified at this stage."
+Sam: So, not confirmed.
+Riley: Not confirmed. This morning, the ABC also reports Woolworths has told staff a criminal investigation is underway, and the recovery will be, in its word, a "marathon".
+Sam: A marathon. Not a sprint.
+Riley: Not a sprint. Woolworths says it's working with the New South Wales Police Cybercrime Squad, the Australian Signals Directorate and the National Office of Cyber Security.
+Sam: And in Canberra?
+Riley: The Opposition and the Greens are both criticising the government, saying it's been too slow on privacy reform, given the wave of breaches. And as we said yesterday, the PM's national cabinet on AI and the cyber attacks is next week.
+Sam: So what do we do in the meantime, as people who buy groceries?
+Riley: The same advice as all month. If your details were in it, expect scams that use your real name and birthday to sound convincing. Don't click links in texts about refunds, rewards points or deliveries. Go to the company's app or website yourself.
+Sam: And the stores are still open.
+Riley: The stores are open. The CEO, Amanda Bardwell, said meeting demand at this time of year is always a challenge, and these events have added extra complexity.
+Sam: Extra complexity. That's corporate for "we're writing hot chicken labels with a biro."
+Riley: That's not in the statement.
+Sam: It's in my heart.
+Chapter: Santos and Quick Hits
+Riley: Next, energy. And a company most people know from the side of a footy jumper or the news.
+Sam: Santos. The gas people.
+Riley: The gas people. The ABC reports a US-based firm, MidOcean Energy, has bought more than thirteen per cent of Santos. That makes it the biggest shareholder.
+Sam: Thirteen per cent of Santos. What does that cost?
+Riley: About four point one billion Australian dollars.
+Sam: Four billion. On gas shares. I hesitated on a six dollar coffee this morning.
+Riley: Here's why people are paying attention. MidOcean is American, but its backers include Saudi Aramco, the Saudi state oil company, and the ruling family of the United Arab Emirates.
+Sam: Ah. So the question is who's really behind it.
+Riley: That's the question critics are asking. A former Santos chairman, Stephen Gerlach, told the ABC that who owns Santos is a national interest issue, not just a matter for shareholders.
+Sam: Why does it matter so much? It's a company. Companies get bought.
+Riley: Because of what Santos owns. Gas plants in Gladstone and Darwin, the Moomba plant in South Australia, and a big stake in a gas project in Papua New Guinea. Gas heats homes and runs a lot of industry here.
+Sam: So if the owner decides to send more gas overseas, that could affect us.
+Riley: That's the worry. The Australian Workers Union says the government should start from a "default no" on any takeover, unless buyers guarantee Australia won't be worse off.
+Sam: And is a takeover actually happening?
+Riley: Not officially. There are reports of informal talks with the overseas arm of the UAE's state oil company, but both sides deny that. And analysts say the biggest obstacle to any takeover would be the Foreign Investment Review Board.
+Sam: Which means it'd end up on the Treasurer's desk.
+Riley: Right. Jim Chalmers would have the final say on any foreign bid for control. One analyst at Citi says the concerns could be handled, for example with enforceable commitments to keep investing here.
+Sam: So, watch this space.
+Riley: Watch this space. Now, a few quick hits. A sad and serious one first. In north-west Queensland, a diphtheria outbreak has spread to communities on Mornington Island and in Doomadgee, in the Gulf of Carpentaria. There are sixteen confirmed cases, the ABC reports, and health officials fear there'll be more.
+Sam: Diphtheria. That's something most of us thought was in the history books.
+Riley: It's rare in Australia now, which is why an outbreak like this is so concerning. We'll keep an eye on it.
+Riley: Also tomorrow, the Royal Commission into Antisemitism hands down its final report. That follows the anniversary of the Bondi attack on Monday. We'll cover what it finds.
+Sam: Okay. Something lighter, please.
+Riley: Roads.
+Sam: Roads is lighter?
+Riley: This one is. The Coffs Harbour bypass, on the Pacific Highway in New South Wales, is set to open this week. Fourteen kilometres, three tunnels, two point two billion dollars.
+Sam: And it skips Coffs Harbour.
+Riley: It skips the town centre, and with it, twelve sets of traffic lights. Official estimates say it saves at least twelve minutes, probably more in holiday traffic.
+Sam: Twelve lights, twelve minutes. Very tidy.
+Riley: And here's the headline everyone's running. Once it's open, you can drive from Melbourne to Brisbane, about seventeen hundred kilometres, without hitting a single traffic light.
+Sam: [excited] Not one light! From Melbourne to Brisbane!
+Riley: If you stay on the motorways, the reports say. And some of it's tolled.
+Sam: Hang on. Melbourne to Brisbane. That means you have to go past Sydney.
+Riley: Through Sydney, on the motorways. Yes.
+Sam: So you can now get through Sydney without stopping. Which, as a Victorian, is how I've always preferred to experience Sydney.
+Riley: [laughing] There it is.
+Sam: Seventeen hundred kilometres, not one red light. Meanwhile I hit four red lights getting from my front door to the West Gate. Every morning.
+Riley: You hit four red lights because you leave at the exact same time as everyone else.
+Sam: That's called tradition.
+Riley: One for the cricket fans. Western Australian fast bowler Mahli Beardman, who's twenty-one, has been snapped up in the IPL auction by the Delhi Capitals, after a bidding war with Punjab. The ABC reports it's about three-quarters of a million dollars.
+Sam: Twenty-one years old! At twenty-one I was bowling at the nets at my local club, and the only bidding war was over who had to pick up the balls.
+Riley: He's an under-nineteen World Cup winner, and he took thirteen wickets in the Perth Scorchers' title-winning Big Bash season. He's set to debut in the IPL in March.
+Sam: Good on him.
+Riley: And the weather for your walk. Melbourne today, top of twenty-six. The wind swings around to the south-west this morning, and it'll get gusty, up to about forty kilometres an hour.
+Sam: Hold onto your hat.
+Riley: Literally, because you'll want one. The UV hits twelve again. Extreme. Sun protection from nine this morning until half past five.
+Sam: And yesterday we said there might be a storm.
+Riley: There's still a chance of a thunderstorm in the north-eastern suburbs in the early afternoon. Tomorrow's cooler, only about twenty, with a southerly.
+Sam: Twenty tomorrow. So my credit card might survive in the freezer after all.
+Riley: Your card was never the problem. Okay. Quick song, then it's the biggest day at the movies this year. Here's  fast bow by FableForte .
+Music: break
+Chapter: Dunesday at the Cinema
+Sam: That was  fast bow by FableForte . And we're back, and it's Dunesday.
+Riley: It is. Two of the biggest films of the year open in Australia today, the same day. Avengers: Doomsday and Dune: Part Three.
+Sam: It's like Christmas came a week early. And brought two presents that both take about three hours to open.
+Riley: Let's start with the Avengers. Doomsday is directed by the Russo brothers, who made Infinity War and Endgame. And the big story is Robert Downey Junior is back.
+Sam: But not as Iron Man.
+Riley: Not as Iron Man. He's playing Doctor Doom. Victor von Doom, the masked ruler of a fictional country called Latveria. A scientific genius and a sorcerer.
+Sam: Which is a wild bit of casting, because he spent ten years as the hero, and now he's the villain wearing a metal mask.
+Riley: The Russos describe Doom as Gothic, and more driven by ego than Thanos was.
+Sam: More ego than a man who wanted to delete half the universe. That's a high bar.
+Riley: Pedro Pascal, Chris Hemsworth and Vanessa Kirby are in it too. And Australians are excited. Variety Australia reports it's broken the all-time Australian pre-sales record.
+Sam: The all-time record! Beating what?
+Riley: Spider-Man: Brand New Day, from earlier this year.
+Sam: How big are we talking, worldwide?
+Riley: The trade reporting has more than a hundred million US dollars in pre-sales overall. And by early September, a hundred days before release, it had already sold fifty million dollars' worth.
+Sam: Fifty million dollars, a hundred days out. I don't plan my dinner a hundred days out.
+Riley: You don't plan your dinner a hundred minutes out.
+Sam: That's fair. Did Downey say anything about playing Doom?
+Riley: The reporting says he wanted Doom to be as different from Tony Stark as possible.
+Sam: Which makes sense. No jokes, no goatee, just a big metal face and a cape.
+Riley: And this film is a big piece of a bigger plan. It's the second-last chapter of Marvel's multiverse saga, with Avengers: Secret Wars still to come after it.
+Sam: So we're paying to see the first half of a two-part ending.
+Riley: Which is exactly what Infinity War was.
+Sam: And that worked out fine.
+Riley: It worked out for everyone except half the universe.
+Sam: So we've already bought the tickets. Now, the reviews. How did it go?
+Riley: Guess the Rotten Tomatoes score, from the first wave of reviews.
+Sam: It's the Avengers. Russo brothers. Robert Downey Junior. Eighty-five.
+Riley: Fifty-one per cent.
+Sam: [laughing] Fifty-one! That's a pass. Just.
+Riley: And on Metacritic, which averages the critics, it's sitting at forty-one out of a hundred.
+Sam: Forty-one. Okay, but what are they actually saying?
+Riley: The general view, as Rotten Tomatoes summed it up, is messy and overstuffed, but packed with action and some memorable moments. Some critics loved it. The harshest was Slant, which called it the franchise's "absolute nadir to date."
+Sam: Nadir. That's a fancy word for the bottom of the barrel.
+Riley: It is. And my favourite is from Variety's critic, Owen Gleiberman. He called it "a pulp smorgasbord", and said critics were "destined to hate it."
+Sam: [laughing] So the critic reviewed the other critics.
+Riley: He saw it coming.
+Sam: He was right, too. Forty-one!
+Riley: And the Russo brothers have asked fans not to spoil it. Their exact line was, "Now we have to ask you to do it again." Like they did with Endgame.
+Sam: Which is very optimistic, because the spoilers will be online by lunchtime.
+Riley: Which is why, if you're seeing it this weekend, maybe mute a few group chats.
+Sam: Or do what I do. Turn your phone face down, and walk with your eyes on the footpath like you're avoiding a tram inspector.
+Riley: Do you still not touch on your myki?
+Sam: I always touch on. I just like the drama.
+Sam: Okay. And the other film.
+Riley: Dune: Part Three, from Denis Villeneuve. Timothée Chalamet, Zendaya, and a very big cast. Robert Pattinson, Florence Pugh, Anya Taylor-Joy, Jason Momoa.
+Sam: Robert Pattinson in Dune! He's been Batman, he's been a vampire, and now he's in the desert.
+Riley: He's playing a character called Scytale, a shape-shifting plotter. And he told reporters the desert heat was so bad that his brain, his words, "wasn't actually operating."
+Sam: That's me on the Number Eighty-Six tram in January. My brain also wasn't operating.
+Riley: And there's a lovely detail. Jason Momoa's son, Nakoa-Wolf Momoa, plays one of Paul's twins, Leto the Second.
+Sam: That's adorable. Bring your son to work day, but the work is an intergalactic space epic.
+Riley: And Rebecca Ferguson is back as Lady Jessica, but only for one scene. Her character isn't really in this part of the book.
+Sam: One scene. That's like being invited to a wedding but only for the speeches.
+Riley: And the film reportedly had a whole separate team, called a "psychedelic unit", with two French-Canadian filmmakers making what was described as "some crazy images."
+Sam: A psychedelic unit! I want a psychedelic unit for my Christmas photos.
+Riley: The film is based on Frank Herbert's novel Dune Messiah.
+Sam: Ah, which, fun fact, he wrote about thirty years after the first one. He made everyone wait a generation.
+Riley: That's not right.
+Sam: It is. Huge gap. People forgot the first book existed. It's why it feels so different.
+Riley: Dune came out in nineteen sixty-five. Dune Messiah came out in nineteen sixty-nine.
+Sam: Four years?
+Riley: Four years.
+Sam: Four years. That's quicker than my door hook.
+Riley: You might be thinking of the films. David Lynch's Dune came out in nineteen eighty-four, and Villeneuve's came nearly forty years later. And this new one is set seventeen years after Part Two, which is a change from the book.
+Sam: [sighs] Fine. Four years. Very efficient man, Frank Herbert.
+Riley: And the reviews for Dune are better. Seventy-six per cent on Rotten Tomatoes. But that's actually the lowest of Villeneuve's three Dune films. The first was eighty-three, the second ninety-two.
+Sam: So it's still good, but it's the least good of a very good bunch.
+Riley: Right. Critics praised the spectacle and Pattinson. The main complaint is that the story skips a lot of Paul's change into a ruler, and some felt the Paul and Chani story was underdeveloped.
+Sam: Okay. So here's the real question, Riley. You've got one free night this weekend. Which one?
+Riley: [deadpan] Dune. Easily.
+Sam: Wrong. Doomsday.
+Riley: Doomsday has a forty-one on Metacritic.
+Sam: I don't care about Metacritic. I care about the moment when everyone in the cinema screams. You don't get that in Dune. In Dune, everyone just sits there, staring at sand.
+Riley: Beautifully filmed sand. Mostly shot on sixty-five millimetre film, with some scenes in full IMAX.
+Sam: You're going to the IMAX at the Museum, aren't you?
+Riley: I've already booked. Middle row, dead centre.
+Sam: Of course you have. I'm going to Doomsday with ten mates, and we're going to cheer every time someone turns up.
+Riley: You're not watching a film. You're going to a footy match with popcorn.
+Sam: [excited] Yes! That's the point! Superhero films are the only place you can yell at a screen and nobody calls security.
+Riley: People will absolutely call security.
+Sam: And Dune is two and a half hours of people whispering about destiny.
+Riley: [deadpan] Dune is the better film. The critics agree. It's twenty-five points ahead on Rotten Tomatoes.
+Sam: [excited] Okay. Then let's make it interesting. Which one makes more money?
+Riley: That's not fair. Doomsday is going to make more money. Everyone knows that.
+Sam: Fine. Then I'll make it harder for myself. Deadline has reported projections of about three hundred million US dollars for Doomsday's opening weekend in North America.
+Riley: Right.
+Sam: And the all-time record is Avengers: Endgame.
+Riley: It was. Endgame opened with about three hundred and fifty-seven million in twenty nineteen. But Spider-Man: Brand New Day beat it earlier this year. About three hundred and sixty million.
+Sam: The same Spider-Man that Doomsday just beat in Australian pre-sales.
+Riley: The same one.
+Sam: So it's already beaten him once. I say Doomsday does it again. New record. Biggest opening weekend ever in North America.
+Riley: With a forty-one on Metacritic? No chance.
+Sam: The fans don't read Metacritic!
+Riley: Okay. What are the stakes?
+Sam: Loser has to write a one-star review of something they love, and read it out on air.
+Riley: [fast] Done. And when you lose, I want a one-star review of your Health Age.
+Sam: [laughing] Brutal. And when you lose, I want a one-star review of your favourite video game. The one you sold the dog in.
+Riley: [quietly] That's a sacred text.
+Sam: Monday, Riley. The numbers will be in by Monday.
+Riley: Deal. On Monday.
+Sam: And just quickly, the combined projections are big. Deadline's report has the two films together possibly making over a billion US dollars around the world on their opening weekend.
+Riley: About a billion, between them. Worth remembering those are projections, not results.
+Sam: We've got a caller on this. Marco from Coburg, you're on AU Daily.
+Caller: G'day, fellas. Sam, I'm with Riley, and I'm going further. Watch them both, but Dune first.
+Sam: Marco! Why?
+Caller: Because if you see Doomsday first, you'll be too excited for Dune. You'll be waiting for someone to fly in, and it's just a worm.
+Riley: A very big worm.
+Caller: The biggest worm in cinema history, mate. Respect the worm.
+Sam: Marco, I can't respect a worm more than a man in a metal mask.
+Caller: That's why you're losing the bet. Gotta go, my coffee's ready. Have a good one.
+Riley: Thanks, Marco. Coburg has spoken.
+Sam: Coburg has a coffee to drink. That's all Coburg has spoken.
+Riley: Last one on Dune. There's a famous line in the books. "Fear is the mind-killer."
+Sam: That's the one Paul repeats when he's in trouble.
+Riley: That's it. And I'd like to suggest a new version for Doomsday. "Spoilers are the mind-killer."
+Sam: Or, for this bet, "Fear is the Metacritic score."
+Riley: That doesn't make any sense.
+Sam: It makes sense to me. I'm living it.
+Chapter: One-Star Corner: Netflix
+Riley: Okay. Speaking of critics having very strong opinions.
+Sam: Ahh. Ahh, I see what you did there.
+Riley: It's One-Star Corner. And this week we're doing a Netflix edition, because something funny has happened in the top ten.
+Sam: Go on.
+Riley: In the week to the thirteenth of December, the most-watched English-language show on Netflix was a thriller called Trinity. Eight and a half million views.
+Sam: Ooh. What's it about?
+Riley: It's from Jed Mercurio, who made Line of Duty and Bodyguard. Richard Madden plays a US Secretary of Defense, and Gugu Mbatha-Raw plays a navy commander. They stumble onto a conspiracy, with nuclear stakes.
+Sam: Richard Madden! Robb Stark! From Game of Thrones! The man knows a thing or two about warnings. "Winter is coming."
+Riley: That's the Stark family words, yes. Although his character didn't exactly see the Red Wedding coming.
+Sam: Don't. I'm still not over it.
+Riley: So, the reviews. Guess Trinity's Rotten Tomatoes score.
+Sam: Number one show in the world? Seventy.
+Riley: Fourteen.
+Sam: [excited] Fourteen! Out of a hundred?
+Riley: Out of a hundred. And the headline on the review from JoBlo is my favourite of the week. They called it a thriller that "somehow makes nuclear armageddon boring."
+Sam: [laughing] That's an achievement. You'd think nuclear armageddon would be the one thing that can't be boring.
+Riley: And here at home, The Nightly's TV review said it "takes the prize for being total nonsense."
+Sam: So the critics hate it, and the whole world is watching it.
+Riley: It hit number one in a lot of countries within days. Number one in seventy-nine of them, according to FlixPatrol, in its first few days.
+Sam: You know why, right? It's seven episodes. It's December. People want something they can watch while they wrap presents. You don't need to follow it. You just need to look up every now and then and go, "Oh no, the nukes."
+Riley: That's a very specific way to watch television.
+Sam: It's how I watch everything.
+Riley: Next. Number two on the English TV list. A new Pride and Prejudice.
+Sam: Another one? How many Pride and Prejudices can one country have?
+Riley: This is a limited series, adapted by the writer Dolly Alderton. Emma Corrin plays Elizabeth Bennet. Jack Lowden plays Darcy. And Olivia Colman is Mrs Bennet.
+Sam: Olivia Colman. Okay, that's a strong start.
+Riley: Rufus Sewell plays Mr Bennet, and Louis Partridge is Wickham.
+Sam: Rufus Sewell. He's always either the villain or the dad. Sometimes both.
+Riley: Here, just the dad.
+Riley: The reviews say Olivia Colman is one of the highlights. But TheWrap's critic wasn't a fan of the romance. They said the leads fail the chemistry test, and the whole thing turns into "a pile of porridge-like mush."
+Sam: [laughing] Porridge-like mush. That's very Regency. They probably did eat a lot of porridge.
+Riley: They probably did. And fans were already rolling their eyes before it came out. The Mirror reported people complaining it was just another remake. One joke was that every generation gets its own Mr Darcy.
+Sam: That's true, though. My mum's Darcy was Colin Firth in the lake. My Darcy was Matthew Macfadyen walking across a field at dawn.
+Riley: [deadpan] You have a Darcy?
+Sam: Everyone has a Darcy, Riley. It is a truth universally acknowledged.
+Riley: That is the actual first line of the book, so I'll allow it.
+Sam: Thank you. I've been waiting all year to use it.
+Riley: And the number one English film on Netflix last week. Cameron Diaz in a comedy called Bad Day.
+Sam: Ooh, the title's doing a lot of work for the reviewers.
+Riley: It really is. Twenty-three and a half million views in its first three days.
+Sam: That's a good day, not a bad day.
+Riley: The premise is that Cameron Diaz plays a mum who just wants to get to her daughter's soccer game, and a run of disasters turns her into a fugitive across New York.
+Sam: That's basically my average Saturday trying to get to the shops.
+Riley: In one bit, bank staff mistake an asthma inhaler for a gun.
+Sam: That's a fun detail. Wait, is that the kind of fun the reviews liked?
+Riley: Not really. What's on Netflix gave it two and a half out of five, and said it feels like "a Netflix algorithm's idea of a screwball comedy."
+Sam: Oof. That's a very twenty twenty-six insult.
+Riley: To be fair, that reviewer said Cameron Diaz herself is a joy in it. It's the script they didn't like.
+Sam: Okay. So here's my take. Critics don't matter anymore. Three bad reviews, three of the most-watched things on the biggest streamer in the world.
+Riley: That's not the same thing as good, though.
+Sam: Who decides what's good? The people! Eight and a half million people!
+Riley: Eight and a half million people who pressed play. Netflix counts a view as total hours watched, divided by the running time. It doesn't tell you if they liked it.
+Sam: Ooh. Statistics. Very sneaky.
+Riley: And some of those people pressed play because it was on the home screen when they opened the app.
+Sam: That's how I found my favourite show. Algorithms are just a modern matchmaker.
+Riley: Your favourite show is a cooking competition you fall asleep in front of.
+Sam: And I love it. Critics can't take that away from me.
+Riley: Okay. Agree to disagree?
+Sam: No. I'm right, and on Monday, Doomsday's going to prove it at the box office.
+Riley: Doomsday's not on Netflix.
+Sam: It's the same principle, Riley. The people versus the critics. I'm fighting for the people.
+Riley: You're fighting for a forty-one.
+Sam: [deadpan] I'm fighting for a forty-one.
+Riley: My comment under all three of these would be: "Watched it. Hated it. Watched it again."
+Sam: That's just everyone's relationship with Netflix.
+Riley: That's One-Star Corner. Grab a coffee. Anime after this. This one's  what you need by BalloonPlanet Qerenne .
+Music: break
+Chapter: Anime's Winter Lineup
+Riley: And we're back. Anime. Crunchyroll has revealed its lineup for the winter season, which kicks off in January.
+Sam: Winter season. Which is our summer. So I'll be watching snowy anime while it's thirty-eight degrees outside.
+Riley: That's the Australian anime experience. Guess how many new titles Crunchyroll has in the lineup.
+Sam: New ones? Twenty.
+Riley: Forty-three. That's according to the lineup AniTrendz reported, plus a handful of shows continuing from autumn.
+Sam: Forty-three new shows. In one season. That's three a week, and I can't even keep up with one.
+Riley: Some big returns. Shangri-La Frontier season three starts on the tenth of January. That's the one about a guy who loves bad video games, and gets thrown into a really good one.
+Sam: That's me. I'm the guy. I love bad video games.
+Riley: You bought a fishing game because the box had a dragon on it.
+Sam: And I'd do it again.
+Riley: Spice and Wolf, season two of the remake, is back on the thirteenth of January. And Mashle, Magic and Muscles, season three starts on the ninth.
+Sam: Mashle! The guy who punches his way through a magic school.
+Riley: That's the one. And there's a games link on the list, too. Sekiro: No Defeat, the anime of the FromSoftware game Sekiro, is listed as coming soon, with a same-day English dub.
+Sam: Sekiro! The hardest game I've ever quit.
+Riley: You quit it at the first boss.
+Sam: The first boss is very hard, Riley. And I have commitment issues.
+Riley: And the second season of Lord of Mysteries is listed too, also with no date yet. Now, I want to read you the full name of the new Mashle arc. Are you ready?
+Sam: Ready.
+Riley: The "Tri-Magicathlon Divine Visionary Final Exam Arc."
+Sam: [laughing] That's not an arc. That's a law firm.
+Riley: And that's not even the longest title on the list. There's a season two of "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat."
+Sam: [fast] Why does it need a title at all? That's the plot. You've told me the whole show.
+Riley: That's the genre. They tell you everything up front.
+Sam: I respect it. It's like a Bunnings receipt. Everything you need to know, printed right there.
+Riley: There's also one called "The Guy She Was Interested In Wasn't a Guy at All."
+Sam: Again. The title is the whole show. You don't need a trailer, you just need to read the title slowly.
+Riley: And in manga news, Anime News Network reports a new series has been added to the K Manga app called "Aging Villainess Seeks Precious Grandchild."
+Sam: [excited] Okay, now that one I'd watch. Imagine a training montage for a grandmother. She's not learning to fight. She's learning to text.
+Riley: That's every grandmother.
+Sam: My nan sends voice memos of herself breathing. Every single one starts with thirty seconds of her trying to work out if it's recording.
+Riley: That's a better anime than half the lineup.
+Sam: Okay, here's my pitch. "The Man Who Froze His Credit Card Was Reincarnated as a Man Who Uses Tap to Pay."
+Riley: [deadpan] That's just your morning, with more words.
+Sam: Riley. I'd watch it.
+Chapter: Jump Festa This Weekend
+Riley: And if you love anime and manga, this weekend is a big one. It's Jump Festa.
+Sam: The giant Shonen Jump festival in Japan.
+Riley: That's it. Shonen Jump is the magazine behind One Piece, Naruto, Dragon Ball, Demon Slayer, Jujutsu Kaisen. Jump Festa is where a lot of the big anime announcements happen each year.
+Sam: When is it?
+Riley: This Saturday and Sunday, the nineteenth and twentieth, at Makuhari Messe, which is a huge convention centre near Tokyo.
+Sam: And what's on the stage?
+Riley: According to the schedule reported by Anime Corner, there are presentations for Naruto and Jujutsu Kaisen on Saturday. Then Chainsaw Man, Demon Slayer and One Piece on Sunday.
+Sam: One Piece. The longest-running relationship in my life.
+Riley: One Piece gets a fifty-minute stage, the longest on the main stage.
+Sam: Fifty minutes. They'll need it. One Piece has been going since before I could drive.
+Riley: It has. The manga started in nineteen ninety-seven.
+Sam: And can we watch it from here?
+Riley: Yes. The stages are livestreamed on the official Shonen Jump YouTube channel, though Anime Corner says some regional restrictions apply. And Melbourne is two hours ahead of Japan at the moment.
+Sam: So what time is One Piece for us?
+Riley: About a quarter to seven on Sunday night, our time. And Naruto is just before seven on Saturday night.
+Sam: [excited] Saturday night, sitting at home, waiting for Naruto news. Believe it!
+Riley: That's Naruto's catchphrase from the English dub, yes.
+Sam: I've been saying it since I was fourteen. Nobody's ever been impressed.
+Riley: [deadpan] Nobody's impressed now.
+Sam: And what are we expecting?
+Riley: Nothing's officially been promised, so we won't guess the announcements. But Jump Festa is usually when we get new trailers and release dates for the next year. If anything big drops, we'll cover it on Monday.
+Sam: I'm calling it now. Something big from One Piece.
+Riley: Big One Piece news at Jump Festa? That's like predicting the sun will come up.
+Sam: And I'll be right. It's how I win.
+Riley: Quick song, then it's music news, and an argument I can feel coming. Here's  rizz by Cruella ZISO .
+Music: break
+Chapter: Nickelback and Tours
+Riley: And we're back. Music, and a story that I think will start an argument.
+Sam: Good. I love an argument.
+Riley: Nickelback.
+Sam: Oh, here we go.
+Riley: Mike Kroeger, the band's bass player, was asked about the years when Nickelback was the internet's favourite punchline. And his theory, as reported by Blabbermouth, is this: "I just think people got kind of bored of doing it."
+Sam: [laughing] That's the most honest thing a rock star has ever said.
+Riley: He also had a theory about where the hate went. He said, and I'm paraphrasing a bit, that their friends in Imagine Dragons started copping it after Nickelback stopped.
+Sam: [laughing] He passed the baton! Like a relay! "Here you go, lads. Good luck."
+Riley: He said the Nickelback documentary, Hate to Love, may not have converted anyone, but he thinks the hate is lessening. And he quoted Frank Sinatra, that it doesn't matter what the press says, as long as they spell your name right.
+Sam: Which is hard with Nickelback, to be fair. Is it one word or two?
+Riley: One word.
+Sam: Okay, Sam's Headline. "American Rock Legends Declare War On Boredom."
+Riley: [deadpan] They're Canadian. The band's from Hanna, in Alberta.
+Sam: Canadian? No. They're the most American-sounding band in the world.
+Riley: Canadian. Chad Kroeger, Mike Kroeger, both from Alberta.
+Sam: [sighs] Fine. "Canadian Rock Legends Declare War On Boredom."
+Riley: And the accurate headline. "Nickelback bassist says online hate has faded."
+Sam: Mine has more energy.
+Riley: [deadpan] Mine has the right country in it.
+Riley: Anyway, here's why it matters for us. Nickelback have a new album out, Everything Under the Sun, and a twenty twenty-seven world tour. And it's coming to Australia, from the second to the sixteenth of October.
+Sam: Okay. Controversial opinion. I would go.
+Riley: You would not.
+Sam: [excited] I would! I'd go! Riley, they're a great live band. Even people who hate them say that.
+Riley: That's literally what Mike Kroeger said in the same interview.
+Sam: Because it's true! And honestly, the hate was always lazy. It was a joke everyone made because everyone else was making it.
+Riley: Or because a lot of the songs sounded very similar.
+Sam: Lots of bands sound similar! Nobody makes fun of AC/DC for that.
+Riley: [deadpan] You did not just compare Nickelback to AC/DC on Australian radio.
+Sam: It's a podcast. And I did.
+Riley: There are people in Melbourne who will drive to your house over that.
+Sam: Let them come. I'll be in the backyard, in my Nickelback shirt.
+Riley: You don't own a Nickelback shirt.
+Sam: I'll buy one in October.
+Riley: We've got a caller on this, and I'm hoping he's on my side. Shane from Ballarat, you're on AU Daily.
+Caller: How's it going. Riley, I'm sorry, but I've seen Nickelback live. Twice.
+Riley: [sighs] Oh no.
+Caller: And I'll tell you something. Everyone in that crowd knew every word. Including the blokes who said they were only there for their girlfriends.
+Sam: [excited] Shane! That's what I'm saying!
+Caller: Sam, I'm on your side, but your AC/DC comparison was a disgrace. I nearly drove into a roundabout.
+Sam: Fair. That's fair.
+Caller: That's all. Nickelback, yes. AC/DC comparison, never again. See ya.
+Riley: Thanks, Shane. So Ballarat is split down the middle.
+Sam: Ballarat backs me. With conditions.
+Riley: One more tour story. Skrillex has posted that he's planning to bring his live shows to Australia, and he's asked fans to fill out a survey to show interest.
+Sam: [excited] A survey! A survey before a tour?
+Riley: Rolling Stone Australia reports he admitted he has "no idea" how many of us will show up. He last played here at Listen Out, in twenty twenty-three.
+Sam: That's so humble. That's like asking your mates in the group chat if anyone's keen before booking the restaurant.
+Riley: Except it's a world-famous DJ, and the group chat is the whole country.
+Sam: My comment on the survey would be: "Keen. But will there be a drop?"
+Riley: There's always a drop. It's Skrillex.
+Riley: And finally, a reminder about tomorrow morning, for the gamers. The Steam Winter Sale starts at five am, Melbourne time, and it runs into early January.
+Sam: The bet. If I buy a game I already own on disc, I have to read out my whole Steam purchase history.
+Riley: On air. On Monday.
+Sam: And I'm ready. Card's in the freezer.
+Riley: Your phone isn't.
+Sam: Riley, I'll put the phone in the freezer too, if I have to.
+Riley: [sighs] Please don't put your phone in the freezer.
+Sam: It's twenty-six degrees. It'll be fine.
+Chapter: Wrap Up
+Riley: That's the show. Quick recap. Woolworths says online shopping won't return until twenty twenty-seven. It's got a court order over the stolen data, and the case is back in court tomorrow.
+Sam: A US-based firm backed by Saudi and Emirati money is now the biggest shareholder in Santos, and there are calls for the government to look closely at any takeover.
+Riley: A diphtheria outbreak in the Gulf of Carpentaria has reached sixteen confirmed cases. The Royal Commission into Antisemitism hands down its final report tomorrow. And the Coffs Harbour bypass means Melbourne to Brisbane without a single traffic light.
+Sam: Avengers: Doomsday and Dune: Part Three both open today. Doomsday broke the Australian pre-sale record, but the critics are lukewarm. Dune has better reviews, and the lowest score of the trilogy.
+Riley: And there's a bet. Sam says Doomsday breaks Spider-Man: Brand New Day's opening weekend record in North America. I say it doesn't. Loser writes a one-star review of something they love.
+Sam: Netflix's top shows are getting slammed by critics, and watched by everyone anyway. Crunchyroll has forty-three new anime coming in January, with titles that are basically the whole plot.
+Riley: Jump Festa is on this weekend, with One Piece on Sunday night, our time. Nickelback say people got bored of hating them, and they're touring Australia next October.
+Sam: And Sam would go.
+Riley: Sam would go. Slip-slop-slap, the UV's twelve again.
+Sam: And if you see a man in Melbourne thawing an ice cream container with a hair dryer at five am tomorrow, mind your own business.
+Riley: See you tomorrow.

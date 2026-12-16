@@ -1,5 +1,72 @@
 [
   {
+    "date": "2026-12-17",
+    "title": "Doomsday vs Dune | Woolworths Offline | Nickelback",
+    "summary": "Dunesday, Woolworths delay, Netflix flops",
+    "durationSeconds": 2629,
+    "audio": "https://audio.audaily.site/2026-12-17.mp3",
+    "script": "episodes/2026-12-17.txt",
+    "headlines": [
+      "Avengers: Doomsday and Dune: Part Three open on the same day",
+      "Woolworths online stays down until 2027, court order on stolen data",
+      "US-based MidOcean becomes Santos's biggest shareholder",
+      "Netflix's top shows get savaged by critics in One-Star Corner",
+      "Crunchyroll's 43-show winter lineup and Jump Festa this weekend",
+      "Nickelback say people got bored of hating them, tour coming"
+    ],
+    "bytes": 31558799,
+    "chapters": [
+      {
+        "start": 0.0,
+        "title": "Cold Open"
+      },
+      {
+        "start": 119.2,
+        "title": "Woolworths Offline Until 2027"
+      },
+      {
+        "start": 320.2,
+        "title": "Santos and Quick Hits"
+      },
+      {
+        "start": 633.7,
+        "title": "Music: FableForte - fast bow"
+      },
+      {
+        "start": 739.2,
+        "title": "Dunesday at the Cinema"
+      },
+      {
+        "start": 1344.9,
+        "title": "One-Star Corner: Netflix"
+      },
+      {
+        "start": 1685.1,
+        "title": "Music: BalloonPlanet Qerenne - what you need"
+      },
+      {
+        "start": 1837.6,
+        "title": "Anime's Winter Lineup"
+      },
+      {
+        "start": 2019.6,
+        "title": "Jump Festa This Weekend"
+      },
+      {
+        "start": 2140.2,
+        "title": "Music: Cruella ZISO - rizz"
+      },
+      {
+        "start": 2268.8,
+        "title": "Nickelback and Tours"
+      },
+      {
+        "start": 2536.6,
+        "title": "Wrap Up"
+      }
+    ]
+  },
+  {
     "date": "2026-12-16",
     "title": "Housing Loses $500B | G20 Drops Climate | GTA 6 Bans",
     "summary": "Housing slide, G20 declaration, AI agents",
