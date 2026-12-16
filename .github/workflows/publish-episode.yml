@@ -6,6 +6,9 @@ run-name: Publish ${{ inputs.date }}
 # may use, so a pushed branch can't edit this file to read them.
 #
 # The inbox branch carries incoming/DATE.txt (the script) and incoming/episode.json.
+# On some days it also carries a written post for The Desk: incoming/post.json
+# plus optional chart images incoming/post-chart-N.png. The "post" job publishes
+# that separately, so a problem with a post never holds up the episode.
 # Without an incoming/DATE.mp3, this workflow voices the script itself with
 # Gemini TTS (scripts/tts.py from main). With one, it publishes that MP3 as is.
 on:
@@ -72,7 +75,7 @@ jobs:
           cd incoming
           for f in *; do
             case "$f" in
-              "$DATE.txt"|episode.json|"$DATE.mp3") ;;
+              "$DATE.txt"|episode.json|"$DATE.mp3"|post.json|post-chart-[1-4].png) ;;
               *) echo "::error::Unexpected file incoming/$f"; exit 1 ;;
             esac
           done
@@ -288,6 +291,92 @@ jobs:
           name: episode-${{ inputs.date }}
           path: work/
           retention-days: 3
+
+  # The written post for The Desk, when the inbox branch has one. Its own job,
+  # allowed to fail: the episode still goes out, and the warning shows in the run.
+  post:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    timeout-minutes: 10
+    env:
+      INPUT_DATE: ${{ inputs.date }}
+      INPUT_SHA: ${{ inputs.sha }}
+    steps:
+      - name: Check the date and commit
+        run: |
+          [[ "$INPUT_DATE" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]] || { echo "Bad date: $INPUT_DATE"; exit 1; }
+          [[ "$(date -u -d "$INPUT_DATE" +%F 2>/dev/null)" == "$INPUT_DATE" ]] || { echo "Not a real date"; exit 1; }
+          [[ "$INPUT_SHA" =~ ^[0-9a-f]{40}$ ]] || { echo "Bad commit id"; exit 1; }
+          echo "DATE=$INPUT_DATE" >> "$GITHUB_ENV"
+          echo "BRANCH=inbox/$INPUT_DATE" >> "$GITHUB_ENV"
+
+      - name: Check out the inbox commit (data only, nothing in it is run)
+        uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5   # v4.3.1
+        with:
+          ref: ${{ inputs.sha }}
+          path: inbox
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Check the post
+        working-directory: inbox
+        run: |
+          if [ ! -e incoming/post.json ]; then
+            echo "No post today."; echo "NO_POST=yes" >> "$GITHUB_ENV"; exit 0
+          fi
+          TIP=$(git ls-remote "https://github.com/$GITHUB_REPOSITORY" "refs/heads/$BRANCH" | cut -f1)
+          [ "$TIP" = "$INPUT_SHA" ] || { echo "$BRANCH has moved on or is gone; nothing to do."; exit 1; }
+          git fetch -q origin main
+          OUTSIDE=$(git diff --name-only "$(git merge-base origin/main HEAD)" HEAD | grep -v '^incoming/' || true)
+          [ -z "$OUTSIDE" ] || { echo "::error::The inbox branch changes files outside incoming/:"; echo "$OUTSIDE"; exit 1; }
+          [ "$(stat -c%s incoming/post.json)" -le 100000 ] || { echo "post.json too big"; exit 1; }
+          python3 -c "import json; json.load(open('incoming/post.json'))" || { echo "post.json isn't valid JSON"; exit 1; }
+          PATTERN='AIza[0-9A-Za-z_-]{35}|AQ\.[A-Za-z0-9_-]{30,}|gh[pousr]_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16}|-----BEGIN [A-Z ]*PRIVATE KEY'
+          LEAKED=$(grep -a -l -E "$PATTERN" incoming/* || true)
+          [ -z "$LEAKED" ] || { echo "::error::Possible secret found in: $LEAKED. Not publishing the post."; exit 1; }
+
+      - name: Check out main
+        if: env.NO_POST != 'yes'
+        uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5   # v4.3.1
+        with:
+          ref: main
+          path: site
+
+      - name: Publish the post
+        if: env.NO_POST != 'yes'
+        # publish_post.py comes from main, never from the inbox branch
+        run: python3 site/scripts/publish_post.py inbox/incoming site "$DATE"
+
+      - name: Commit and push to main
+        if: env.NO_POST != 'yes'
+        working-directory: site
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add posts.json posts/
+          if git diff --cached --quiet; then echo "Nothing to commit"; exit 0; fi
+          git commit -m "Desk post $DATE"
+          for attempt in 1 2 3; do
+            git push origin HEAD:main && exit 0
+            git pull --rebase origin main
+          done
+          echo "Could not push to main"; exit 1
+
+  # Delete the inbox branch once the episode is out and the post job is done.
+  cleanup:
+    needs: [publish, post]
+    if: always() && needs.publish.result == 'success'
+    runs-on: ubuntu-latest
+    env:
+      INPUT_SHA: ${{ inputs.sha }}
+      BRANCH: inbox/${{ inputs.date }}
+    steps:
+      - name: Check out main
+        uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5   # v4.3.1
+        with:
+          ref: main
+          path: site
 
       - name: Delete the inbox branch
         working-directory: site

@@ -1,0 +1,222 @@
+/* =========================================================
+   The Desk — written posts (desk.html)
+   Uses the colours and fonts from styles.css.
+   ========================================================= */
+
+:root { --font-read: "Source Serif 4", Georgia, "Times New Roman", serif; }
+
+/* The episode page's desktop grid doesn't apply here */
+main.wrap.desk-main {
+  display: block;
+  max-width: 760px;
+  padding-top: 28px;
+  padding-bottom: 56px;
+}
+
+.desk-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(34px, 9vw, 52px);
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+
+.desk-intro {
+  margin: 12px 0 0;
+  max-width: 56ch;
+  color: var(--ink-soft);
+}
+
+/* ---------- List ---------- */
+
+.post-list {
+  list-style: none;
+  margin: 28px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 14px;
+}
+
+.post-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-left: 5px solid var(--sam);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+.post-card.by-riley { border-left-color: var(--riley); }
+
+.post-card-link {
+  display: grid;
+  grid-template-columns: 1fr;
+  color: inherit;
+  text-decoration: none;
+}
+
+.post-card-link:hover .post-card-title { text-decoration: underline; text-underline-offset: 3px; }
+
+.post-card-img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  background: var(--surface-2);
+  display: block;
+}
+
+.post-card-body {
+  display: grid;
+  gap: 6px;
+  padding: 16px 18px 18px;
+}
+
+.post-card-meta {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--ink-soft);
+}
+
+.post-card-title {
+  font-family: var(--font-display);
+  font-size: 22px;
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+}
+
+.post-card-img.is-chart { object-fit: contain; background: #fff; padding: 8px; }
+
+.post-card-dek { color: var(--ink-soft); font-size: 15px; }
+
+@media (min-width: 640px) {
+  .post-card-link:has(.post-card-img) { grid-template-columns: 240px 1fr; }
+  .post-card-img { height: 100%; aspect-ratio: auto; min-height: 150px; }
+}
+
+/* ---------- One post ---------- */
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 18px;
+  color: var(--ink-soft);
+  font-size: 14px;
+  text-decoration: none;
+}
+.back-link:hover { color: var(--ink); }
+
+.post-byline {
+  margin: 0 0 10px;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--ink-soft);
+}
+
+.post-author {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--sam);
+  color: var(--bg);
+  font-weight: 500;
+}
+.post.by-riley .post-author { background: var(--riley); }
+
+.post-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(30px, 7.5vw, 46px);
+  line-height: 1.04;
+  letter-spacing: -0.02em;
+}
+
+.post-dek {
+  margin: 14px 0 0;
+  font-family: var(--font-read);
+  font-size: 21px;
+  line-height: 1.4;
+  color: var(--ink-soft);
+}
+
+.post-body {
+  margin-top: 28px;
+  font-family: var(--font-read);
+  font-size: 19px;
+  line-height: 1.65;
+}
+
+.post-body p { margin: 0 0 1.1em; }
+
+.post-body h2 {
+  margin: 1.6em 0 0.5em;
+  font-family: var(--font-display);
+  font-size: 22px;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+}
+
+.post-body ul { margin: 0 0 1.1em; padding-left: 1.2em; }
+.post-body li { margin-bottom: 0.35em; }
+
+.post-body blockquote {
+  margin: 1.4em 0;
+  padding: 2px 0 2px 18px;
+  border-left: 4px solid var(--sam);
+  font-style: italic;
+}
+.post.by-riley .post-body blockquote { border-left-color: var(--riley); }
+.post-body blockquote p { margin: 0; }
+.post-body blockquote cite {
+  display: block;
+  margin-top: 6px;
+  font-family: var(--font-body);
+  font-style: normal;
+  font-size: 14px;
+  color: var(--ink-soft);
+}
+
+.post-figure { margin: 1.6em 0; }
+
+.post-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-sm);
+  background: var(--surface-2);
+}
+
+/* Charts are drawn on white, so they read the same in dark mode */
+.post-chart img { border: 1px solid var(--line); }
+
+.post-figure figcaption {
+  display: grid;
+  gap: 2px;
+  margin-top: 8px;
+  font-family: var(--font-body);
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--ink-soft);
+}
+
+.cap-credit { font-size: 12px; }
+.cap-credit a, .post-sources a, .post-episode a { color: inherit; text-underline-offset: 2px; }
+
+.post-sources {
+  margin-top: 36px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+  font-size: 14px;
+}
+.post-sources h2 {
+  margin: 0 0 8px;
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+.post-sources ul { margin: 0; padding-left: 1.1em; display: grid; gap: 4px; }
+
+.post-episode {
+  margin-top: 22px;
+  font-weight: 600;
+}
+.post-episode a { color: var(--accent); }
