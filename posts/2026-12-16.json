@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-16",
+  "author": "Riley",
+  "title": "Half a trillion dollars, and nobody noticed it leave",
+  "dek": "Australian homes lost about $500 billion in value this year. Here's what that number means, and what it doesn't.",
+  "comment": "Half a trillion dollars of house value disappeared this year. Sam wanted that in a unit he understands. Here's the chart, where it hit hardest, and why most owners won't actually feel it.",
+  "tags": [
+    "Housing",
+    "Economy"
+  ],
+  "episode": true,
+  "words": 430,
+  "blocks": [
+    {
+      "type": "p",
+      "text": "On this morning's show, Sam asked me to put half a trillion dollars into a unit he understands. I said twelve point two trillion down to eleven point seven. He said those are both just \"a lot\". He was right, which is annoying, so here's a second go, in writing, where he can't interrupt."
+    },
+    {
+      "type": "p",
+      "text": "According to Cotality's figures, reported by the ABC, Australia's residential real estate lost about five hundred billion dollars in value in the year to November. National home values fell 5.8 per cent. A year earlier they'd risen 7.5 per cent. That's the whole story in one picture."
+    },
+    {
+      "type": "chart",
+      "src": "posts/img/2026-12-16-chart-1.png",
+      "width": 1200,
+      "height": 675,
+      "alt": "Bar chart: national home values rose 7.5 per cent in the year to November 2025 and fell 5.8 per cent in the year to November 2026.",
+      "caption": "National home values swung from a 7.5 per cent rise to a 5.8 per cent fall in a year.",
+      "dataSource": "Cotality, via ABC News"
+    },
+    {
+      "type": "h",
+      "text": "Where it hit hardest"
+    },
+    {
+      "type": "p",
+      "text": "Sydney, as Sam correctly guessed on air, and I'm recording that here because it may be the last time this year. Sydney values are down 11.7 per cent over the year, the biggest annual fall of any capital. Brisbane and Perth have each dropped more than seven per cent in just the last three months. Darwin is the only capital going the other way, up 7.8 per cent."
+    },
+    {
+      "type": "h",
+      "text": "Why it's happening"
+    },
+    {
+      "type": "p",
+      "text": "The ABC points to three things: five interest rate rises this year, changes to how property investment is taxed, and general cost-of-living pressure. You can see it in the market itself. Listings are up 23.5 per cent and sales are down 15.1 per cent. More houses, fewer buyers, bigger discounts."
+    },
+    {
+      "type": "h",
+      "text": "What half a trillion doesn't mean"
+    },
+    {
+      "type": "p",
+      "text": "It doesn't mean five hundred billion dollars of cash went somewhere. Nobody's wallet got lighter on the day. It's a fall in what homes would sell for, and most owners aren't selling. If you bought ten years ago and plan to stay, this is mostly a number on a website."
+    },
+    {
+      "type": "p",
+      "text": "Where it does bite is people who bought near the peak and need to sell, and the general mood. Most household wealth in Australia is tied up in property, and people who feel poorer tend to spend less, which flows on to shops and cafes."
+    },
+    {
+      "type": "p",
+      "text": "For first home buyers it cuts both ways. Prices are lower, but the same rate rises pushing prices down also make the mortgage dearer."
+    },
+    {
+      "type": "h",
+      "text": "What happens next"
+    },
+    {
+      "type": "p",
+      "text": "AMP's Shane Oliver now expects a total national fall of about 18 per cent from top to bottom, up from his earlier estimate of 15. Cotality's Gerard Burg says a sustained recovery is unlikely until inflation and interest rate expectations improve. So, not over."
+    },
+    {
+      "type": "p",
+      "text": "One more thing. Sam's view, stated on air, is that this is also a fair description of his Health Age. It isn't. Home values can recover. I'll keep you posted on both."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ABC News: Australian housing market loses $500 billion in value in 2026",
+      "url": "https://www.abc.net.au/news/2026-12-16/australian-housing-market-loses-500-billion-dollars-value-2026/107501826"
+    }
+  ]
+}

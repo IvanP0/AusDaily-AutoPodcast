@@ -242,6 +242,8 @@ def main():
         "author": author,
         "title": title,
         "dek": text(raw.get("dek"), 240),
+        # The short social-style comment shown on the feed card
+        "comment": text(raw.get("comment"), 280),
         "tags": [t for t in (text(x, 30) for x in (raw.get("tags") or [])[:5]) if t],
         "episode": bool(raw.get("episode")),   # true when it follows up that day's episode
         "words": words,
@@ -257,10 +259,11 @@ def main():
         index = json.load(open(index_path, encoding="utf-8"))
     except FileNotFoundError:
         index = []
-    cover = next((b["src"] for b in blocks if b["type"] in ("photo", "chart")), None)
-    entry = {k: post[k] for k in ("date", "author", "title", "dek", "tags", "words")}
-    if cover:
-        entry["image"] = cover
+    entry = {k: post[k] for k in ("date", "author", "title", "dek", "comment", "tags", "words")}
+    cover_block = next((b for b in blocks if b["type"] in ("photo", "chart")), None)
+    if cover_block:
+        entry["image"] = cover_block["src"]
+        entry["imageType"] = cover_block["type"]
     index = [p for p in index if p.get("date") != date] + [entry]
     index.sort(key=lambda p: p["date"], reverse=True)
     json.dump(index, open(index_path, "w", encoding="utf-8"), indent=2, ensure_ascii=False)

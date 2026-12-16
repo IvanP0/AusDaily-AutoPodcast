@@ -47,30 +47,56 @@ async function loadIndex() {
     return (index = await res.json());
 }
 
+const HOSTS = {
+    Sam: { initial: "S", role: "AU Daily host · the enthusiastic one" },
+    Riley: { initial: "R", role: "AU Daily host · the dry one" },
+};
+
+// Round avatar with the host's initial, plus name and role
+function authorRow(author, date, extra) {
+    const host = HOSTS[author] || { initial: "?", role: "" };
+    const row = el("span", "feed-author");
+    row.append(el("span", "avatar", host.initial));
+    const who = el("span", "feed-who");
+    const nameLine = el("span", "feed-name-line");
+    nameLine.append(el("span", "feed-name", author), el("span", "feed-date", ` · ${formatDate(date)}`));
+    who.append(nameLine, el("span", "feed-role", extra || host.role));
+    row.append(who);
+    return row;
+}
+
+// The feed: one card per post, newest first, like a social timeline
 function renderList(posts) {
     list.replaceChildren();
     byId("desk-empty").hidden = posts.length > 0;
     for (const p of posts) {
-        const li = el("li", `post-card ${authorClass(p.author)}`);
-        const a = el("a", "post-card-link");
+        const li = el("li", `feed-card ${authorClass(p.author)}`);
+        const a = el("a", "feed-link");
         a.href = `discussion.html#${p.date}`;
+        a.setAttribute("aria-label", `${p.author}: ${p.title}. Open the full discussion`);
+
+        a.append(authorRow(p.author, p.date));
+        a.append(el("span", "feed-comment", p.comment || p.dek || p.title));
 
         const img = localImage(p.image);
         if (img) {
-            const thumb = el("img", "post-card-img");
-            if (img.includes("-chart-")) thumb.classList.add("is-chart");
-            thumb.src = img;
-            thumb.alt = "";
-            thumb.loading = "lazy";
-            a.append(thumb);
+            const pic = el("img", "feed-img");
+            if (p.imageType === "chart" || img.includes("-chart-")) pic.classList.add("is-chart");
+            pic.src = img;
+            pic.alt = "";
+            pic.loading = "lazy";
+            a.append(pic);
         }
-        const body = el("span", "post-card-body");
-        body.append(
-            el("span", "post-card-meta", `${p.author} · ${formatDate(p.date)} · ${readingTime(p.words)}`),
-            el("span", "post-card-title", p.title),
-        );
-        if (p.dek) body.append(el("span", "post-card-dek", p.dek));
-        a.append(body);
+
+        const teaser = el("span", "feed-teaser");
+        teaser.append(el("span", "feed-title", p.title));
+        if (p.tags?.length) teaser.append(el("span", "feed-tags", p.tags.map((t) => "#" + t.replace(/\s+/g, "")).join("  ")));
+        a.append(teaser);
+
+        const foot = el("span", "feed-foot");
+        foot.append(el("span", "feed-open", "Read the full discussion →"), el("span", "feed-time", readingTime(p.words)));
+        a.append(foot);
+
         li.append(a);
         list.append(li);
     }
@@ -145,10 +171,7 @@ async function showPost(date) {
 
     postView.className = `post ${authorClass(post.author)}`;
     const byline = byId("post-byline");
-    byline.replaceChildren(
-        el("span", "post-author", post.author),
-        ` · ${formatDate(post.date)} · ${readingTime(post.words)}`,
-    );
+    byline.replaceChildren(authorRow(post.author, post.date, `${HOSTS[post.author]?.role || ""} · ${readingTime(post.words)}`));
     byId("post-title").textContent = post.title;
     byId("post-dek").textContent = post.dek || "";
     byId("post-dek").hidden = !post.dek;
