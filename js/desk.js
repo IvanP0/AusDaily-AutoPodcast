@@ -1,6 +1,6 @@
-// The Desk: written posts by Sam and Riley.
-//   desk.html             the list, from posts.json
-//   desk.html#2026-12-16  one post, from posts/2026-12-16.json
+// Discussion: written posts by Sam and Riley.
+//   discussion.html             the list, from posts.json
+//   discussion.html#2026-12-16  one post, from posts/2026-12-16.json
 // Post text is always set with textContent, never as HTML.
 
 import { formatDate } from "./format.js";
@@ -53,7 +53,7 @@ function renderList(posts) {
     for (const p of posts) {
         const li = el("li", `post-card ${authorClass(p.author)}`);
         const a = el("a", "post-card-link");
-        a.href = `desk.html#${p.date}`;
+        a.href = `discussion.html#${p.date}`;
 
         const img = localImage(p.image);
         if (img) {
@@ -172,7 +172,7 @@ async function showPost(date) {
     byId("post-episode").hidden = !post.episode;
     byId("post-episode-link").href = `./#${post.date}`;
 
-    document.title = `${post.title} · The Desk · AU Daily`;
+    document.title = `${post.title} · Discussion · AU Daily`;
     listView.hidden = true;
     postView.hidden = false;
     window.scrollTo(0, 0);
@@ -186,7 +186,7 @@ async function route() {
             await showPost(date);
             return;
         }
-        document.title = "The Desk · AU Daily";
+        document.title = "Discussion · AU Daily";
         postView.hidden = true;
         listView.hidden = false;
         renderList(await loadIndex());

@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>The Desk · AU Daily</title>
+  <title>Discussion · AU Daily</title>
   <meta name="description" content="Written takes from Sam and Riley, the hosts of AU Daily.">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
@@ -23,8 +23,8 @@
         <span class="logo-text">Daily</span>
       </a>
       <nav class="site-nav" aria-label="Sections">
-        <a href="./">Episodes</a>
-        <a href="desk.html" aria-current="page">The Desk</a>
+        <a href="./">Podcast</a>
+        <a href="discussion.html" aria-current="page">Discussion</a>
       </nav>
     </div>
   </header>
@@ -34,16 +34,16 @@
     <!-- LIST: js/desk.js fills it from posts.json -->
     <section class="desk-list-view" id="list-view" aria-labelledby="desk-title">
       <p class="eyebrow">Written takes</p>
-      <h1 class="desk-title" id="desk-title">The Desk</h1>
+      <h1 class="desk-title" id="desk-title">Discussion</h1>
       <p class="desk-intro">Sam and Riley, in writing. A few times a week, one of them takes a closer look at something from the show, or something it didn't get to.</p>
       <ol class="post-list" id="post-list"></ol>
-      <p class="empty" id="desk-empty" hidden>Nothing on the desk yet. The first post is coming soon.</p>
+      <p class="empty" id="desk-empty" hidden>No posts yet. The first one is coming soon.</p>
       <p class="error" id="desk-error" hidden>Couldn't load the posts. Try refreshing.</p>
     </section>
 
-    <!-- ONE POST: shown for desk.html#YYYY-MM-DD -->
+    <!-- ONE POST: shown for discussion.html#YYYY-MM-DD -->
     <article class="post" id="post-view" hidden>
-      <a class="back-link" href="desk.html">← All posts</a>
+      <a class="back-link" href="discussion.html">← All posts</a>
       <p class="post-byline" id="post-byline"></p>
       <h1 class="post-title" id="post-title"></h1>
       <p class="post-dek" id="post-dek"></p>

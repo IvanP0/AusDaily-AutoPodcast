@@ -132,20 +132,39 @@ button {
   font-size: 14px;
 }
 
-/* ---------- Header nav (both pages) ---------- */
+/* ---------- Podcast / Discussion switch (both pages) ---------- */
 
-.site-nav { display: flex; gap: 4px; }
+.site-nav {
+  display: inline-flex;
+  padding: 4px;
+  gap: 4px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface-2);
+}
 
 .site-nav a {
-  padding: 6px 12px;
+  padding: 7px 18px;
   border-radius: 999px;
   color: var(--ink-soft);
   font-size: 14px;
-  font-weight: 500;
+  font-weight: 600;
   text-decoration: none;
+  transition: background 0.15s, color 0.15s;
 }
-.site-nav a:hover { color: var(--ink); background: var(--surface-2); }
-.site-nav a[aria-current="page"] { color: var(--ink); background: var(--surface-2); }
+.site-nav a:hover { color: var(--ink); }
+.site-nav a[aria-current="page"] {
+  background: var(--accent);
+  color: var(--accent-ink);
+  box-shadow: 0 1px 4px rgba(27, 26, 23, 0.18);
+}
+
+/* Phones: the switch gets its own full-width row under the logo */
+@media (max-width: 640px) {
+  .header-inner { align-items: center; }
+  .site-nav { order: 3; width: 100%; margin-top: 8px; }
+  .site-nav a { flex: 1; text-align: center; }
+}
 
 /* ---------- Latest episode ---------- */
 

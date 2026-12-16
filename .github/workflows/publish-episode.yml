@@ -6,7 +6,7 @@ run-name: Publish ${{ inputs.date }}
 # may use, so a pushed branch can't edit this file to read them.
 #
 # The inbox branch carries incoming/DATE.txt (the script) and incoming/episode.json.
-# On some days it also carries a written post for The Desk: incoming/post.json
+# On some days it also carries a written post for the Discussion page: incoming/post.json
 # plus optional chart images incoming/post-chart-N.png. The "post" job publishes
 # that separately, so a problem with a post never holds up the episode.
 # Without an incoming/DATE.mp3, this workflow voices the script itself with
@@ -292,7 +292,7 @@ jobs:
           path: work/
           retention-days: 3
 
-  # The written post for The Desk, when the inbox branch has one. Its own job,
+  # The written post for the Discussion page, when the inbox branch has one. Its own job,
   # allowed to fail: the episode still goes out, and the warning shows in the run.
   post:
     if: github.ref == 'refs/heads/main'

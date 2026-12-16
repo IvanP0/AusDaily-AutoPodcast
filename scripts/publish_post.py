@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Publish a written post for The Desk (desk.html).
+"""Publish a written post for Discussion (discussion.html).
 
 Usage: publish_post.py INCOMING_DIR SITE_DIR DATE
 
@@ -36,7 +36,7 @@ MAX_IMAGES = 4
 MAX_PNG_BYTES = 1_500_000
 MAX_PHOTO_BYTES = 3_000_000
 AUTHORS = {"Sam", "Riley"}
-UA = "AUDailyBot/1.0 (https://audaily.site; posts for The Desk)"
+UA = "AUDailyBot/1.0 (https://audaily.site; posts for the Discussion page)"
 OK_LICENCE = re.compile(r"^(public domain|pd\b|cc0|cc[ -]by(-sa)?[ -]\d)", re.I)
 
 
