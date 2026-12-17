@@ -247,7 +247,11 @@ def generate_song(style, gen, key, out_dir, tag):
     if not audio:
         raise RuntimeError("no audio in the response")
     b64, mime = audio[0]
-    title = song_name(texts, re.sub(r"[^A-Za-z0-9 ]", "", style["name"]) or "Untitled")
+    title = song_name(texts, "")
+    if not title:   # no "Title:" line: show what came back, to improve the prompt
+        snippet = " | ".join(t.strip().replace("\n", " / ") for t in texts)[:300]
+        print(f"  no title in Lyria's reply; its text was: {snippet or '(none)'}", file=sys.stderr)
+        title = re.sub(r"[^A-Za-z0-9 ]", "", style["name"]) or "Untitled"
     artist = gen.get("artist", "AU Daily Originals")
     os.makedirs(out_dir, exist_ok=True)
     base = f"{artist}_-_{title}".replace(" ", "_") + f"__{tag}"
