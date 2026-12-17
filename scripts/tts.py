@@ -247,7 +247,7 @@ def generate_song(style, gen, key, out_dir, tag):
     if not audio:
         raise RuntimeError("no audio in the response")
     b64, mime = audio[0]
-    title = song_name(texts, style["name"])
+    title = song_name(texts, re.sub(r"[^A-Za-z0-9 ]", "", style["name"]) or "Untitled")
     artist = gen.get("artist", "AU Daily Originals")
     os.makedirs(out_dir, exist_ok=True)
     base = f"{artist}_-_{title}".replace(" ", "_") + f"__{tag}"

@@ -1,9 +1,9 @@
 {
   "theme": "Wheres_LuLu_-_Make_It_Sound_Cool.mp3",
-  "note": "The tracks live in the private R2 bucket audaily-music. Every MP3 at the top of the bucket except the theme and the 'skip' list is a backup song; new songs made with Lyria are saved in its originals/ folder and are preferred as backups.",
+  "note": "The tracks live in the private R2 bucket audaily-music. Every MP3 at the top of the bucket except the theme and the 'skip' list is a backup song; new songs made with Lyria are saved in its originals/ folder and are preferred as backups. Set generate.enabled to true to make a new song for every music break; try a style first with the 'Make a sample song' workflow.",
   "skip": [],
   "generate": {
-    "enabled": true,
+    "enabled": false,
     "model": "lyria-4",
     "artist": "AU Daily Originals",
     "length": "about 2 minutes 30 seconds",
@@ -13,24 +13,44 @@
         "prompt": "An epic orchestral theme for a survival city-builder video game set in a frozen world. Driving staccato string ostinatos, deep taiko and timpani, heavy brass swells, cold metallic industrial percussion like hammers on steel. Tense and determined but with a thread of hope, building steadily to a huge, defiant climax."
       },
       {
-        "name": "Open Road",
-        "prompt": "A warm open-world exploration theme for an adventure video game. Fingerpicked acoustic guitar, soft strings, gentle piano and light percussion, sweeping and hopeful like setting out at sunrise across wide country."
+        "name": "Farm Morning",
+        "prompt": "A cosy spring theme for a farming life-sim video game. Acoustic guitar, ukulele, glockenspiel, light flute and soft hand percussion. Warm, sunny and gently bouncy, like the first morning on a new farm."
       },
       {
-        "name": "Iron Dawn",
-        "prompt": "A heroic steampunk orchestral theme for a strategy video game. Rhythmic low strings, bold horns, snare drums and anvil-like percussion, with a sense of machines starting up and a city waking to work. Grand, rousing and confident."
+        "name": "Underground Friends",
+        "prompt": "A quirky, heartfelt theme for an indie retro role-playing video game. A catchy chiptune square-wave melody with bouncy 8-bit bass and drums, then an emotional section where a simple piano takes over the same melody. Playful and charming at first, sincere and moving by the end."
       },
       {
         "name": "Neon Circuit",
         "prompt": "A retro synthwave track for a night-time racing video game. Pulsing analog bassline, punchy gated drums, bright arpeggiated synths and a soaring lead melody. Energetic and stylish, city lights at speed."
       },
       {
+        "name": "Hollow Depths",
+        "prompt": "A melancholic, elegant theme for an atmospheric hand-drawn exploration video game set in a fallen underground kingdom. Solo cello and violin over soft piano and harp, slow and mysterious, building to a bittersweet swell of strings."
+      },
+      {
+        "name": "Phantom Cafe",
+        "prompt": "A stylish acid-jazz funk track for the city daily-life scenes of a modern role-playing video game. Slap bass, electric piano, crisp breakbeat drums, brass stabs and a cool, catchy lead. Confident, upbeat and effortlessly cool."
+      },
+      {
+        "name": "Mountain Climb",
+        "prompt": "A determined, emotional theme for a precision platformer video game about climbing a mountain. Driving piano arpeggios, warm synth pads and electronic drums that grow in intensity, melancholic but uplifting, ending on a hopeful summit feeling."
+      },
+      {
         "name": "Town Square",
         "prompt": "A cheerful town theme for a Japanese-style role-playing video game. Flute and clarinet melody, pizzicato strings, harp, accordion and light hand percussion. Bustling, friendly and catchy, a market morning."
       },
       {
-        "name": "Last Stand",
-        "prompt": "A cinematic orchestral battle theme for a strategy video game. Fast driving strings, thundering war drums, powerful brass fanfares and rising tension, building to a triumphant final section. Epic but controlled, not chaotic."
+        "name": "Underworld Run",
+        "prompt": "A driving rock theme for a fast action video game set in a mythological underworld. Heavy electric guitars and bass, pounding drums, and a bright Mediterranean bouzouki-style lead melody. Fierce, energetic and catchy without being chaotic."
+      },
+      {
+        "name": "Blocky Dawn",
+        "prompt": "A calm, sparse ambient piano piece for a peaceful sandbox building video game. Soft felt piano, warm gentle pads and lots of space between notes. Nostalgic, quiet and reflective, like sunrise over an open world."
+      },
+      {
+        "name": "Heroes Field",
+        "prompt": "A classic fantasy adventure overworld theme for an action-adventure video game. A bold, memorable horn melody over galloping strings, snare drums and bright woodwinds. Heroic, adventurous and uplifting, setting out across open fields."
       },
       {
         "name": "Harbour Rain",
