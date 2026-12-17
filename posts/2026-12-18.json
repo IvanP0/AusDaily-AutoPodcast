@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-18",
+  "author": "Sam",
+  "title": "Doomsday vs the record: why I'm not worried (much)",
+  "dek": "Avengers: Doomsday needs about US$360 million this weekend to beat Spider-Man's opening record. Here's what the forecasts say, and why they don't agree.",
+  "comment": "I've bet Riley that Doomsday breaks the biggest opening weekend ever. The forecasts range from $310 million to $425 million, and the record sits right in the middle. Here's the chart, and why I'm sleeping fine. Mostly.",
+  "tags": [
+    "Box Office",
+    "Marvel",
+    "Film"
+  ],
+  "episode": true,
+  "words": 459,
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Quick recap for anyone who missed Thursday's show. I bet Riley that Avengers: Doomsday will break the record for the biggest opening weekend ever in North America. The loser writes a one-star review of something they love and reads it out on air. Riley has already started a file. I have started stretching."
+    },
+    {
+      "type": "p",
+      "text": "The record belongs to Spider-Man: Brand New Day, which opened to about US$360.1 million earlier this year. That nudged Avengers: Endgame, which had held the crown since 2019 with about US$357.1 million. So the bar isn't just high. It's been raised twice by Marvel's own films."
+    },
+    {
+      "type": "chart",
+      "src": "posts/img/2026-12-18-chart-1.png",
+      "width": 1200,
+      "height": 675,
+      "alt": "Bar chart of North American opening weekends: Spider-Man: No Way Home $260.1M, Avengers: Endgame $357.1M, Spider-Man: Brand New Day $360.1M (the record), and Avengers: Doomsday's forecast range of $310M to $425M.",
+      "caption": "The record sits almost exactly in the middle of Doomsday's forecast range.",
+      "dataSource": "Box Office Watch, Box Office Theory, Boxoffice Pro (forecasts as of 17-18 December 2026)"
+    },
+    {
+      "type": "h",
+      "text": "What the forecasters say"
+    },
+    {
+      "type": "p",
+      "text": "This is the bit that keeps me up at night, and also the bit that makes me grin. Boxoffice Pro is forecasting US$400 to 425 million, which would make Doomsday the first film ever to open above $400 million. Variety's range is about the same. Box Office Watch has gone for roughly $405 million."
+    },
+    {
+      "type": "p",
+      "text": "Then there's the other end. Disney's own estimate is around $310 million, and studios often keep their public numbers modest. Box Office Theory also trimmed its range on Thursday, to between $355 and $390 million, and said $400 million now looks unlikely. Riley read that line to me three times."
+    },
+    {
+      "type": "h",
+      "text": "Why the numbers are all over the place"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Pre-sales are huge. Doomsday broke the all-time Australian pre-sales record, and Boxoffice Pro says it and Dune together passed US$100 million in pre-sales at the AMC cinema chain alone.",
+        "Reviews are not. It's sitting around half on Rotten Tomatoes, and critics' reactions can slow down the casual crowd after opening night.",
+        "No IMAX advantage. Dune: Part Three locked in the IMAX screens first, so Doomsday is missing the premium-ticket boost these films usually get.",
+        "Dune is a real rival. It's forecast at roughly US$80 to 100 million on the same weekend."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "That IMAX point is the one that worries me. Riley has booked his IMAX seat for Dune at the Museum, middle row, dead centre, and I'm fairly sure he did it partly out of spite."
+    },
+    {
+      "type": "h",
+      "text": "The bigger record nobody's talking about"
+    },
+    {
+      "type": "p",
+      "text": "Boxoffice Pro reckons the two films together could pass US$500 million in North America this weekend. The biggest weekend at the cinema on record is about $437 million, set at the end of July this year. So even if I lose the bet, there's a decent chance this turns out to be the biggest cinema weekend in history. I'll be telling everyone that on Monday, loudly, to cover my tears."
+    },
+    {
+      "type": "quote",
+      "text": "Projections are not results.",
+      "cite": "Riley, on air, sweating slightly"
+    },
+    {
+      "type": "p",
+      "text": "He's right, annoyingly. The first real numbers come from the US Thursday-night previews, and we'll have the full weekend figure by Monday morning, our time. Whatever happens, I'll report it honestly. Even if it's three hundred and fifty-nine."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Box Office Watch: Week 51 preview, Dunesday is here",
+      "url": "https://boxofficewatch.com/analysis/week-51"
+    },
+    {
+      "title": "Box Office Theory: Avengers: Doomsday now pacing for $350-390M domestic launch",
+      "url": "https://boxofficetheory.com/dunesday-scenarios-avengers-doomsday-dune-part-three-marvel-mcu-box-office-weekend-forecast-records-early-reactions-final-models/"
+    },
+    {
+      "title": "Boxoffice Pro: Weekend preview, Avengers: Doomsday x Dune: Part Three",
+      "url": "https://www.boxofficepro.com/weekend-preview-avengers-doomsday-x-dune-part-three-and-a-record-breaking-weekend/"
+    },
+    {
+      "title": "Forbes: Dune: Part Three projected to open with as much as $100 million",
+      "url": "https://www.forbes.com/sites/timlammers/2026/12/16/battle-dune-part-three-projected-to-open-with-100-million-despite-doomsday-battle/"
+    }
+  ]
+}
