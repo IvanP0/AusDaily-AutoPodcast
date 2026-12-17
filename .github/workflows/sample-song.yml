@@ -1,0 +1,52 @@
+name: Make a sample song
+run-name: Sample song (${{ inputs.style }})
+
+# Press "Run workflow" in the Actions tab to hear a Lyria style before switching
+# it on for episodes. The songs appear under "Artifacts" on the run page.
+# Costs about US$0.10 per song on the Gemini key. Runs from main only, since the
+# key lives in the "publish" environment.
+on:
+  workflow_dispatch:
+    inputs:
+      style:
+        description: 'Style name from scripts/music.json (e.g. "Frozen City", "Underground Friends"), or "random"'
+        required: true
+        default: random
+      count:
+        description: How many songs (1-3)
+        required: true
+        default: "1"
+
+permissions:
+  contents: read
+
+jobs:
+  sample:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment: publish
+    timeout-minutes: 20
+    steps:
+      - name: Check out main
+        uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5   # v4.3.1
+        with:
+          persist-credentials: false
+
+      - name: Make sure ffmpeg is installed
+        run: command -v ffmpeg >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg; }
+
+      - name: Make the songs
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          STYLE: ${{ inputs.style }}
+          COUNT: ${{ inputs.count }}
+        run: |
+          [ -n "$GEMINI_API_KEY" ] || { echo "::error::GEMINI_API_KEY isn't set in the publish environment"; exit 1; }
+          python3 scripts/sample_song.py "$STYLE" "$COUNT" samples
+
+      - name: Keep the songs for download
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02   # v4.6.2
+        with:
+          name: sample-songs
+          path: samples/*.mp3
+          retention-days: 7

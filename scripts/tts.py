@@ -32,6 +32,13 @@ as "Title by Artist". A sentence whose song can't be filled in (no music today)
 is dropped, and the line too if nothing is left. The filled-in script is
 written next to the MP3 as <name>.script.txt, for the site's transcript.
 
+New songs: when "generate" is enabled in scripts/music.json, each break gets a
+brand-new instrumental made with Google's Lyria model (same Gemini key), in a
+style that rotates by date. Each one is saved in an "originals" folder next to
+the MP3 (the workflow keeps them in the music bucket) and is named
+"AU Daily Originals - <Title>". If generating fails, the break falls back to a
+saved original, then to the other songs in MUSIC_DIR (minus the "skip" list).
+
 Gemini's multi-speaker mode takes at most two voices per request, so the hosts
 are generated together and each run of caller lines is generated on its own,
 then filtered to sound like a phone call.
@@ -48,6 +55,8 @@ CALLER = ("Caller", "Charon")
 SPEAKERS = [*HOSTS, CALLER[0]]
 MAX_CHARS = 2500
 URL = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent"
+MUSIC_URL = "https://generativelanguage.googleapis.com/v1beta/interactions"
+MUSIC_BUDGET = 900    # seconds: stop making new songs after this and use backups
 
 LINE_RE = re.compile(r"^(" + "|".join(SPEAKERS) + r"):\s*(.+)$")
 CHAPTER_RE = re.compile(r"^Chapter:\s*(.+)$", re.IGNORECASE)
@@ -107,6 +116,7 @@ def song_title(path):
     """'Wheres_LuLu_-_Make_It_Sound_Cool.mp3' -> 'Wheres LuLu - Make It Sound Cool';
     'osynthw-80s-vice-synthwave-647709.mp3' -> 'osynthw - 80s Vice Synthwave'."""
     name = os.path.splitext(os.path.basename(path))[0]
+    name = re.sub(r"__\d{8}-\d+$", "", name)   # date tag on generated songs
     if "_-_" in name:
         artist, title = name.split("_-_", 1)
         return f"{artist.replace('_', ' ')} - {title.replace('_', ' ')}"
@@ -137,7 +147,7 @@ def fill_songs(raw_lines, songs):
             continue
         def pick(name):
             i = breaks if name == "song" else breaks - 1
-            return spoken_song(songs[i]) if 0 <= i < len(songs) else None
+            return spoken_song(songs[i]) if 0 <= i < len(songs) and songs[i] else None
         kept = []
         for sentence in re.split(r"(?<=[.!?])\s+", m.group(2)):
             names = SONG_RE.findall(sentence)
@@ -150,24 +160,126 @@ def fill_songs(raw_lines, songs):
     return out
 
 
+def music_config():
+    return json.load(open(MUSIC_CONFIG)) if os.path.exists(MUSIC_CONFIG) else {}
+
+
 def load_music(n_breaks, episode_date):
-    """Theme path and the songs for this episode, or (None, []) without music."""
+    """Theme path and backup songs for this episode (one per break, or None).
+    Saved originals come first; the other songs (minus "skip") after."""
     folder = os.environ.get("MUSIC_DIR", "")
-    files = sorted(glob.glob(os.path.join(folder, "*.mp3"))) if folder else []
-    if not files:
-        if n_breaks:
-            print("no music available: skipping music breaks, intro and outro", file=sys.stderr)
-        return None, []
-    cfg = json.load(open(MUSIC_CONFIG)) if os.path.exists(MUSIC_CONFIG) else {}
-    theme = os.path.join(folder, cfg.get("theme", ""))
-    theme = theme if cfg.get("theme") and os.path.exists(theme) else None
-    if not theme:
+    cfg = music_config()
+    theme = os.path.join(folder, cfg.get("theme", "")) if folder else ""
+    theme = theme if folder and cfg.get("theme") and os.path.exists(theme) else None
+    if folder and not theme:
         print("theme track not found: no intro or outro", file=sys.stderr)
-    songs = [f for f in files if f != theme] or files
-    random.Random(2026).shuffle(songs)     # a fixed order, so the rotation is stable
+    skip = set(cfg.get("skip") or [])
+    originals = sorted(glob.glob(os.path.join(folder, "originals", "*.mp3"))) if folder else []
+    others = [f for f in sorted(glob.glob(os.path.join(folder, "*.mp3"))) if folder
+              and f != theme and os.path.basename(f) not in skip] if folder else []
     start = episode_date.toordinal() * 3   # consecutive days use consecutive songs
-    picks = [songs[(start + j) % len(songs)] for j in range(n_breaks)] if n_breaks else []
-    return theme, picks
+    picks = []
+    for pool in (originals, others):
+        pool = list(pool)
+        random.Random(2026).shuffle(pool)   # a fixed order, so the rotation is stable
+        picks += [pool[(start + j) % len(pool)] for j in range(min(n_breaks, len(pool)))]
+    picks = list(dict.fromkeys(picks))[:n_breaks]
+    if n_breaks and not picks:
+        print("no backup songs available", file=sys.stderr)
+    return theme, picks + [None] * (n_breaks - len(picks))
+
+
+def find_audio(obj, key=None, audio=None, texts=None):
+    """Pull base64 audio and any text out of an Interactions API response,
+    whatever its exact shape (output_audio, steps[].content[], ...)."""
+    audio = [] if audio is None else audio
+    texts = [] if texts is None else texts
+    if isinstance(obj, dict):
+        mime = str(obj.get("mime_type") or obj.get("mimeType") or "")
+        if isinstance(obj.get("data"), str) and (
+                obj.get("type") == "audio" or mime.startswith("audio") or key == "output_audio"):
+            audio.append((obj["data"], mime))
+        for k, v in obj.items():
+            find_audio(v, k, audio, texts)
+    elif isinstance(obj, list):
+        for v in obj:
+            find_audio(v, key, audio, texts)
+    elif isinstance(obj, str) and key in ("text", "output_text"):
+        texts.append(obj)
+    return audio, texts
+
+
+def song_name(texts, fallback):
+    """'Title: Ashes of the Furnace' from the model's text, cleaned for a file name."""
+    for t in texts:
+        m = re.search(r"(?im)^\W*title\W*[:\-]\s*(.+)$", t)
+        if m:
+            words = re.sub(r"[^A-Za-z0-9 ]", "", m.group(1)).split()[:5]
+            if words:
+                return " ".join(w[:1].upper() + w[1:] for w in words)
+    return fallback
+
+
+def generate_song(style, gen, key, out_dir, tag):
+    """One new instrumental from Lyria; returns its MP3 path."""
+    prompt = (f"{style['prompt']} Instrumental only: no vocals, no singing, no choir "
+              f"with words, no spoken words or voice samples. Length: {gen.get('length', 'about 2 minutes 30 seconds')}, "
+              "with a proper intro, a build and a clean, finished ending. Polished, modern "
+              "video game soundtrack production. In your text reply, first give the track "
+              "a short original title (2 to 4 words) on its own line, as: Title: <title>")
+    body = json.dumps({"model": gen.get("model", "lyria-4"), "input": prompt}).encode()
+    req = urllib.request.Request(MUSIC_URL, data=body, headers={
+        "Content-Type": "application/json", "x-goog-api-key": key})
+    for attempt in range(2):
+        try:
+            with urllib.request.urlopen(req, timeout=300) as r:
+                data = json.load(r)
+            break
+        except urllib.error.HTTPError as e:
+            detail = e.read().decode()[:300]
+            if attempt or (400 <= e.code < 500 and e.code != 429):
+                raise RuntimeError(f"HTTP {e.code}: {detail}")
+        except (urllib.error.URLError, TimeoutError) as e:
+            if attempt:
+                raise RuntimeError(str(e))
+        time.sleep(10)
+    audio, texts = find_audio(data)
+    if not audio:
+        raise RuntimeError("no audio in the response")
+    b64, mime = audio[0]
+    title = song_name(texts, re.sub(r"[^A-Za-z0-9 ]", "", style["name"]) or "Untitled")
+    artist = gen.get("artist", "AU Daily Originals")
+    os.makedirs(out_dir, exist_ok=True)
+    base = f"{artist}_-_{title}".replace(" ", "_") + f"__{tag}"
+    raw = os.path.join(out_dir, base + (".wav" if "wav" in mime else ".bin"))
+    open(raw, "wb").write(base64.b64decode(b64))
+    mp3 = os.path.join(out_dir, base + ".mp3")
+    ff("-i", raw, "-codec:a", "libmp3lame", "-b:a", "192k", mp3)
+    os.remove(raw)
+    if duration(mp3) < 30:
+        os.remove(mp3)
+        raise RuntimeError("the song came back shorter than 30 seconds")
+    return mp3
+
+
+def make_new_songs(backups, episode_date, key, out_dir):
+    """A new song per break when generating is on; backups where it fails."""
+    gen = music_config().get("generate") or {}
+    styles = gen.get("styles") or []
+    if not backups or not gen.get("enabled") or not styles:
+        return backups
+    songs, began = list(backups), time.time()
+    for j in range(len(songs)):
+        if time.time() - began > MUSIC_BUDGET:
+            print("song generation is taking too long: using backups for the rest", file=sys.stderr)
+            break
+        style = styles[(episode_date.toordinal() * 3 + j) % len(styles)]
+        try:
+            songs[j] = generate_song(style, gen, key, out_dir, f"{episode_date:%Y%m%d}-{j + 1}")
+            print(f"new song {j + 1}: {song_title(songs[j])} ({style['name']})", file=sys.stderr)
+        except Exception as e:   # never lose the episode over a song
+            print(f"new song {j + 1} failed ({e}); using a backup", file=sys.stderr)
+    return songs
 
 
 def make_song(src, wav):
@@ -252,6 +364,8 @@ def main(script_path, out_mp3):
     raw_lines = open(script_path, encoding="utf-8").read().splitlines()
     n_breaks = sum(1 for r in raw_lines if MUSIC_RE.match(r.strip()))
     theme, songs = load_music(n_breaks, episode_date(script_path))
+    originals_dir = os.path.join(os.path.dirname(os.path.abspath(out_mp3)), "originals")
+    songs = make_new_songs(songs, episode_date(script_path), key, originals_dir)
     raw_lines = fill_songs(raw_lines, songs)
     script_out = os.path.splitext(out_mp3)[0] + ".script.txt"
     open(script_out, "w", encoding="utf-8").write("\n".join(raw_lines) + "\n")
