@@ -3,7 +3,7 @@
   "note": "The tracks live in the private R2 bucket audaily-music. Every MP3 at the top of the bucket except the theme and the 'skip' list is a backup song; new songs made with Lyria are saved in its originals/ folder and are preferred as backups. Set generate.enabled to true to make a new song for every music break; try a style first with the 'Make a sample song' workflow.",
   "skip": [],
   "generate": {
-    "enabled": false,
+    "enabled": true,
     "model": "lyria-4",
     "artist": "AU Daily Originals",
     "length": "about 2 minutes 30 seconds",
