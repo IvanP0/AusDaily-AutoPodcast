@@ -1,0 +1,65 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Cold Open"
+    },
+    {
+      "startTime": 109.7,
+      "title": "Royal Commission Final Report"
+    },
+    {
+      "startTime": 241.1,
+      "title": "Jobs and Supermarkets"
+    },
+    {
+      "startTime": 504.6,
+      "title": "Music: AU Daily Originals - Frozen City"
+    },
+    {
+      "startTime": 651.5,
+      "title": "OpenAI's Puck Runs Late"
+    },
+    {
+      "startTime": 920.3,
+      "title": "Music: AU Daily Originals - First Spring Morning"
+    },
+    {
+      "startTime": 1067.6,
+      "title": "Steam Winter Sale"
+    },
+    {
+      "startTime": 1195.4,
+      "title": "Steam Awards Hall of Fame"
+    },
+    {
+      "startTime": 1482.0,
+      "title": "PS6 Can Wait, Nioh to Xbox"
+    },
+    {
+      "startTime": 1600.4,
+      "title": "Doom Lands in Fortnite"
+    },
+    {
+      "startTime": 1829.8,
+      "title": "One-Star Corner: Code Violet"
+    },
+    {
+      "startTime": 2013.2,
+      "title": "Music: AU Daily Originals - Underground Friends"
+    },
+    {
+      "startTime": 2163.3,
+      "title": "Hot Takes"
+    },
+    {
+      "startTime": 2252.5,
+      "title": "Predictions and Weekend Picks"
+    },
+    {
+      "startTime": 2484.7,
+      "title": "Wrap Up"
+    }
+  ]
+}

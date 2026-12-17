@@ -1,0 +1,451 @@
+Chapter: Cold Open
+Riley: Why are you wearing sunglasses inside?
+Sam: I've been awake since quarter to five.
+Riley: For the Steam sale.
+Sam: For the Steam sale. It opened at five. I was there at four fifty-nine, like a man outside Chadstone on Boxing Day.
+Riley: And did you buy a game you already own on disc?
+Sam: [quietly] I did not buy a game I already own on disc.
+Riley: Sam. Look at me. Take the sunglasses off.
+Sam: I bought a game I already own on cartridge.
+Riley: [deadpan] A cartridge.
+Sam: The bet said disc. I have the transcript. A cartridge is not a disc. It's a little plastic rectangle.
+Riley: That's a loophole.
+Sam: That's the law.
+Riley: That is going in the file for Monday.
+Sam: There's a file?
+Riley: There's always been a file.
+Sam: Hang on. Is that the theme music?
+Riley: That's the theme music. We're on. Good morning, it's Friday the eighteenth of December, this is AU Daily, I'm Riley.
+Sam: And I'm Sam, and I have done nothing wrong, legally.
+Riley: It's Friday, so it's Games and Predictions. A quick look at the news at home, a bit of tech, then a big serve of games, and we make our calls for next week.
+Sam: Give us the rundown.
+Riley: At home, the antisemitism royal commission delivers its final report today, one year on from the Bondi attack. Unemployment dipped in November, but full-time jobs fell sharply. And Coles is asking everyone to shop early, as Woolworths heads back to court.
+Sam: In tech, OpenAI's first gadget, a speaker the size of a hockey puck, is running late. And Optus is fined again.
+Riley: In games, the Steam Winter Sale is here, and the Steam Awards want you to pick the best game of the last ten years. Which is going to be a problem in this room.
+Sam: Sony's boss says there's no rush for a PS6. Doctor Doom has landed in Fortnite. And One-Star Corner visits one of the worst-reviewed games of the year, which has dinosaurs in it.
+Riley: Then Hot Takes, predictions, and what to play this weekend. Let's walk.
+Chapter: Royal Commission Final Report
+Riley: We'll start with the most important story of the day.
+Riley: The Royal Commission on Antisemitism and Social Cohesion is due to hand down its final report today.
+Sam: This was set up after the Bondi attack.
+Riley: That's right. On the fourteenth of December last year, gunmen opened fire at a Chanukah event at Bondi Beach. Fifteen people were killed that night, and a sixteenth victim died of injuries last month.
+Sam: And on Monday, the country marked one year.
+Riley: It did. The commission is headed by former High Court justice Virginia Bell. It held sixty-two days of hearings, heard from more than three hundred and forty witnesses, and received more than twenty thousand submissions.
+Sam: What's it expected to cover?
+Riley: The ABC says four main areas. What's driving antisemitism in Australia. Training for police, border and security agencies. The circumstances of the attack itself. And how to strengthen social cohesion.
+Sam: Will we see all of it?
+Riley: No. Findings about the attack itself won't be made public, to protect the criminal case against the surviving alleged gunman, who's facing seventy-eight charges.
+Sam: That makes sense. You can't put evidence in a report before it's been heard in court.
+Riley: Right. The commission's interim report, back in April, made fourteen recommendations. Reports say not all of them have been put in place yet.
+Sam: And what are community leaders hoping for today?
+Riley: The Executive Council of Australian Jewry's Alex Ryvchin says he wants the report to show what failings occurred, and how authorities can better keep track of people on watch lists.
+Sam: And the government?
+Riley: Earlier this week, Deputy PM Richard Marles wouldn't commit to implementing every recommendation before seeing the report. A formal government response is expected after it's released.
+Sam: It's been a tight timeline, hasn't it?
+Riley: It has. Critics have said the commission was called too late, and given too little time. It's also been criticised for not calling the Prime Minister or the relevant ministers to give evidence.
+Sam: And Jewish leaders this week?
+Riley: Their message has been that the testimony now has to be matched with action.
+Sam: So we'll know a lot more by tonight.
+Riley: We should. And we'll go through what it finds on Monday.
+Chapter: Jobs and Supermarkets
+Riley: To the economy. The November jobs figures came out yesterday, and they're a bit of a mixed bag.
+Sam: Mixed how?
+Riley: The headline is good. Unemployment fell, from four point nine per cent to four point eight. And four point nine was the highest since twenty twenty-one.
+Sam: Okay, that's good news.
+Riley: The ABS says about eighteen thousand jobs were added. But underneath that, full-time jobs fell by about forty-two thousand.
+Sam: Hang on. Fell by forty-two thousand, and we still added eighteen thousand?
+Riley: Because part-time jobs rose by about sixty thousand. So all of the growth was part-time.
+Sam: So some people went from full-time to part-time, or full-time jobs disappeared and part-time ones appeared.
+Riley: That's the shape of it. Hours worked also fell, by nearly five million hours across the month. And underemployment, people who want more hours than they're getting, ticked up to six point three per cent.
+Sam: So more people working, but working less.
+Riley: Right. It's not a sign everything's booming. AMP's chief economist, Shane Oliver, puts the chance of a mild recession at about fifty-five per cent. And Westpac expects unemployment to peak around five point four per cent in twenty twenty-seven.
+Sam: Fifty-five per cent. So, a coin toss, with a slight lean.
+Riley: A coin toss with a slight lean, yes.
+Sam: And why does this matter for the rest of us?
+Riley: Interest rates. The cash rate is four point eight five per cent, after five rate rises this year. A lot of people were hoping a weaker jobs market would bring a rate cut sooner.
+Sam: And a better unemployment number makes that less likely.
+Riley: That's how the AAP's reporting reads it. NAB's economists still expect the first cut in May next year.
+Sam: May. So, not a Christmas present.
+Riley: Not this Christmas. Speaking of Christmas, the supermarkets.
+Sam: Go on.
+Riley: Coles' chief operations officer, Matt Swindells, has urged shoppers to get their Christmas shopping done early. He says demand is high and supply is stretched.
+Sam: Because half the country can't order from Woolies online.
+Riley: That's a big part of it. And he's asked people to treat staff with respect, after reports of customers abusing workers over empty shelves.
+Sam: Yeah. Nobody stacking the shelves at six am chose for the ham to run out. Be nice to them.
+Riley: Agreed. And Woolworths is back in the New South Wales Supreme Court today, over the order it got to stop people accessing or sharing its stolen customer data.
+Sam: How are the investors taking it?
+Riley: Badly. The Nightly reports Woolworths shares lost about one point seven billion dollars in value after the CEO suggested online shopping might not fully return until twenty twenty-seven. And JP Morgan estimates Woolworths could lose about eight hundred and fifty million dollars in sales before Christmas.
+Sam: And a fair bit of that walks across the car park to Coles.
+Riley: The same analyst thinks Coles picks up about four hundred and twenty million of it.
+Sam: Which explains the "please shop early" message. They're full.
+Riley: And the advice stays the same. If you're a Woolworths customer, watch out for scam texts and emails using your real details. Don't click links about refunds or rewards points. Go to the app or the website yourself.
+Sam: Okay. Quickly, footy.
+Riley: Quickly. In Hobart, the Tasmanian government is due to sign the construction contract for the Macquarie Point stadium today, with the builder BESIX Watpac.
+Sam: The stadium the AFL says Tasmania needs for its team.
+Riley: That's the one. The ABC puts the cost at around one point four billion dollars, up from about one point one when parliament approved it. It's still contentious in Tasmania, with critics calling for a pause and protests at the site. But today's the day the ink goes on the page.
+Sam: So the Devils get a home.
+Riley: That's the plan.
+Riley: And now your walk. Melbourne today, a top of just twenty degrees, partly cloudy, with a southerly wind up to about thirty-five kilometres an hour.
+Sam: Twenty! Lovely. A jacket day, in December.
+Riley: Enjoy it. Because the Bureau's forecasting twenty-three tomorrow, twenty-seven on Sunday, thirty-six on Monday, and forty on Tuesday.
+Sam: Forty?
+Riley: Forty on Tuesday, with a chance of a thunderstorm late. Then back to twenty-six on Wednesday.
+Sam: That's Melbourne. Jacket on Friday, puffer by Wednesday, and somewhere in the middle you melt to the footpath.
+Riley: And the UV is extreme again today, thirteen. Even at twenty degrees, you'll burn.
+Sam: The cold sun. The most Melbourne betrayal of all.
+Riley: So if you're at the lights right now with a southerly in your face, thinking you don't need sunscreen today.
+Sam: You do. Sorry. We don't make the rules.
+Riley: Okay. Quick song, then it's tech. Here's Frozen City by AU Daily Originals.
+Music: break
+Chapter: OpenAI's Puck Runs Late
+Sam: That was Frozen City by AU Daily Originals. And we're back. Riley, I want to talk about the puck.
+Riley: The OpenAI device.
+Sam: The OpenAI device. Explain it to me like you're a tram.
+Riley: [deadpan] Next stop, twenty twenty-seven. This device is running late due to manufacturing complexity. Please hold the handrail. Change here for your current phone.
+Sam: Perfect. Now the real version.
+Riley: OpenAI has been working on its first piece of hardware, with Jony Ive, the designer behind the iPhone. OpenAI bought his design company, io, last year.
+Sam: And what is it?
+Riley: OpenAI hasn't shown it. But Bloomberg has reported it's a speaker for your home, shaped like a hockey puck, with no screen. It's built around an AI assistant called Dots.
+Sam: A puck you talk to.
+Riley: A puck you talk to. And now it's late. Last week, OpenAI said it won't reveal it this year, as planned. And yesterday, The Information reported the launch is now aimed at March or April next year.
+Sam: Why the delay?
+Riley: The Information points to manufacturing and supply chain problems. There's also a trademark dispute with an audio startup called Iyo. And the price is expected to be more than three hundred US dollars.
+Sam: Three hundred dollars for a puck. A real hockey puck costs—
+Riley: Hang on— a real hockey puck can't book you a table.
+Sam: Neither can I, frankly. I tried to book one for Christmas Eve and the website made me do a puzzle with traffic lights.
+Riley: Fortune reports the design has been finished since at least July, and OpenAI wants a whole family of devices over time. The Information says it's planning to make them in the low millions.
+Sam: Millions of pucks.
+Riley: Millions of pucks. And Altman's message to reporters, asking them not to chase leaks, was, "Please let us just surprise you."
+Sam: Okay, here's my take. I want one. I'd put it in the kitchen and talk to it while I cook.
+Riley: You don't cook. You heat.
+Sam: I'd talk to it while I heat. "Hey puck, how long do I microwave a pie?"
+Riley: Your phone can already answer that.
+Sam: But my phone has a screen. And the screen has my Health Age on it. The puck doesn't judge me.
+Riley: Here's my problem. A box in your kitchen, always listening, made by a company that's never made hardware, for three hundred dollars plus a subscription, probably.
+Sam: You don't know there's a subscription.
+Riley: There's always a subscription.
+Sam: We've got a caller on this. Dev from Frankston, you're on AU Daily.
+Caller: Morning, boys. Sam, I've got smart speakers in every room. Four of them.
+Sam: [excited] Dev! A man of the future.
+Caller: And all four answer at once. I said "set a timer" last week and now I've got four timers and a dog that won't come inside.
+Riley: [laughing] So you're on my side.
+Caller: No, I want the puck as well. I just want to see which one wins the fight.
+Sam: Dev's building an arena.
+Caller: Thunderdome in the kitchen, mate. See ya.
+Riley: Thanks, Dev. Four speakers and one very confused dog.
+Riley: One more tech story, and it's a serious one for anyone with a mobile. The telco regulator, the ACMA, has fined Optus about six hundred and thirty-four thousand dollars.
+Sam: Again? What for this time?
+Riley: Mobile number fraud. That's when a scammer pretends to be you and gets your phone number moved to a SIM they control. Then they get your bank's security codes.
+Sam: Oof.
+Riley: Telcos have to spot customers who are at risk of that, and give them extra protection. Things like pausing a risky change, or putting a flag on the account. The ACMA found Optus didn't do that on fifty-four occasions, between December twenty twenty-four and October last year. In some cases, customers had told Optus directly they were at risk.
+Sam: And people lost money?
+Riley: The affected customers reported combined losses of about a hundred and sixteen thousand dollars. iTnews notes it's Optus's second penalty under these rules in just over a year. And since May last year, telcos have paid more than five point nine million dollars in penalties under them.
+Sam: So it's not just Optus.
+Riley: Not just Optus. But Optus has also signed an undertaking to have its processes independently reviewed and to train frontline staff better.
+Sam: So what can we do?
+Riley: If you think you're a target, maybe your details were in one of this month's breaches, ask your telco to add extra protection to your account. And if your phone suddenly loses signal for no reason, call your telco from another phone straight away.
+Sam: Good advice. Okay, I've got a song to introduce.
+Riley: You do. Then it's games.
+Sam: Grab a coffee. This one's First Spring Morning by AU Daily Originals.
+Music: break
+Chapter: Steam Winter Sale
+Riley: And we're back, and it's games. The Steam Winter Sale started at five o'clock this morning, Melbourne time.
+Sam: I know. I was there.
+Riley: We know. It runs until the fourth of January, US time, which is five am on the fifth of January here.
+Sam: So, two and a half weeks of temptation.
+Riley: The deals site GG Deals was tracking more than thirteen hundred discounts within hours, with some big games up to ninety per cent off.
+Sam: Ninety per cent. At that point they're paying me to take it.
+Riley: And the Epic Games Store is giving away a mystery game every day over the holidays as well.
+Sam: Any good ones on Steam?
+Riley: In the US store, GG Deals listed Star Wars Jedi: Survivor at eighty-five per cent off, and Detroit: Become Human at ninety per cent off. Prices here will be a bit different, but the discounts are similar.
+Sam: Detroit! The one about androids that want to be human.
+Riley: That's the one.
+Sam: I'd play an android that wants to be human. Mostly to see if it also burns its toast.
+Sam: So between Steam and Epic, my backlog is now longer than my life expectancy.
+Riley: Your Health Age says that's not saying much.
+Sam: [laughing] Low blow.
+Sam: You know what my backlog needs, Riley? As Chief Brody said in Jaws, "You're gonna need a bigger boat."
+Riley: You don't need a bigger boat. You need to finish one game.
+Sam: I finished a game this year.
+Riley: Which one?
+Sam: I finished the tutorial of four games. That's basically one game, mathematically.
+Riley: That's not how maths works.
+Riley: Now, the bet. For anyone who missed it, on Wednesday I bet Sam he'd buy at least one game in this sale that he already owns on disc.
+Sam: And if he did, he reads out his Steam purchase history on air.
+Riley: And this morning, he bought a game he owns on a cartridge.
+Sam: Which is not a disc.
+Riley: Which game?
+Sam: I'll reveal that on Monday. At the hearing.
+Riley: You're treating this like a court case.
+Sam: You started a file, Riley. You made it a court case.
+Riley: I'll be presenting my arguments on Monday. With diagrams.
+Sam: He's going to make a slideshow.
+Riley: I'm going to make a slideshow.
+Sam: Honestly, I deserve an award for my restraint this morning.
+Chapter: Steam Awards Hall of Fame
+Riley: Ahh. Was that a link? That was a link.
+Sam: That was a link.
+Riley: Because the Steam Awards finalists were revealed at the same time as the sale. Voting is open until early January.
+Sam: And it's the tenth Steam Awards, so Valve's done something special.
+Riley: It has. Three new categories, and a Hall of Fame vote for the best game of the last ten years.
+Sam: Start with the normal Game of the Year.
+Riley: The finalists are 007 First Light, Crimson Desert Enhanced, Forza Horizon 6, Phantom Blade Zero, and Resident Evil Requiem.
+Sam: And no GTA Six.
+Riley: No GTA Six. Because GTA Six isn't on PC yet, so it isn't on Steam. It can't win a Steam award.
+Sam: The biggest game of the year, and it can't come to the party because it's not on the guest list.
+Riley: Now, the new categories. There's "Just Five More Minutes", for games you can't put down.
+Sam: That's every game at one am.
+Riley: There's "Defies Description." And my favourite, "This Is My Job Now."
+Sam: [excited] Oh, I love this.
+Riley: It's for simulation games where you do a job. The finalists include TCG Card Shop Simulator, where you run a trading card shop. Quarantine Zone: The Last Check. And one called Shift At Midnight.
+Sam: Here's what gets me. People finish a real shift, go home, and then play a game where they do another shift.
+Riley: For fun.
+Sam: For fun! Imagine coming home from stacking shelves, and relaxing by stacking virtual cards.
+Riley: My comment under that category would be: "Finally, unpaid overtime I enjoy."
+Sam: [laughing] That's the whole genre.
+Riley: There's also "Sit Back and Relax." The finalists include a game called One More Lawn, and one called Potato Please.
+Sam: [excited] Potato Please! That's my order at every pub in Victoria.
+Riley: And "Labor of Love", for games that keep getting updated years later. No Man's Sky, Helldivers 2, Project Zomboid, Dota 2 and Dead by Daylight.
+Sam: No Man's Sky deserves that one forever. It launched rough, and they just kept fixing it for years.
+Riley: Also nominated in "Best Game You Suck At", Nioh 3. Remember that one, we'll come back to it.
+Sam: Okay. The Hall of Fame. Tell me the five.
+Riley: Baldur's Gate 3. Elden Ring. GTA Five. Red Dead Redemption 2. And The Witcher 3.
+Sam: Hang on, GTA Five and The Witcher 3 are more than ten years old.
+Riley: GG Deals noticed that too. Valve's reasoning seems to be that both won Steam Awards in the first couple of years, so they count.
+Sam: Grandfathered in. Like the bloke at my local who's had the same stool since nineteen ninety-four.
+Sam: Elden Ring. Done. Next story.
+Riley: No. The Witcher 3.
+Sam: Riley.
+Riley: It came out in twenty fifteen, and it's still the standard for side quests. People still talk about the Bloody Baron like it's a novel.
+Sam: Elden Ring changed how games are made. Every studio on Earth spent the next three years—
+Riley: Wait— copying it doesn't make it the best. The Witcher 3 has the writing.
+Sam: Elden Ring has a giant crab that lives on a beach and ruins your afternoon.
+Riley: That's not the argument you think it is.
+Sam: [excited] It's the best argument! Nobody tells you the crab's coming. You find out. That's the magic.
+Riley: The Witcher 3 tells you a story about a man looking for his daughter, and every village has its own little tragedy.
+Sam: And Elden Ring tells you nothing, and you work it out with strangers on the internet. That's the decade, Riley. That's what the last ten years were.
+Riley: Elden Ring came out in twenty twenty-two. It's been around for less than half the decade.
+Sam: [fast] And it won in less than half the decade! That's efficient.
+Riley: And honestly, Baldur's Gate 3 has a better case than Elden Ring.
+Sam: You can't switch sides halfway through an argument.
+Riley: I'm not switching. I'm saying Elden Ring is third.
+Sam: [fast] Third! Behind a game where you can romance a vampire?
+Riley: Behind two games with writing. Okay. I'm voting Witcher.
+Sam: Then I'm voting Elden Ring. Twice.
+Riley: It's one account, one vote.
+Sam: I've got the family account.
+Riley: Your family account is you and a Steam Deck in the bathroom.
+Sam: [laughing] The Deck has rights.
+Riley: We've got a caller who's been waiting. Nathan from Bendigo, you're on AU Daily.
+Caller: Morning. Can I just say, you're both wrong.
+Sam: Here we go.
+Caller: Red Dead Redemption 2.
+Riley: Go on.
+Caller: I've put about forty hours into that game, and I've done maybe three missions. The rest is fishing.
+Sam: Nathan, three missions in forty hours is a cry for help.
+Caller: It's peace, Sam. You fight a crab. I sit by a lake. Who's living better?
+Riley: [laughing] He's got you there.
+Sam: He hasn't got me. He's got a fish.
+Caller: A big fish. Vote Red Dead. Cheers, boys.
+Riley: Thanks, Nathan. So Bendigo has gone fishing.
+Sam: Agree to disagree?
+Riley: No. You're wrong, and I'll tell you why again in January, when the results are out.
+Sam: Write it on the calendar. Right under the bet. And the other bet.
+Riley: The calendar's getting full.
+Chapter: PS6 Can Wait, Nioh to Xbox
+Riley: Next, Sony. And a guess-the-number. How many PS5s has Sony sold?
+Sam: Eighty million.
+Riley: A hundred million.
+Sam: A hundred million! That's nearly four Australias.
+Riley: That's from Sony's boss, Hiroki Totoki, in a conversation posted to Sony's investor relations site. He said, "We've sold 100 million units to date."
+Sam: And the PS6?
+Riley: He also said engagement on the platform is very high. And he didn't give a PS6 date. He said PlayStation doesn't need to push a move to the next generation, and it'll consider what players want.
+Sam: So, no rush.
+Riley: That's how ComicBook read it. There'd been reports of a twenty twenty-seven launch, and this makes some people think it could be later.
+Sam: Riley, I want a PS6.
+Riley: Why? You're still playing games from twenty fifteen. We just spent five minutes on it.
+Sam: Because it's new! New box, new smell, new everything.
+Riley: The PS5 has a hundred million owners. That's a lot of people Sony doesn't need to annoy with a new box right now. And making tech has got a lot more expensive.
+Sam: But a new console is the only time I get excited about a cable.
+Riley: Here's the other thing. The big games next year are already coming to the PS5. Why would Sony cut that short?
+Sam: Because I want my games to look like real life.
+Riley: Your real life is a desk lunch and a tram stop. Why would you want that in higher resolution?
+Sam: [sighs] You're being sensible again. It's your worst quality.
+Riley: And while we're on Sony, one of its big exclusives is moving house. Nioh 3, from Team Ninja, is coming to Xbox on the twenty-eighth of January.
+Sam: Nioh 3. That's the one in the "Best Game You Suck At" category.
+Riley: Told you we'd come back to it. It came out on PS5 and PC in February, with a Metacritic score of eighty-six on PS5. And neither of the first two Nioh games ever came to Xbox.
+Sam: So Xbox players finally get to be bad at Nioh.
+Riley: Everyone deserves the chance. There's also a Complete Edition, with both expansions. The second one, Bloody Insurrection, came out this week.
+Sam: I played the first Nioh for an hour. The first enemy took my lunch money.
+Riley: He took your controller and threw it at the couch.
+Sam: That was me. I threw it.
+Chapter: Doom Lands in Fortnite
+Riley: Now. Doctor Doom.
+Sam: [excited] My man.
+Riley: Fortnite has a new Avengers: Doomsday event. It's in Reload mode, on a Doom-themed map, with places named after Doom. Doomstadt. Castle Doom. Doom's Foundry.
+Sam: He's very consistent with his naming.
+Riley: Players pick a side, Avengers or Doom. And the first player to reach one of Doom's special locations becomes "Ultra Doom" and gets a big power boost, and everyone else gets Marvel weapons to take them down.
+Sam: That's the most Doom thing possible. You get there first and become the boss.
+Riley: It's basically the self-checkout at the supermarket. The first one there gets all the power.
+Sam: And everyone else is behind you with a basket, hating you.
+Riley: There are new weapons too. Thor's axe, Stormbreaker. Cyclops' visor. Gambit's cards.
+Sam: And a new Doom skin?
+Riley: The third Doctor Doom skin in Fortnite, and a new Cyclops skin.
+Sam: Three Doom skins. Doom has more outfits in Fortnite than I own work shirts.
+Riley: You own two work shirts.
+Sam: And they're both the same shirt. As Doom himself said, "I am inevitable."
+Riley: That's Thanos.
+Sam: No, it's Doom. It's in the trailer.
+Riley: It's Thanos. He says it in Endgame, just before Tony Stark snaps his fingers.
+Sam: Doom would say it.
+Riley: Doom might. But Thanos said it. Twenty nineteen. Purple man. Big chin.
+Sam: [sighs] Fine. Thanos. But Doom's thinking it.
+Riley: And the film has its first screenings in America later today, our time, which brings us to the bet.
+Sam: Ooh, the bet.
+Riley: Here, it's been out since yesterday. And as we said yesterday, it broke the all-time Australian pre-sales record.
+Sam: Which is a good sign.
+Riley: For Australia. The bet's about North America.
+Sam: Australia is a sign, Riley. We're the canary in the coal mine. A very big canary, with a Marvel shirt on.
+Riley: For anyone who missed yesterday, Sam bet that Avengers: Doomsday breaks the record for the biggest opening weekend ever in North America. That's Spider-Man: Brand New Day, with about three hundred and sixty million US dollars.
+Sam: And the loser writes a one-star review of something they love, and reads it out on air.
+Riley: And I'll admit the forecasts have moved. Boxoffice Pro is now forecasting four hundred to four hundred and twenty-five million. Variety's in the same range.
+Sam: [excited] Four hundred! That's forty million past the record!
+Riley: But Disney's own estimate is about three hundred and ten. And Box Office Theory has cut its range to between three hundred and fifty-five and three hundred and ninety.
+Sam: Which is still mostly above three sixty.
+Riley: Which includes three fifty-five. Which is—
+Sam: Riley, you're sweating.
+Riley: I'm not sweating. It's the UV.
+Sam: We're inside.
+Riley: Projections are not results. That's all I'm saying. Monday.
+Sam: Monday. I've already started thinking about which game you love the most.
+Riley: [quietly] Leave the dog game out of this.
+Riley: And there's a bigger record in play. Boxoffice Pro says the two films together could pass five hundred million US dollars. That would be the biggest weekend at the cinema in history.
+Sam: The biggest weekend ever! And you're going to sit in your IMAX seat, quietly hoping people stay home.
+Riley: I'm hoping they see Dune.
+Sam: And here's a bit of real reaction. GamesRadar reported that a lot of Marvel fans online don't think Doomsday can beat Infinity War's two billion worldwide. One common reaction was simply, "Not a chance."
+Riley: Different number. Worldwide. Not our bet.
+Sam: You'll take any good news, won't you.
+Riley: Every crumb. And whatever happens, it's a huge weekend for cinemas.
+Sam: That's true. Good for the cinemas. Good for the people who make the popcorn.
+Riley: Even if the popcorn costs more than the ticket. Speaking of things that are hard to watch...
+Sam: Wow. That was the worst link I've ever heard.
+Riley: And yet, here we are.
+Chapter: One-Star Corner: Code Violet
+Riley: It's One-Star Corner, the games edition. And this week, a look back at one of the worst-reviewed games of the year.
+Sam: Ooh. Which one?
+Riley: Code Violet. A horror action game from a studio called TeamKill Media. It came out on PS5 in January, as a spiritual successor to the old Capcom game Dino Crisis.
+Sam: Dino Crisis! Dinosaurs in a science base. Love it.
+Riley: Same idea. You're trapped in a facility, with dinosaurs. And on Metacritic, it's sitting at twenty-seven out of a hundred.
+Sam: Twenty-seven. I once got twenty-seven on a maths test, and Mum stuck it on the fridge as a warning.
+Riley: Comicbook said only one game in the past ten years has done worse on Metacritic, a game called Road Rage from twenty seventeen.
+Sam: And the players?
+Riley: Not much kinder. On Metacritic, the user score is around two and a half out of ten.
+Sam: So what did the critics say?
+Riley: The AV Club's review had this question as its subtitle. "Why make a game about dinosaurs if you don't even seem to like them?"
+Sam: [laughing] That's brutal. That's like a cooking show where the chef hates food.
+Riley: That reviewer played it for twenty-two hours, and said most of the story happens in the last ten minutes.
+Sam: Twenty-two hours of waiting for the plot. That's my experience of a Melbourne Metro replacement bus.
+Riley: The reviewer also found the main character comes out of sewage and dinosaur guts completely spotless. Like an ad for bath salts.
+Sam: Now that's a feature. I'd buy that.
+Riley: Push Square gave it four out of ten. They described the shotgun as making "a wildly unsatisfying thwip."
+Sam: [laughing] Thwip! A shotgun should go boom! Thwip is what Spider-Man does.
+Riley: And their final verdict was my favourite. They worked out the game takes about six hours to finish. And they said, in six hours, "you could just watch Jurassic Park three times."
+Sam: [laughing] Honestly, they've sold me on Jurassic Park.
+Riley: Now, both reviews had a funny little complaint. The game has a Dilophosaurus that spits poison.
+Sam: Which is correct. That's a real thing.
+Riley: Is it?
+Sam: Riley. The Dilophosaurus. Little guy, frill comes out, spits venom in your face. It's the most famous thing about it. That's science.
+Riley: That's Jurassic Park.
+Sam: Jurassic Park is based on science.
+Riley: Loosely. There's no fossil evidence that Dilophosaurus had a frill, or spat venom. The novel and the film invented that.
+Sam: No.
+Riley: And the real one wasn't little. It was about six or seven metres long. Much bigger than the one that got Dennis Nedry.
+Sam: So the film shrank it, gave it a frill, and taught it to spit.
+Riley: Exactly. And Code Violet copied the film, not the dinosaur.
+Sam: [sighs] I've believed in the spitting dinosaur for thirty years.
+Riley: Which is exactly what the reviewers were pointing out.
+Sam: As Ian Malcolm would say, life, uh, finds a way. Just not a way to spit.
+Riley: That's One-Star Corner. And Sam, your comment under this game?
+Sam: "Three stars. One for each time I'd rather watch Jurassic Park."
+Riley: Okay. One more song, then Hot Takes and predictions. Here's Underground Friends by AU Daily Originals.
+Music: break
+Chapter: Hot Takes
+Sam: And we're back. It's time for Hot Takes. Ten seconds each. Opinions only. No mercy.
+Riley: I'll start. The Steam Awards Hall of Fame shouldn't include GTA Five. It came out in twenty thirteen. That's not the last decade.
+Sam: Disagree. It's been on PC since twenty fifteen, and people are still playing it every day. That counts.
+Riley: It's as old as your phone.
+Sam: And my phone still works. Old things can be great.
+Sam: My turn. Sony's wrong. Put out a PS6 now. Strike while the PS5 is hot.
+Riley: Disagree. A hundred million people own a PS5. Let them enjoy it. Nobody wants to buy a new box in this economy.
+Sam: I do.
+Riley: You're one person.
+Riley: Next. Free games make backlogs worse. Epic's mystery game every day is a trap.
+Sam: Agree, actually. But it's the best trap. It's like a free sample at the supermarket. You don't need it, you take it anyway.
+Sam: Mine. Fortnite is now the biggest Marvel film ever made. You can be Doom, Thor and Cyclops in the same match. The films can't do that.
+Riley: The films can absolutely do that. That's literally what Doomsday is.
+Sam: [fast] Not for free, Riley!
+Riley: Last one. The Axis Unseen comes out on Xbox today. It's a horror game from a developer who worked on Skyrim and Fallout, where you hunt monsters with a heavy metal soundtrack.
+Sam: My take: every horror game should have a heavy metal soundtrack.
+Riley: Disagree. Horror needs silence. Metal tells you when the scary thing's coming.
+Sam: Metal tells the monster I'm not scared.
+Riley: You were scared of a crab.
+Sam: That crab was huge.
+Chapter: Predictions and Weekend Picks
+Riley: One more. Code Violet should have been nominated in "Defies Description."
+Sam: Agree. I've tried to describe it to you for five minutes and I still don't know why her shotgun goes thwip.
+Riley: Okay. Predictions. Calls for things that'll be settled within about a week. Before we start, the scoreboard.
+Sam: Sam, one and a half. Riley, one and a breach notice.
+Riley: The breach notice was a forfeit, not a point.
+Sam: It's on the board, Riley.
+Riley: [sighs] It's on the board. Sam, your call.
+Sam: Sam's call for next week. At Jump Festa this weekend, Jujutsu Kaisen season four gets a premiere date, or at least a release window.
+Riley: That's not crazy. Jujutsu Kaisen has a stage on Saturday. And as of this week, there's no date or window announced for season four.
+Sam: Right. And I'm saying it lands this weekend. Nobody wants to wait another year for Sukuna.
+Riley: For anyone watching Jump Festa, the main stages stream on the official Shonen Jump YouTube channel, with some regional limits. Jujutsu Kaisen and Naruto are on Saturday, One Piece on Sunday night, our time.
+Sam: My weekend is booked. Me, a couch, and a man in Japan holding up a poster.
+Riley: Okay. My call. Dune: Part Three opens bigger in North America than Dune: Part Two did. That's about eighty-two and a half million US dollars.
+Sam: Riley. Nearly every forecast has it above that. Warner Bros, Variety, the lot.
+Riley: So?
+Sam: That's not a prediction. That's reading.
+Riley: [deadpan] I'm aware of the history of that sentence.
+Sam: You said it to me on Monday. I've been waiting all week to give it back.
+Riley: Forecasts aren't results. Some films don't hit their number.
+Sam: Fine. Then I'll go bigger on the same film. Sam's call. Dune: Part Three opens above a hundred million.
+Riley: That's at the very top of the range.
+Sam: It's got the IMAX screens, Riley. Boxoffice Pro says it locked them in before Doomsday did. Your IMAX seat at the Museum is helping me win.
+Riley: [quietly] My seat is neutral.
+Riley: And my second call. Doomsday's opening weekend in North America comes in below four hundred million.
+Sam: Hedging! That's a hedge!
+Riley: It's not a hedge. It's a separate prediction.
+Sam: It's a hedge wearing a fake moustache. If you lose the bet, you still win the prediction.
+Riley: And if I win the bet, I win twice. That's called strategy.
+Sam: That's called being a weasel.
+Riley: It's on the board.
+Sam: [laughing] It's on the board.
+Riley: Okay, what to play this weekend. Sam?
+Sam: Free stuff first. The Epic Games Store mystery game today is My Time at Sandrock. It's a cosy life sim, where you build things and help a desert town. Free until three am Saturday, Melbourne time.
+Riley: And it's got about eighty-eight per cent positive reviews on Steam.
+Sam: It's dangerous to go alone. Take this. A free farming game.
+Riley: That's the old man from the first Zelda. And he gave Link a sword, not a farm.
+Sam: Close enough. Also free, Call of Duty has a free trial this weekend, running to Monday, US time. That includes the first two campaign missions and some multiplayer.
+Riley: Mine's on Switch Two, PS5 and PC. Yooka-Laylee and the Impossible Lair Definitive Edition came out this week. It's a side-scrolling platformer, and the twist is the overworld changes how the levels play.
+Sam: Very you. Neat and tidy.
+Riley: And Ravenswatch lands on Switch Two today. It's an action roguelike, where you play fairy tale heroes, like Little Red Riding Hood and the Pied Piper, fighting nightmares.
+Sam: Little Red Riding Hood with a sword. I'm in.
+Riley: And if you're on PC, the Steam sale. Find one game you've always meant to play, and finish it.
+Sam: Finish it? In this economy?
+Riley: Finish it, Sam.
+Sam: My pick is Fortnite. Go and be Ultra Doom. Get there first. Feel powerful for four minutes.
+Riley: And then get beaten by a twelve-year-old with Thor's axe.
+Sam: That's the Fortnite experience.
+Chapter: Wrap Up
+Riley: That's the show. Quick recap. The antisemitism royal commission hands down its final report today, with findings on the attack itself kept confidential for the court case. We'll cover what it says on Monday.
+Sam: Unemployment dipped to four point eight per cent, but full-time jobs fell by about forty-two thousand. Coles is asking us to shop early and be kind to staff, and Woolworths is back in court today.
+Riley: In tech, OpenAI's puck-shaped speaker is now expected next year, and Optus was fined over failures that left customers open to phone number fraud.
+Sam: The Steam sale is on, the Steam Awards want your vote, and the Hall of Fame argument isn't over.
+Riley: Sony's boss says there's no rush for a PS6. Nioh 3 is coming to Xbox. Doom's in Fortnite. And one of the worst-reviewed games of the year has a dinosaur that never existed.
+Sam: Which I now know.
+Riley: And on Monday, the Doomsday bet, the cartridge hearing, the predictions check, and a Retro Review.
+Sam: The cartridge is not a disc.
+Riley: Enjoy the twenty degrees. It won't last. Forty on Tuesday.
+Sam: See you Monday.

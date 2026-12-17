@@ -1,5 +1,84 @@
 [
   {
+    "date": "2026-12-18",
+    "title": "Antisemitism Report | Jobs Dip | Steam Sale Opens",
+    "summary": "Royal commission report, jobs, Steam sale",
+    "durationSeconds": 2545,
+    "audio": "https://audio.audaily.site/2026-12-18.mp3",
+    "script": "episodes/2026-12-18.txt",
+    "headlines": [
+      "Antisemitism royal commission delivers final report",
+      "Unemployment dips to 4.8% as full-time jobs fall",
+      "Coles urges early shopping as Woolworths returns to court",
+      "OpenAI's puck-shaped speaker delayed to 2027",
+      "Steam Winter Sale opens with Hall of Fame vote",
+      "Doctor Doom lands in Fortnite ahead of record bid"
+    ],
+    "bytes": 30548103,
+    "chapters": [
+      {
+        "start": 0.0,
+        "title": "Cold Open"
+      },
+      {
+        "start": 109.7,
+        "title": "Royal Commission Final Report"
+      },
+      {
+        "start": 241.1,
+        "title": "Jobs and Supermarkets"
+      },
+      {
+        "start": 504.6,
+        "title": "Music: AU Daily Originals - Frozen City"
+      },
+      {
+        "start": 651.5,
+        "title": "OpenAI's Puck Runs Late"
+      },
+      {
+        "start": 920.3,
+        "title": "Music: AU Daily Originals - First Spring Morning"
+      },
+      {
+        "start": 1067.6,
+        "title": "Steam Winter Sale"
+      },
+      {
+        "start": 1195.4,
+        "title": "Steam Awards Hall of Fame"
+      },
+      {
+        "start": 1482.0,
+        "title": "PS6 Can Wait, Nioh to Xbox"
+      },
+      {
+        "start": 1600.4,
+        "title": "Doom Lands in Fortnite"
+      },
+      {
+        "start": 1829.8,
+        "title": "One-Star Corner: Code Violet"
+      },
+      {
+        "start": 2013.2,
+        "title": "Music: AU Daily Originals - Underground Friends"
+      },
+      {
+        "start": 2163.3,
+        "title": "Hot Takes"
+      },
+      {
+        "start": 2252.5,
+        "title": "Predictions and Weekend Picks"
+      },
+      {
+        "start": 2484.7,
+        "title": "Wrap Up"
+      }
+    ]
+  },
+  {
     "date": "2026-12-17",
     "title": "Doomsday vs Dune | Woolworths Offline | Nickelback",
     "summary": "Dunesday, Woolworths delay, Netflix flops",
