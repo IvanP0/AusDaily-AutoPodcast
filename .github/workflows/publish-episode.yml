@@ -149,6 +149,25 @@ jobs:
           # tts.py comes from main, never from the inbox branch
           python3 site/scripts/tts.py "inbox/incoming/$DATE.txt" "work/$DATE.mp3"
 
+      - name: Save new songs to the music library
+        # Songs made with Lyria for this episode go to originals/ in the music
+        # bucket, where later episodes use them as ad-free backups.
+        if: env.HAVE_MP3 != 'yes' && hashFiles('work/originals/*.mp3') != ''
+        continue-on-error: true
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: auto
+          AWS_REQUEST_CHECKSUM_CALCULATION: when_required
+          R2_ENDPOINT: https://${{ secrets.R2_ACCOUNT_ID }}.r2.cloudflarestorage.com
+          MUSIC_BUCKET: audaily-music
+        run: |
+          aws configure set default.s3.addressing_style path
+          aws configure set default.s3.preferred_transfer_client classic
+          aws s3 cp work/originals "s3://$MUSIC_BUCKET/originals/" --recursive \
+            --exclude "*" --include "*.mp3" --endpoint-url "$R2_ENDPOINT" --only-show-errors
+          ls work/originals
+
       - name: Use the uploaded MP3
         if: env.HAVE_MP3 == 'yes'
         run: |
