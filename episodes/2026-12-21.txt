@@ -1,0 +1,425 @@
+Chapter: Cold Open
+Sam: Riley. Riley. I found him.
+Riley: Found who?
+Sam: Kevin.
+Riley: The trolley.
+Sam: The trolley. Saturday arvo, Woolies, I walk in, and there he is. Wonky wheel, pulling left. They've moved him to the frozen section.
+Riley: They've moved a trolley to the frozen section.
+Sam: He's parked next to the ice cream freezers. Like he's been posted there. For the heatwave.
+Riley: So Kevin got a promotion.
+Sam: Kevin got air conditioning. Which is more than I've got. My plan for tomorrow is to stand next to him from ten till four.
+Riley: [deadpan] You're going to spend the hottest day of the year leaning on a trolley in the frozen peas.
+Sam: With Kevin. We'll be fine. We've been through worse.
+Riley: Sam, is your fan on?
+Sam: No, I thought that was— oh. That's the theme music.
+Riley: We're on. Good morning, it's Monday the twenty-first of December, this is AU Daily, I'm Riley.
+Sam: And I'm Sam, and Kevin is safe.
+Riley: It's Monday, so it's the weekend catch-up, the prediction check, and the Retro Review.
+Sam: And it's a big Monday. Two bets to settle, a hearing, and a scoreboard.
+Riley: Here's the rundown. The antisemitism royal commission has handed down its final report, with seventy-four recommendations. The wave of cyber attacks has now reached Home Affairs, Kmart and Aldi. QantasLink pilots are taking action right through Christmas. And Melbourne is heading for forty-one tomorrow.
+Sam: In tech, ChatGPT can now see through your phone camera while it talks to you. In games, the makers of Vampire Survivors dropped a party game out of nowhere, where you throw rocks at your friends.
+Riley: Then the prediction check, including Doomsday versus Dune at the box office, and the cartridge hearing.
+Sam: And for the Retro Review, as Melbourne melts, we're going somewhere cold. SSX Tricky, from two thousand and one.
+Riley: Snowboarding in a heatwave. Let's walk.
+Chapter: Royal Commission Report
+Riley: We start with the royal commission. On Friday, the Royal Commission on Antisemitism and Social Cohesion delivered its final report.
+Sam: This is the one set up after the Bondi attack, a year ago last Monday.
+Riley: That's right. It was led by former High Court justice Virginia Bell. The final report has seventy-four recommendations, and the inquiry cost more than a hundred and thirty million dollars.
+Sam: Remind us how long it's been running.
+Riley: Earlier this year, it held sixty-two days of hearings and heard from more than three hundred and forty witnesses. It received more than twenty thousand submissions. And an interim report back in April made fourteen recommendations.
+Sam: So this is the full picture.
+Riley: This is the final word from the commission. Some material is still being kept confidential, to protect the criminal case against the surviving alleged gunman.
+Sam: What did it find about the attack itself?
+Riley: A few key things, as the ABC reported them. It found police were inadequately resourced for the Chanukah by the Sea event, and that the planning didn't require police to stay for the whole event. Bell called that inappropriate.
+Sam: Mm.
+Riley: It found New South Wales Police did not act with "maximum effectiveness" when it issued a firearms licence to the shooter who died in the attack.
+Sam: And could more counterterrorism resources have stopped it?
+Riley: The commission said there was no reasonable basis to conclude that more resources for ASIO, the AFP or New South Wales Police would have prevented it.
+Sam: What did it recommend?
+Riley: That every police force in the country set up an armed rapid response capacity, like the Armed Response Command in New South Wales. That police be trained to identify and record hate crimes. And that the Commonwealth fund security at Jewish sites, schools, cultural centres and public events.
+Sam: And on universities?
+Riley: It found universities were slow to respond to antisemitism. It recommends they ban protest encampments, and work with police to exclude outsiders who cause trouble at protests.
+Sam: There was something on protests more broadly too.
+Riley: Yes. It recommends police commissioners be able to ask a court to ban a protest that threatens public safety. But it also said simply restricting protests wouldn't be an effective way to counter extremism.
+Sam: How has the government responded?
+Riley: The Prime Minister says the federal government supports all of the recommendations in principle, and will start on the Commonwealth ones straight away. He also announced three hundred and ten million dollars more for ASIO's counterterrorism work.
+Sam: And New South Wales?
+Riley: Premier Chris Minns accepted there were "major failings" in the firearms licensing process. The state Police Commissioner agreed, and says the firearms registry is being reviewed.
+Sam: And the Jewish community?
+Riley: Jewish leaders called the recommendations very promising. But they also said Australian Jews don't yet feel safe, and that what matters now is whether the recommendations are actually carried out.
+Sam: So the report's done, and the work starts.
+Riley: That's the message. We'll follow how it's implemented in the new year.
+Chapter: Cyber Wave Reaches Home Affairs
+Riley: Next, the cyber attacks. Over the weekend, the list got longer again.
+Sam: How long is the list now?
+Riley: More than sixty Australian organisations have been hit in recent weeks. And on Saturday, the Department of Home Affairs took some of its online forms and portals offline.
+Sam: Home Affairs. The department in charge of cyber security policy.
+Riley: The same one. It says it's a cyber incident affecting a limited number of "non-core" online services. It later said it involves a public-facing system that supports one particular business function, and that it was picked up by the department's own monitoring.
+Sam: So they caught it themselves, at least.
+Riley: That's what they're saying. They haven't said which services, and they haven't said who's behind it.
+Sam: And the shops?
+Riley: Kmart confirmed some customers were affected. But not through Kmart's own systems. Through a company called Yotpo, which runs product reviews and loyalty programs for online stores.
+Sam: So someone broke into the review company.
+Riley: Right. SBS says Yotpo is used by more than thirty-five thousand brands. The exposed Kmart data includes names, email addresses, order numbers, and what people bought.
+Sam: What people bought. So a scammer knows I ordered a desk fan on Thursday.
+Riley: Exactly. And that's what makes it useful to them. Kmart says phone numbers, addresses, passwords and payment details weren't accessed.
+Sam: Who else uses Yotpo?
+Riley: David Jones, Bonds and Kathmandu were named among the other Australian retailers caught up in the same breach.
+Sam: And Aldi?
+Riley: Aldi says a security incident affected some internal applications and supplier systems. It says customer data wasn't affected, and its supply chains haven't been disrupted.
+Sam: Which is good news, given the other supermarket.
+Riley: Given Woolworths, yes. Woolies is still running without online shopping, and says that won't be back until early next year.
+Sam: Anyone else?
+Riley: AMP Bank, on Friday, also through a third-party technology provider. For some home loan customers, names, contact details, ID document details and mortgage application information were compromised.
+Sam: Oof. That's a lot more serious than what you bought at Kmart.
+Riley: It is. ID documents are the kind of thing that can be used to open accounts in your name.
+Sam: And it's not just companies.
+Riley: No. The federal Attorney-General's department has confirmed unauthorised access to personal information in its family dispute resolution register. Several New South Wales agencies have been hit, including NSW Police and TAFE. And last week, the Tasmanian government isolated part of its IT network after an attack.
+Sam: Do we know who's doing all this?
+Riley: No. It hasn't been publicly attributed. One cyber security expert told the ABC it could be a state-backed group, a criminal gang, or even an automated AI agent. But he said there isn't enough public information to know.
+Sam: What's the government saying?
+Riley: Home Affairs Minister Tony Burke told The Saturday Paper to expect what he called "a very significant increased uplift in cyber-attacks" over the summer. And the Australian Signals Directorate has warned the Christmas break is a risky time, because businesses have fewer staff watching their systems.
+Sam: Hackers don't take Christmas off.
+Riley: Apparently not. The Prime Minister is holding a virtual national cabinet meeting later this week, with cyber security and AI on the agenda.
+Sam: Okay. What do we actually do?
+Riley: If you've shopped at Kmart, David Jones, Bonds or Kathmandu online, expect scam emails that mention a real order. They might say there's a problem with a delivery, or offer a refund.
+Sam: Because they know what you bought, it looks legit.
+Riley: That's the trick. Don't click the link. Go to the store's website or app yourself. And if you're an AMP home loan customer, watch out for anyone contacting you about your ID or your loan, and check it with AMP directly.
+Sam: And turn on two-factor on anything that offers it.
+Riley: Good advice any week. Especially this one.
+Chapter: QantasLink Pilots and the Heat
+Riley: Now, if you're flying for Christmas, there's some disruption on QantasLink.
+Sam: The pilots?
+Riley: The pilots. About two hundred and fifty of them, who fly QantasLink's Airbus A220s. They're employed by a Qantas subsidiary called National Jet Systems.
+Sam: How many planes is that?
+Riley: Eighteen. Qantas says that's about twelve per cent of its domestic flying. The industrial action started on Saturday and runs until Sunday, the twenty-seventh of December.
+Sam: So, right through Christmas.
+Riley: Right through it. There are three unions involved, each with different bans. One of them, the AFAP, has a ban on flying rostered trips between Melbourne, Sydney and Brisbane.
+Sam: Which is the main route for half of Melbourne going to see the in-laws.
+Riley: SBS reported at least ten flights cancelled by midday on Sunday, and more than a thousand passengers moved to other flights.
+Sam: What are the pilots asking for?
+Riley: One union, AIPA, wants a fifteen per cent pay rise in the first year, then three per cent a year for the next four. Qantas says its offer includes significant pay rises and better rosters, but it hasn't said what the numbers are.
+Sam: And they've been talking for a while?
+Riley: Twenty-six bargaining meetings, and two sessions at the Fair Work Commission, over the past year.
+Sam: Twenty-six meetings. I can't get through one meeting about the office fridge.
+Riley: The other two unions have their own bans. AIPA's pilots won't depart their home base with a plane that has a defect. And the TWU's pilots won't take standby shifts away from home.
+Sam: Which routes do the A220s fly?
+Riley: A lot of them. Melbourne to Brisbane and Sydney, Canberra, Hobart, Adelaide, the Gold Coast, Cairns, Launceston, and even Wellington, in New Zealand.
+Riley: Qantas says the rest of its network, domestic, international and regional, isn't expected to be affected. And it'll contact customers directly if their flight changes.
+Sam: So if you're flying QantasLink this week, check your app. And maybe check it again.
+Riley: And now, the heat. Which is the big one for your walk.
+Sam: Go on. Hit me.
+Riley: Melbourne today, thirty-seven. Mostly sunny, UV extreme at twelve, so sunscreen from about nine o'clock.
+Sam: Thirty-seven. On Friday it was twenty. I wore a jacket on Friday.
+Riley: And tomorrow, forty-one.
+Sam: Forty-one.
+Riley: With an overnight minimum of twenty-seven. So tonight won't cool down much. And a hot northerly wind, twenty-five to thirty-five kilometres an hour.
+Sam: On Friday you said forty for Tuesday. It's gone up a degree over the weekend.
+Riley: The Bureau's had a look and decided forty wasn't enough. If it gets there, it'll be Melbourne's hottest day since late January.
+Sam: Twenty degrees on Friday, forty-one on Tuesday. Melbourne doesn't do four seasons in one day anymore. It does them in one working week.
+Riley: [laughing] With a free cool change on Wednesday.
+Sam: When's the change?
+Riley: The cool change is expected to come through early on Wednesday morning. There's a risk of thunderstorms with damaging gusts as it arrives. And the early outlook for Christmas Day in Melbourne is low to mid twenties, but forecasters say that could still change.
+Sam: So a nice Christmas, if it holds.
+Riley: If it holds. Now, the serious bit. Victoria's under a severe heatwave warning, and the fire danger is the big concern. On Tuesday, the ABC says extreme fire danger is likely in the Mallee and the Wimmera, and it's high across a lot of western Victoria.
+Sam: So if you're heading out of town this week?
+Riley: Check the VicEmergency app before you go, and know what the fire danger rating is where you're going. And in the heat itself: drink water, keep out of the sun in the middle of the day, check on older neighbours and relatives, and never leave kids or pets in a car.
+Sam: Not even for a minute.
+Riley: Not even for a minute.
+Chapter: Weekend Quick Hits
+Riley: A couple of quick hits from the weekend. In surfing, Molly Picklum has won the Pipe Masters in Hawaii, beating the Hawaiian legend Carissa Moore in the final.
+Sam: And she was already world champion.
+Riley: She was. This is her second world title in a row. SBS says she joins Layne Beachley, Stephanie Gilmore and Tyler Wright as Australian women to win back-to-back titles.
+Sam: Back-to-back. I can't get back-to-back green lights on Hoddle Street.
+Riley: She's twenty-four. And she said she hopes her story inspires others.
+Sam: Mine's inspiring nobody, and I'm thirty-eight.
+Riley: And on the roads, it was a terrible weekend, with several deaths on Australian roads in the lead-up to Christmas. If you're driving to the Peninsula or down the coast this week, take breaks, and don't drive tired.
+Sam: Leave early, and take it slow. The beach will still be there.
+Riley: Right. Okay. Quick song, then it's tech. Here's Morning Over Blockland by AU Daily Originals.
+Music: break
+Chapter: ChatGPT Can See You
+Sam: That was Morning Over Blockland by AU Daily Originals. And we're back. Riley, I want to talk about my phone watching me.
+Riley: The ChatGPT update.
+Sam: The ChatGPT update. Explain it, but simply. Like I'm Sam.
+Riley: Late last week, OpenAI updated the voice mode in ChatGPT with a new model called GPT-Live one point two. And now, while you're talking to it, it can see what your phone camera sees. Or what's on your screen.
+Sam: At the same time.
+Riley: At the same time. You start a voice chat, then tap the video icon for the camera, or the plus button to share your screen. It used to need the older Advanced Voice mode, which OpenAI retired earlier this month. OpenAI calls it "full-duplex video". The idea is it can listen, watch and talk all at once, like a video call, rather than you sending it a photo and waiting.
+Sam: Who gets it?
+Riley: People on the paid plans, Plus, Pro, Business and Enterprise, on iPhone and Android. Free users get a lighter version of the new voice model.
+Sam: Any other changes?
+Riley: Fifteen new voices. That's forty-one in total, across eleven languages.
+Sam: Forty-one voices. That's more voices than I have friends. That's more voices than Kevin has wheels.
+Riley: Kevin has four wheels.
+Sam: Three working ones.
+Riley: It's also meant to be better at working out who's talking in a noisy room, and whether you're actually talking to it or to someone else.
+Sam: Okay, here's what I want. I want to point it at my kitchen while I cook, and have it tell me what I'm doing wrong.
+Riley: You don't need a camera for that. I can tell you now. Everything.
+Sam: I want a second opinion.
+Riley: Here's the useful bit, honestly. OpenAI worked with Be My Eyes, the app that helps blind and low-vision people. They tested it with users. One person used the camera to help pick out eyeshadow.
+Sam: That's genuinely great. That's the kind of thing that changes someone's morning.
+Riley: It is. But OpenAI's own fine print is worth hearing. It says ChatGPT can miss quick movements, misread small print, and think you've finished a step you actually skipped.
+Sam: So it's a bit like me assembling flat-pack furniture.
+Riley: It's exactly like you assembling flat-pack furniture.
+Sam: Right, here's my take. I'm going to use it on the walk. Point it at the street, and it tells me which café has the shortest line.
+Riley: My take is the opposite. I'm not pointing my camera at my whole life for a company to look at. If I need help with small print, I'll use my glasses.
+Sam: You don't wear glasses.
+Riley: Exactly. I've never read the small print. That's how I stay calm.
+Sam: [laughing] That's the healthiest thing you've ever said.
+Riley: And on privacy, the usual advice applies. Anything you show it, assume it's being processed by OpenAI. So don't point it at your bank statement, or a letter with your tax file number on it.
+Sam: Or your medicine cabinet. Or the pile of laundry on the chair.
+Riley: The laundry's a security risk on its own.
+Sam: Okay. Grab a coffee. Back with games after this. This one's Heroes Field by AU Daily Originals.
+Music: break
+Chapter: Vampire Party Surprise
+Riley: And we're back. Games. On Friday, the studio behind Vampire Survivors, poncle, surprise-launched a brand new game on Steam.
+Sam: With no warning at all?
+Riley: None. A shadow drop. It's called Vampire Party. And for the weekend, it was free to keep.
+Sam: Free! Did you grab it?
+Riley: I grabbed it. It's now a couple of US dollars.
+Sam: What is it?
+Riley: It's a four-player party game, in the style of the old Nintendo sixty-four and PlayStation party games. Blocky, low-poly characters in an arena. You throw rocks, rockets and missiles at each other. And you can pick up the other players and throw them.
+Sam: [excited] Pick up your friends and throw them! That's every Christmas in my family.
+Sam: Here's my headline. "Vampire Studio Arms Nation With Rocks Days Before Christmas."
+Riley: [deadpan] "Indie studio releases small party game."
+Sam: Nobody's clicking that, Riley.
+Riley: The Steam page description is one line, and it's my favourite thing I read all weekend. Quote, "accidents happen while up to 4 players throw rocks at each other."
+Sam: Accidents happen. That's not a game description. That's a council sign.
+Riley: Poncle says it's a celebration of Vampire Survivors' fifth anniversary. And it estimates two to three hours to see all the content.
+Sam: Two to three hours for two dollars. That's cheaper per hour than parking in the city.
+Riley: Which is not a high bar.
+Sam: Any catches?
+Riley: It's Windows only for now. And there's no matchmaking. You play locally, two people can even share a keyboard, or you host a game and send your friends a code. Poncle suggests its Discord if you need people to play with.
+Sam: Two people sharing one keyboard. That's how the friendship ends.
+Riley: That's the point. It's a party game.
+Sam: Also, the Steam sale's still on, right?
+Riley: Until five in the morning on the fifth of January, our time. Which brings us neatly to the hearing.
+Sam: That was a terrible link. And no. Predictions first. I've been waiting all weekend.
+Chapter: Prediction Check
+Riley: Fine. The prediction check. Let's start with the big one. For anyone who missed Thursday's show, Sam bet that Avengers: Doomsday would break the record for the biggest opening weekend ever in North America.
+Sam: The record held by Spider-Man: Brand New Day. About three hundred and sixty million US dollars, back in August.
+Riley: And the loser writes a one-star review of something they love, and reads it out on air.
+Sam: Riley. The number.
+Riley: [sighs] Before I say it, guess what Dune made.
+Sam: Don't change the subject.
+Riley: Guess.
+Sam: Ninety million.
+Riley: Seventy-eight.
+Sam: Seventy-eight! Below Dune Two?
+Riley: Below Dune Two. That made eighty-two and a half million. So Dune: Part Three came up about four and a half million short of the series record.
+Sam: Riley. Your prediction on Friday was that Dune Three opens bigger than Dune Two.
+Riley: I'm aware.
+Sam: And I said that wasn't a prediction, that was reading.
+Riley: [deadpan] It turns out reading was harder than it looked.
+Sam: [laughing] Okay. And my Dune call, above a hundred million?
+Riley: Also wrong. So we both missed on Dune.
+Sam: Fair. Now. Doomsday.
+Riley: Doomsday opened with an estimated three hundred and sixty-five million US dollars in North America.
+Sam: [excited] Three sixty-five! That's the record!
+Riley: That's an estimate.
+Sam: It's the record.
+Riley: It's an estimated record. Studios report the weekend on Sunday, and the final numbers come out on Monday in America. That's tomorrow, our time.
+Sam: Disney put out a press release, Riley. With the words "all-time domestic opening record". They don't put that in a press release unless it's true.
+Riley: Spider-Man was first reported at three fifty-five, and ended up around three sixty. Numbers move.
+Sam: They moved up for Spider-Man!
+Riley: Which is my point. Numbers move.
+Sam: You're arguing that Doomsday could drop five million dollars overnight?
+Riley: I'm arguing that it hasn't been certified.
+Sam: Show me the money, Riley!
+Riley: That's Jerry Maguire. And I will. Under protest.
+Sam: Worldwide?
+Riley: Disney says nine hundred and seventy-five million worldwide. The second-biggest global opening ever, behind Avengers: Endgame.
+Sam: Nearly a billion dollars in a weekend.
+Riley: And Variety says, with Dune on top, it was the biggest weekend at the box office ever.
+Sam: And Dune did have one record.
+Riley: It did. IMAX. Dune made a record thirty-one million dollars on IMAX screens. That's nearly forty per cent of its total.
+Sam: Your IMAX seat at the Museum did its bit.
+Riley: [quietly] My seat gave everything.
+Sam: Worldwide, Dune?
+Riley: About a hundred and eighty million. And there was a twist in China, where the premiere and preview screenings were cancelled after a dispute involving the film's costume designer. It's not clear yet if it'll be released there.
+Sam: So you lose the bet.
+Riley: Pending tomorrow's actuals.
+Sam: But you win your hedge. The "below four hundred million" call.
+Riley: [quietly] I do win my hedge.
+Sam: The hedge with the fake moustache.
+Riley: It's a valid prediction, and it's on the board.
+Sam: One more. My Jujutsu Kaisen call. Season four gets a date or a window at Jump Festa.
+Riley: Jump Festa was on Saturday. And Jujutsu Kaisen season four, the Culling Game Part Two, got a new trailer and an October twenty twenty-seven premiere.
+Sam: [excited] I was right!
+Riley: You were right. And everyone has to wait ten months.
+Sam: Nobody wants to wait another year for Sukuna, I said. And now we wait ten months. I was right, and I'm devastated.
+Riley: Also from Jump Festa, Kagurabachi's anime premieres in April, and Haikyu the Movie Two is out in June.
+Sam: So, the scoreboard.
+Riley: Coming into today, it was Sam one and a half, Riley one, and a breach notice.
+Sam: I got Jujutsu Kaisen. You got your hedge. We both missed on Dune.
+Riley: So that's Sam two and a half. Riley two. And a breach notice.
+Sam: Two and a half to two!
+Riley: Half a point. You lead by half a point, from a prediction that was half right a month ago.
+Sam: [laughing] Half a point is a lead.
+Riley: Half a point is a rounding error.
+Sam: And now. The forfeit. The one-star review.
+Riley: Of something I love.
+Sam: Of the game. The one where you sold the dog.
+Riley: [sighs] I'm not naming it. It's been through enough.
+Sam: Read the review.
+Riley: [deadpan] One star. This game let me sell my dog for forty gold coins. It did not stop me. A good game would have stopped me. I have thought about that dog every day for six years. Worst game I have ever played four hundred hours of.
+Sam: [laughing] Four hundred hours!
+Riley: That review is under protest, and subject to tomorrow's actuals.
+Sam: If the numbers drop, you can have it back.
+Riley: I'm keeping a copy in the file.
+Sam: Speaking of the file.
+Chapter: The Cartridge Hearing
+Riley: Oh. Smooth. Very smooth.
+Sam: It's time for the hearing.
+Riley: For anyone who missed it. Last Wednesday, I bet Sam that in the Steam sale, he'd buy at least one game he already owns on disc. And if he did, he reads out his Steam purchase history on air.
+Sam: And on Friday morning, I bought a game I own on a cartridge. Which is not a disc.
+Riley: You said you'd reveal the game today.
+Sam: Stardew Valley. I own it on a Switch cartridge. I bought it again on Steam.
+Riley: Stardew Valley. For anyone who hasn't played it, it's a farming game where you inherit your grandpa's farm, grow vegetables and make friends in a small town.
+Sam: And it's the cosiest game in the world, and I wanted it on my Steam Deck, and I'm not ashamed.
+Riley: I have my argument. The spirit of the bet was about buying games you already own. The disc was an example.
+Sam: The bet said disc. You said disc. I have the episode.
+Riley: Nobody says "a game I own on disc or cartridge or memory card". You say disc. Disc means "physical copy".
+Sam: Then you should have said "physical copy". This is why contracts have lawyers.
+Riley: This isn't a contract. It's a bet between two men in a room.
+Sam: Every great legal battle starts with two men in a room.
+Riley: And I have the slideshow.
+Sam: It's a podcast, Riley. Nobody can see your slideshow.
+Riley: Slide one. A disc. Slide two. A cartridge. Slide three. Both of them are things you already own.
+Sam: Slide four. Riley losing.
+Riley: [deadpan] There is no slide four.
+Sam: We need a ruling. We've got a caller. Grant from Mornington, you're on AU Daily.
+Caller: Morning, boys. I've listened to both sides, and I've got a ruling.
+Sam: Grant! The people's court.
+Caller: Sam, a cartridge is a disc that's been folded up. You bought it twice. You lose.
+Sam: Folded up? That's not how cartridges work!
+Caller: Mate, I've got eleven copies of the same racing game across four consoles. I know what guilt looks like, and it sounds like you.
+Riley: [laughing] Thank you, Grant.
+Caller: But Riley, you need to stop making slideshows for podcasts. That's a cry for help. Cheers, boys.
+Riley: Thanks, Grant. So Mornington has ruled. Read the history.
+Sam: [sighs] Fine. My Steam purchase history. The last five. Stardew Valley, which we've covered.
+Riley: Go on.
+Sam: PowerWash Simulator, bought in the middle of the night, because I'd just cleaned my actual bathroom and wanted to feel that again.
+Riley: Mm.
+Sam: Euro Truck Simulator 2. Which I have played for nine minutes, then I parked the truck and went to bed.
+Riley: Nine minutes.
+Sam: A soundtrack for a game I don't own.
+Riley: How do you buy a soundtrack for a game you don't own?
+Sam: It was on sale! And the last one. Stardew Valley again. As a gift. For myself. On my other account.
+Riley: [laughing] You bought it three times.
+Sam: Twice on Steam. Once on a cartridge. Grant would say four.
+Riley: That's the hearing. That's the purchase history. Case closed.
+Sam: The record shows I'm a man who loves a farm.
+Riley: Okay. One more song, then it's the Retro Review. Grab something cold. Here's Neon Rain Reflection by AU Daily Originals.
+Music: break
+Chapter: Retro Review: SSX Tricky
+Sam: And we're back. It's the Retro Review, where we pick a game that's at least ten years old and ask, would you play it today?
+Riley: And with Melbourne heading for forty-one, we're going to the snow. SSX Tricky.
+Sam: SSX Tricky! Two thousand and one. I played this until my thumbs got blisters.
+Riley: The basics. SSX Tricky came out in November two thousand and one, on PlayStation 2 first, then on GameCube and the original Xbox. A Game Boy Advance version followed in two thousand and two.
+Sam: And the GameCube version came out less than two weeks after the GameCube itself launched in America.
+Riley: That's right, according to Comicbook. It was one of the early games you could actually buy for the thing.
+Sam: Made by?
+Riley: EA Canada, under a label called EA Sports BIG. That was EA's label for over-the-top sports games.
+Sam: Over the top is right. This is snowboarding, but the mountain is basically a theme park.
+Riley: It was a follow-up to the first SSX, from the year before. Comicbook.com says it actually started out as an expansion, called SSX DVD, with bigger maps and new voice work. And it grew into its own game.
+Sam: An expansion that got so good it became a sequel. That's the dream.
+Riley: That's the dream. And critics loved it. On Metacritic, the PlayStation 2 version sits at ninety-two.
+Sam: Ninety-two! Code Violet got twenty-seven. You could fit three Code Violets in there.
+Riley: And it went Platinum on PlayStation 2, selling more than eight hundred thousand copies.
+Sam: Okay, the big thing first. The Uber Tricks.
+Riley: Go on.
+Sam: Normal tricks are flips and grabs. Uber Tricks are where your rider takes their feet off the board. In mid air. Hundreds of metres above a mountain. They're standing on the board with their hands, they're spinning it like a helicopter—
+Riley: Hang on— standing on the board with their hands?
+Sam: Doing a handstand on it! It's not real snowboarding. It's a snowboarding fever dream.
+Riley: And every Uber Trick you land adds a letter. When you spell T-R-I-C-K-Y, you get unlimited boost for the rest of the race.
+Sam: And the music kicks in. "It's Tricky." The Beastie Boys. Absolute classic.
+Riley: It's Run-DMC.
+Sam: It's the Beastie Boys, Riley. Big rap song, three guys from New York, late eighties.
+Riley: Three guys from New York in the eighties describes both groups. "It's Tricky" is Run-DMC, from nineteen eighty-six.
+Sam: No. I've had that song in my head for twenty-five years with the wrong band.
+Riley: Your brain's been playing it with the wrong band the whole time.
+Sam: But there's a Beastie Boys connection, isn't there? I'm not crazy.
+Riley: You're half crazy. The Beastie Boys' DJ, Mixmaster Mike, worked on the music for the game. So that's probably where the mix-up came from.
+Sam: Half right. Put it on the scoreboard.
+Riley: The scoreboard is for predictions, not for being half right about bands.
+Sam: The game itself, though. As Maverick said in Top Gun, I feel the need. The need for speed.
+Riley: That one's right. Both of them say it, actually. Maverick and Goose.
+Sam: Well that's lovely. Tell them about the courses.
+Riley: Most of the courses came back from the first game, with new shortcuts. And there were two new ones. Garibaldi, which is the gentle first course. And Alaska, which is a huge vertical run, built for big air.
+Sam: But the famous ones are the city ones. Merqury City. Tokyo Megaplex. You're snowboarding through a city, on rooftops, through tunnels, with pinball bumpers.
+Riley: GamesRadar's retrospective describes rope bridges, snowed-in skyscrapers and alien teleporters.
+Sam: Alien teleporters! Meanwhile the most exciting thing at Mount Buller is the queue for the chairlift.
+Riley: And the hot chips at the bottom.
+Sam: The hot chips are elite. I'll give Buller the hot chips.
+Riley: Here's a detail I loved. GamesRadar's retrospective says BioShock Infinite's skyline rides were inspired by SSX.
+Sam: [excited] BioShock! That's last week's Retro Review!
+Riley: It is. So the rails in Columbia go back to the rails on a snowboarding mountain.
+Sam: The Retro Review cinematic universe.
+Riley: Now, the other famous thing. The voice cast. EA hired celebrities. Lucy Liu, David Arquette, Macy Gray, Oliver Platt and Billy Zane.
+Sam: Billy Zane! The bad guy from Titanic is in my snowboard game.
+Riley: He is. That was a big deal in two thousand and one. Celebrities in a video game.
+Sam: And the rivalry system. That was new.
+Riley: Right. If you shove another rider during a race, they remember. They become your rival, and they come after you in the next race. If you're nice, they leave you alone.
+Sam: It's like the office fridge. Take someone's yoghurt once, and it's war for a year.
+Riley: There's a lovely bit of lore in EA's history of the series. Two riders from the first game, Hiro and Jurgen, didn't come back for Tricky. Apparently because of off-season injuries.
+Sam: [laughing] They gave fictional snowboarders sick leave.
+Riley: They gave them sick leave.
+Riley: GameSpot's original review gave the GameCube version eight point eight, but said if you have the choice, get it on PlayStation 2, because the GameCube version had more slowdown and pop-in.
+Sam: The PS2 was the home of SSX. Everyone knows that.
+Riley: Everyone who owned a PS2 knows that.
+Sam: Right. What holds up?
+Riley: The feel. The speed. GamesRadar's retrospective said it's still one of gaming's best racers, and that the risk versus reward is what makes it work.
+Sam: And the presentation. The fireworks, the crowd noise, the DJ yelling at you. It's a party on a mountain.
+Riley: What's aged badly?
+Sam: The graphics, obviously. It's two thousand and one. Everyone looks like a plastic action figure.
+Riley: GamesRadar also pointed out the main mode makes you run every race three times in a row. Which is a lot of padding.
+Sam: That's how I play everything. Three times, badly, then once well.
+Riley: And here's where I disagree with you. The celebrity voices. I think that's the bit that's aged worst.
+Sam: No! The voices are the charm!
+Riley: GamesRadar said most of the characters are forgettable, and the trash talk at the end of races feels dated. I agree. It's a game from the era when EA thought putting a famous name on the box made it cooler.
+Sam: It did make it cooler! I was thirteen and Lucy Liu was telling me I'd lost. That's an experience.
+Riley: You'd lose to a real snowboarder too. You don't need Lucy Liu for that.
+Sam: The characters are the game. Every rider has a personality. Moby, Elise, Psymon, Eddie—
+Riley: Wait— name one line any of them says.
+Sam: [fast] I don't need to quote it, I feel it.
+Riley: That's not an argument.
+Sam: It's an emotional argument. They're the best kind.
+Riley: We've got a caller on this. Luke from Warrnambool, you're on AU Daily.
+Caller: Morning. I'm with Riley, which hurts me to say.
+Sam: Luke!
+Caller: I was ten. I muted the voices and put my own CDs on. That game was all speed, mate. The talking just got in the way of the boost.
+Riley: Thank you, Luke.
+Caller: But Riley, you've never landed an Uber Trick in your life. I can hear it in your voice. Gotta go, the heat's killing my lawn.
+Sam: [laughing] He's right. You haven't.
+Riley: I've landed several. I just don't talk about them.
+Sam: Can you play it today?
+Riley: Not easily. As far as we can find, SSX Tricky has never had a modern re-release. So the legit way is an original PlayStation 2, GameCube or Xbox, and a copy of the game.
+Sam: Which means a trip to Cash Converters, and a fight with an old memory card.
+Riley: But there's a backup option. SSX 3, the next game, is backward compatible on Xbox One and Series X, for about ten US dollars on the store. And the twenty twelve SSX reboot is playable through EA Play and Game Pass.
+Sam: SSX 3 is fantastic too. One giant mountain.
+Riley: And the remake dream lives on. The series creator, Steve Rechtschaffner, said back in twenty twenty he'd be interested in coming back to it. But nothing's been announced.
+Sam: The man who invented Boardercross, by the way. In real life.
+Riley: According to GamesRadar, yes. In nineteen ninety-one.
+Sam: So he invented a sport, then made a game where that sport has alien teleporters. Legend.
+Riley: Verdicts. Would you play it today? Sam.
+Sam: Yes. Absolutely. Tomorrow, forty-one degrees, blinds down, fan on, and I'll be on a mountain in Alaska with my feet off the board. It's the coolest I'll be all week. My verdict, nine out of ten, and a point off for my blisters.
+Riley: My verdict. Yes, but on mute. The racing is still brilliant. The tracks are still some of the most fun ever made. But the main mode drags, and I'd skip every cutscene. A strong yes, for an hour at a time.
+Sam: So we both say yes.
+Riley: We both say yes. We just disagree on Billy Zane.
+Sam: Agree to disagree.
+Riley: No. You're wrong about Billy Zane, and I'll find the lines to prove it.
+Sam: As they say in Game of Thrones, winter is coming.
+Riley: Tomorrow, it is not. Tomorrow is forty-one.
+Sam: Winter's coming in about six months. That still counts.
+Chapter: Wrap Up
+Riley: That's the show. Quick recap. The antisemitism royal commission has made seventy-four recommendations, and the federal government supports them all in principle.
+Sam: The cyber attacks have reached Home Affairs, Aldi, and Kmart through a reviews company called Yotpo. If you shop online, watch out for scam emails that mention a real order.
+Riley: QantasLink pilots are taking action until the twenty-seventh, so check your flights. And it's thirty-seven today, forty-one tomorrow, with a cool change early Wednesday.
+Sam: Drink water, check on your neighbours, and check the fire danger before you head out of town.
+Riley: In tech, ChatGPT can now see through your camera while it talks. In games, Vampire Party lets you throw rocks at your friends for a couple of dollars.
+Sam: Doomsday broke the record, pending Riley's paperwork. Dune missed, and we both got it wrong. Jujutsu Kaisen season four lands in October twenty twenty-seven.
+Riley: The scoreboard is Sam two and a half, Riley two, and a breach notice.
+Sam: And I've been found guilty by a man in Mornington.
+Riley: And SSX Tricky still holds up, as long as you turn the volume down.
+Sam: For your walk home, it's thirty-seven, so find some shade. And if you see a trolley with a wonky wheel in the freezer aisle, say hi to Kevin.
+Riley: Stay cool. See you tomorrow.

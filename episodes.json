@@ -1,5 +1,81 @@
 [
   {
+    "date": "2026-12-21",
+    "title": "Royal Commission Report | Cyber Wave Spreads | SSX Tricky",
+    "summary": "Royal commission, cyber attacks, heatwave, SSX Tricky",
+    "durationSeconds": 2607,
+    "audio": "https://audio.audaily.site/2026-12-21.mp3",
+    "script": "episodes/2026-12-21.txt",
+    "headlines": [
+      "Antisemitism royal commission makes 74 recommendations",
+      "Cyber attacks hit Home Affairs, Kmart and Aldi",
+      "QantasLink pilot action runs through Christmas",
+      "Melbourne heads for 41 degrees before a cool change",
+      "ChatGPT can now see through your phone camera",
+      "Doomsday breaks the opening record as Dune falls short"
+    ],
+    "bytes": 31290016,
+    "retro": "SSX Tricky (2001)",
+    "chapters": [
+      {
+        "start": 0.0,
+        "title": "Cold Open"
+      },
+      {
+        "start": 107.1,
+        "title": "Royal Commission Report"
+      },
+      {
+        "start": 278.7,
+        "title": "Cyber Wave Reaches Home Affairs"
+      },
+      {
+        "start": 515.1,
+        "title": "QantasLink Pilots and the Heat"
+      },
+      {
+        "start": 736.7,
+        "title": "Weekend Quick Hits"
+      },
+      {
+        "start": 787.4,
+        "title": "Music: AU Daily Originals - Morning Over Blockland"
+      },
+      {
+        "start": 934.8,
+        "title": "ChatGPT Can See You"
+      },
+      {
+        "start": 1115.2,
+        "title": "Music: AU Daily Originals - Heroes Field"
+      },
+      {
+        "start": 1261.8,
+        "title": "Vampire Party Surprise"
+      },
+      {
+        "start": 1367.4,
+        "title": "Prediction Check"
+      },
+      {
+        "start": 1654.5,
+        "title": "The Cartridge Hearing"
+      },
+      {
+        "start": 1861.4,
+        "title": "Music: AU Daily Originals - Neon Rain Reflection"
+      },
+      {
+        "start": 2012.2,
+        "title": "Retro Review: SSX Tricky"
+      },
+      {
+        "start": 2537.0,
+        "title": "Wrap Up"
+      }
+    ]
+  },
+  {
     "date": "2026-12-18",
     "title": "Antisemitism Report | Jobs Dip | Steam Sale Opens",
     "summary": "Royal commission report, jobs, Steam sale",

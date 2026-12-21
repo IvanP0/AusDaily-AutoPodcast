@@ -23,7 +23,23 @@
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Fri, 18 Dec 2026 09:30:00 +1100</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 09:30:00 +1100</lastBuildDate>
+    <item>
+      <title>Royal Commission Report | Cyber Wave Spreads | SSX Tricky</title>
+      <itunes:title>Royal Commission Report | Cyber Wave Spreads | SSX Tricky</itunes:title>
+      <itunes:subtitle>Mon 21 Dec</itunes:subtitle>
+      <guid isPermaLink="false">audaily-2026-12-21</guid>
+      <link>https://audaily.site/#2026-12-21</link>
+      <pubDate>Mon, 21 Dec 2026 09:30:00 +1100</pubDate>
+      <description>Royal commission, cyber attacks, heatwave, SSX Tricky. Headlines: Antisemitism royal commission makes 74 recommendations; Cyber attacks hit Home Affairs, Kmart and Aldi; QantasLink pilot action runs through Christmas; Melbourne heads for 41 degrees before a cool change; ChatGPT can now see through your phone camera; Doomsday breaks the opening record as Dune falls short.</description>
+      <content:encoded><![CDATA[<p>Royal commission, cyber attacks, heatwave, SSX Tricky</p><ul><li>Antisemitism royal commission makes 74 recommendations</li><li>Cyber attacks hit Home Affairs, Kmart and Aldi</li><li>QantasLink pilot action runs through Christmas</li><li>Melbourne heads for 41 degrees before a cool change</li><li>ChatGPT can now see through your phone camera</li><li>Doomsday breaks the opening record as Dune falls short</li></ul><p>Retro Review: SSX Tricky (2001)</p><p>Chapters:<br>0:00 Cold Open<br>1:47 Royal Commission Report<br>4:38 Cyber Wave Reaches Home Affairs<br>8:35 QantasLink Pilots and the Heat<br>12:16 Weekend Quick Hits<br>13:07 Music: AU Daily Originals - Morning Over Blockland<br>15:34 ChatGPT Can See You<br>18:35 Music: AU Daily Originals - Heroes Field<br>21:01 Vampire Party Surprise<br>22:47 Prediction Check<br>27:34 The Cartridge Hearing<br>31:01 Music: AU Daily Originals - Neon Rain Reflection<br>33:32 Retro Review: SSX Tricky<br>42:17 Wrap Up</p><p><a href="https://audaily.site/#2026-12-21">Transcript and headlines on audaily.site</a></p>]]></content:encoded>
+      <enclosure url="https://audio.audaily.site/2026-12-21.mp3" length="31290016" type="audio/mpeg"/>
+      <itunes:duration>2607</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://audaily.site/episodes/2026-12-21.txt" type="text/plain"/>
+      <podcast:chapters url="https://audaily.site/episodes/2026-12-21.chapters.json" type="application/json+chapters"/>
+    </item>
     <item>
       <title>Antisemitism Report | Jobs Dip | Steam Sale Opens</title>
       <itunes:title>Antisemitism Report | Jobs Dip | Steam Sale Opens</itunes:title>
