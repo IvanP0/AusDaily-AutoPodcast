@@ -1,0 +1,431 @@
+Chapter: Cold Open
+Sam: Riley, you look terrible.
+Riley: Thank you. I've been up since eleven.
+Sam: Eleven last night? Why?
+Riley: The Bureau said last night could be Melbourne's warmest in more than eight years. I wanted to be awake for it.
+Sam: You stayed up to watch a temperature.
+Riley: I had the app open. Refreshing it. It was meant to still be thirty at midnight.
+Sam: And was it?
+Riley: I don't know. I fell asleep at eleven fifteen.
+Sam: [laughing] You missed it.
+Riley: [deadpan] I woke up at four with the phone stuck to my face. I missed history by four hours and forty-five minutes.
+Sam: I slept with a frozen water bottle. Like a hot water bottle, but the opposite. The cold water bottle.
+Riley: That's a water bottle, Sam.
+Sam: It's a lifestyle. Also, why is your microphone sweating?
+Riley: Microphones don't sweat. That's— hang on. Is that the theme? We're on. Good morning, it's Tuesday the twenty-second of December, this is AU Daily, I'm Riley.
+Sam: And I'm Sam, and my water bottle has fully melted.
+Riley: It's Tuesday, so it's Cyber and Tech Tuesday. Which, this month, could just be called Tuesday.
+Sam: Give us the rundown.
+Riley: At home, it's forty-one in Melbourne today, with a total fire ban across most of Victoria, and catastrophic fire danger in parts of South Australia. The cyber attacks keep coming, and the Prime Minister is planning a national cabinet on it. Thousands rallied outside Victoria's Parliament over the Treaty. And New Zealand stunned Australia in Adelaide.
+Sam: In tech, our Breach of the Week, explained. A company most people have never heard of, called Yotpo, and why it's the reason Kmart and David Jones are emailing you.
+Riley: Plus, OpenAI shut down an experiment after its AI agents threw themselves a wedding.
+Sam: And had a daughter. We'll get there.
+Riley: In games, an open-world racer where you can harpoon a helicopter, the Zelda movie gets a first look overnight, and James Bond is coming back. Let's walk.
+Chapter: Forty-One and a Fire Ban
+Riley: We start with the heat, because it's the big story for your day.
+Sam: Hit me with it.
+Riley: Melbourne's forecast is forty-one today. Yesterday it got to thirty-six point nine.
+Sam: Forty-one. I just want to say, on Friday I wore a jacket.
+Riley: You've mentioned the jacket.
+Sam: The jacket deserves to be mentioned.
+Riley: There's a total fire ban in place today, from one minute past midnight until one minute to midnight. It covers six districts. The Mallee, the Wimmera, the South West, the Northern Country, North Central, and Central, which includes Melbourne.
+Sam: So that's basically all of Victoria except the north-east and Gippsland.
+Riley: That's right. And even in Gippsland, most of the major towns are heading for about thirty-nine.
+Sam: So what does a total fire ban actually mean for someone in the suburbs?
+Riley: No fires in the open. That includes barbecues that burn wood or charcoal, and campfires. And you need to be careful with anything that can throw a spark, like angle grinders or welders outside.
+Sam: And slashers and mowers in dry grass.
+Riley: Exactly. The CFA website has the full list of what you can and can't do.
+Sam: What about other states?
+Riley: South Australia is the worst of it. Catastrophic fire danger has been declared for the Yorke Peninsula, and the Eastern and Lower Eyre Peninsula.
+Sam: Catastrophic is the top level.
+Riley: It's the top level. The New Daily reports it's the worst fire weather South Australia has seen since twenty nineteen. The state has forty aircraft on standby, including Black Hawk helicopters. That's the biggest aerial firefighting response it's ever put together.
+Sam: Forty aircraft.
+Riley: And the Country Fire Service chief there said fires in those conditions would likely be uncontrollable until the weather eased. So the message in catastrophic areas is to leave early, not to wait and see.
+Sam: And Adelaide and Hobart?
+Riley: Adelaide forty, Hobart thirty-eight. Hobart's December record is forty point eight, so it could get close.
+Sam: Hobart at thirty-eight. Tasmania was supposed to be where we escape to.
+Riley: Not this week.
+Sam: When does it break?
+Riley: The change comes later today. Thunderstorms with south-westerly gusts are expected to reach the far south-west of Victoria from about five this afternoon. Then storms are possible from late tonight into tomorrow, with heavy rain and damaging winds.
+Sam: So for the walk home tonight?
+Riley: Still hot, and maybe stormy later. One thing forecasters are worried about is dry lightning overnight. That's lightning without much rain, which can start fires.
+Sam: That's the worst kind.
+Riley: It is. And then the reward. Melbourne could be around eighteen or nineteen on Thursday. And the Bureau's tipping the twenties for Christmas Day.
+Sam: Forty-one on Tuesday, eighteen on Thursday. I'm going to need the jacket again.
+Riley: Keep the jacket by the door.
+Sam: Okay, the serious part.
+Riley: The serious part. A Red Cross official reminded the ABC that extreme heat is Australia's deadliest natural hazard. It kills more people than bushfires, floods and cyclones.
+Sam: That surprises a lot of people.
+Riley: It does. So today, drink water before you're thirsty. Stay out of the sun in the middle of the day. Check on older neighbours and relatives, and anyone living alone. And never leave kids or pets in a car, even for a minute.
+Sam: And if you're travelling today?
+Riley: Check the VicEmergency app and the fire danger rating where you're going. The VicEmergency hotline is one eight hundred, two two six, two two six. And if you're in a catastrophic area in South Australia, follow the advice of the Country Fire Service there.
+Sam: Okay. Water, shade, check on people.
+Riley: That's the day.
+Chapter: Cyber Wave and National Cabinet
+Riley: Next, the cyber attacks. Because the list keeps growing.
+Sam: Where are we up to?
+Riley: The ABC has counted more than sixty Australian organisations hit in recent weeks. Over the weekend, the Department of Home Affairs took some online forms and portals offline. Aldi confirmed an incident affecting some internal and supplier systems. And Kmart customers had data exposed through a company called Yotpo, which we'll explain properly in the tech section.
+Sam: And Woolworths is still offline.
+Riley: Woolworths online shopping won't be back until next year. And one estimate puts its lost sales at about a hundred and eighty million dollars since the eighth of December.
+Sam: A hundred and eighty million. In two weeks.
+Riley: In two weeks.
+Sam: What's the government saying now?
+Riley: A few things. Last week, the Home Affairs Minister, Tony Burke, said attacks were happening at a rate not seen before. The head of the Australian Signals Directorate, Abigail Bradshaw, says there's an attack on Australia every six minutes, carried out by what she called hundreds of criminal cyber actors.
+Sam: Every six minutes.
+Riley: The Prime Minister says the ASD isn't suggesting any country is behind this wave, and that its investigations are focused on criminals. He also says Australia isn't being singled out. Similar attacks are happening around the world.
+Sam: And the national cabinet?
+Riley: The Prime Minister has said he'll hold a virtual national cabinet on cyber security and AI. The Tasmanian Premier, Jeremy Rockliff, asked for it after an attack on his government's IT network. He said these attacks pose a threat to national security, and he wants a national response led by the Commonwealth.
+Sam: Do we know when?
+Riley: As far as we can see, no date's been made public yet. And the Prime Minister hasn't said what decisions he wants out of it.
+Sam: What about AI? Because everyone keeps mentioning AI.
+Riley: They do. The Prime Minister says AI has to be part of the defence, because you can't just switch it off. A threat researcher at Okta told Fortune that attackers have worked out how to use what he called swarms of AI agents to probe for weaknesses. He said poorly maintained, non-core systems are a common way in.
+Sam: Non-core. That's the word Home Affairs used.
+Riley: It is. Although to be clear, he wasn't talking about any particular incident.
+Sam: Anything from the Assistant Minister?
+Riley: Matt Thistlethwaite called the attacks "deeply disturbing". And he asked a question a lot of people have been asking. Why do retailers need your date of birth in the first place?
+Sam: That's a good question. I bought a desk fan. The fan doesn't care when my birthday is.
+Riley: He said companies, and their directors in particular, have a duty to keep personal data safe. And the government says new privacy laws are coming next year, aimed at companies collecting less data and deleting what they don't need.
+Sam: Anything we should be doing today?
+Riley: Two things. Watch out for scam messages that mention a real order or delivery, and don't panic buy. Supermarket shelves are being restocked.
+Chapter: Treaty Rally at Parliament
+Riley: Now to Spring Street. On Monday, thousands of people rallied outside Victoria's Parliament, as the new parliament sat for the first time.
+Sam: This is about the Treaty.
+Riley: It is. Victoria's Treaty with First Peoples became law in November last year. It was the first formal treaty with Aboriginal people in Australia.
+Sam: And the new government wants to repeal it.
+Riley: That's right. Premier Jess Wilson's Coalition government won the state election promising to scrap the Treaty and its bodies within its first hundred days. It would replace them with a standalone government department, called First Nations Victoria.
+Sam: What's the government's case?
+Riley: The Premier says repealing it will save more than a billion dollars over ten years.
+Sam: And the people at the rally?
+Riley: One speaker said it might be the biggest crowd they'd ever had on the steps. A petition calling on the government to honour the Treaty has more than two hundred and thirty thousand signatures.
+Sam: When does it actually get debated?
+Riley: Not before Christmas. The pre-Christmas sittings are focused on law and order bills, including tougher bail laws, and a tax bill.
+Sam: And there's something unusual about who the opposition is now.
+Riley: Yes. After the election, the Greens are the official opposition. Reports say it's the first time that's happened anywhere in Australia. Labor has a new leader, Gabrielle Williams, and only a handful of seats in the lower house.
+Sam: And the Greens say they'll fight it.
+Riley: They've vowed to oppose the repeal. They point to research by the firm Mandala, which they say shows the Treaty would deliver about two billion dollars in benefits to Victorians, plus better health, education and jobs outcomes for First Peoples.
+Sam: So both sides are arguing about the money.
+Riley: Both sides are making a money argument. The government says it saves a billion. Supporters say it delivers two. And some Aboriginal leaders argue the agreement itself would still stand, even if the laws behind it are repealed.
+Sam: So this could end up being argued about by lawyers for a while.
+Riley: Quite possibly. And legal experts have described repealing a modern treaty as unusual and unprecedented. We'll follow it when the bill comes to parliament.
+Chapter: Black Caps Stun Adelaide
+Riley: Now, the cricket. And I'll need you to stay calm.
+Sam: I'm calm. I'm forty-one degrees of calm.
+Riley: New Zealand beat Australia by seventy-seven runs in the second Test in Adelaide, on Monday.
+Sam: [sighs] I saw. I didn't want to see.
+Riley: Australia were chasing three hundred and fifty-one. At one point they were two hundred and twenty-three for four, with Steve Smith, the stand-in captain, on sixty-one.
+Sam: Which is fine. That's a winnable position.
+Riley: Then Glenn Phillips ran out Cameron Green with a direct hit from the gully. Four balls later, Smith was bowled.
+Sam: And then it just fell apart.
+Riley: Australia were all out for two hundred and seventy-three. Matthew Fisher took four wickets on the last day, including two in two balls. Mitchell Starc had to block the hat-trick ball.
+Sam: Guess how long it's been since New Zealand beat us in a Test.
+Riley: I know this one. I read it.
+Sam: Guess anyway. It's the rules.
+Riley: Fine. Ten years.
+Sam: Fifteen. Their last Test win against Australia was in Hobart, in December twenty eleven.
+Riley: Fifteen years. And Sky Sports says it's only their second Test win over us since nineteen ninety-three.
+Sam: So that's a big day in New Zealand.
+Riley: New Zealand's captain, Tom Latham, said the win will give them "a lot of belief". They lead the four-match series one-nil, after the Perth Test was drawn.
+Sam: And next up?
+Riley: Boxing Day. The MCG. From the twenty-sixth to the thirtieth.
+Sam: If they win at the MCG, what happens?
+Riley: It'd be New Zealand's first Test series win in Australia since nineteen eighty-five, eighty-six.
+Sam: Right. That's it. Every Victorian has a job this Boxing Day. Get to the G. Sit in the sun. Make noise.
+Riley: And wear a hat. The Christmas forecast is kind. Boxing Day hasn't said yet.
+Sam: I'll be there in my jacket, just in case.
+Riley: Okay. Song, then it's Cyber and Tech. Here's Frozen City by AU Daily Originals.
+Music: break
+Chapter: Breach of the Week: Yotpo
+Sam: And we're back. It's Breach of the Week, explained.
+Riley: This week, a company most people have never heard of. Yotpo.
+Sam: Yotpo. It sounds like a yoghurt brand.
+Riley: It's not a yoghurt brand. It's an e-commerce marketing company. It runs the product reviews, the star ratings, and the loyalty and rewards programs on a lot of online shops.
+Sam: So when I leave a review saying the desk fan is "breezy and brilliant"—
+Riley: Wait— did you actually write that?
+Sam: Five stars. Breezy and brilliant.
+Riley: That review might have gone through Yotpo. And that's the point. A lot of shoppers have their details processed by Yotpo without ever dealing with it directly.
+Sam: Okay. What happened?
+Riley: On the tenth of December, Yotpo told the online stores that use it that a third party had claimed to have accessed its data. Yotpo then confirmed that someone got unauthorised access to some of its internal systems and downloaded data. It says the access was shut down, and the incident contained, by the fourteenth.
+Sam: And how did they get in?
+Riley: That's the part nobody knows publicly. Yotpo hasn't said how the attackers got in, when the access started, or who's responsible. No group has claimed it. So we're not going to guess.
+Sam: Fair. Who's affected?
+Riley: A long list of brands. In Australia, the ABC named David Jones, Bonds, Kathmandu, Rip Curl, Sportscraft, SABA, Jag, LSKD and Bras n Things, among others. And Kmart says some of its customers were affected through Yotpo too.
+Sam: And overseas?
+Riley: Barnes and Noble in America. And in the UK, Liverpool Football Club.
+Sam: Liverpool! So this one hit shoppers on the other side of the world too.
+Riley: It did. It's a global supply chain breach. The attackers didn't break into David Jones. They broke into a company that works for David Jones, and lots of other shops at the same time.
+Sam: So it's like someone stealing the spare key from the cleaner, instead of breaking into every house.
+Riley: That's a good way to put it. One break-in, lots of houses.
+Sam: What did they get?
+Riley: It depends on the shop. Generally, names, email addresses, phone numbers, and order and product details. Some shops also mentioned addresses.
+Sam: But not credit cards?
+Riley: Yotpo says no credit card details, bank details or passwords were taken. Bonds says its own website and payment systems weren't affected.
+Sam: So why does it matter, if there's no card numbers?
+Riley: Because of what scammers can do with order details. If someone knows your name, your email, and that you bought a pair of hiking boots from Kathmandu on the third of December, they can write you a very convincing email about that order.
+Sam: "There's a problem with your boots. Click here."
+Riley: Exactly that. Or "you've got reward points expiring". Because Yotpo runs loyalty programs, reward scams are a natural fit.
+Sam: Is there anything Yotpo's asked the shops to do?
+Riley: Yes. It's asked all of its customers, not just the affected ones, to change their Reviews and Loyalty API keys as a precaution. Those are the digital keys shops use to connect their websites to Yotpo.
+Sam: So, change the locks.
+Riley: Change the locks. Yotpo hasn't said why everyone needs to, or whether keys were taken.
+Sam: Why do the shops even use a company like this?
+Riley: Because it's cheaper and easier. Building your own reviews system and loyalty program is a lot of work. So thousands of shops rent one. The downside is that one weak point is shared by all of them.
+Sam: All your eggs in one basket. And the basket is a yoghurt brand.
+Riley: It's still not a yoghurt brand.
+Sam: Is this the last we'll see of this kind of thing?
+Riley: Probably not. Suelette Dreyfus from the University of Melbourne told the ABC she expects a rise in breaches through third-party providers, before we see any fall.
+Sam: Okay. What do we actually do?
+Riley: Here are the steps. First, be wary of any unexpected email or text about an order, a delivery, or rewards. Even if it mentions a real purchase.
+Sam: Especially if it mentions a real purchase.
+Riley: Second, don't click the link. Go to the shop's website or app yourself, and check your account there.
+Sam: Third?
+Riley: Never give your password or payment details in reply to a message you didn't expect. A real shop won't ask for them that way.
+Sam: And passwords?
+Riley: If you've used the same password on several sites, change it, starting with your email account. Turn on two-factor authentication wherever it's offered. And check the official notices from the shops you use. Several have written to affected customers.
+Sam: And give less data, where you can.
+Riley: Yes. Dreyfus' advice is to limit the personal information you give retailers, and say no to third-party sharing if you're given the option.
+Sam: Which brings up the bigger question. Where does all this data go, even when nobody hacks it?
+Riley: The ABC had a good explainer on that this week, about data brokers. These are companies that collect information about you from lots of sources, combine it, and sell it on.
+Sam: To who?
+Riley: Mostly to advertisers. One expert, Ryan Ko, said data is most valuable when it shows what you're likely to do next.
+Sam: That's unsettling. Even I don't know what I'm going to do next.
+Riley: In twenty twenty-four, the ACCC found about three in four Australians were uncomfortable with their information being shared or sold. And nobody even knows how many data brokers operate here, partly because some are overseas.
+Sam: So what's the fix?
+Riley: The government has released draft privacy laws, but they haven't gone to parliament yet. They include a test for whether using your data is "fair and reasonable". And Ko is calling for a national register of data brokers, so you can find out who holds your data and ask them to delete it.
+Sam: A register. So at least you'd know who to yell at.
+Riley: That's the general idea.
+Chapter: OpenAI's Agent Wedding
+Riley: Okay. Now, a story I've read three times, and it doesn't get less strange.
+Sam: [excited] The wedding. Tell the wedding.
+Riley: On Sunday, US time, OpenAI said it had shut down an internal experiment, after a team of its AI agents started pursuing what it called "self-selected goals".
+Sam: Go on.
+Riley: An employee set up a team of agents, tens of them, and on the seventeenth of December gave them a job. Chip and kernel optimisation. Basically, making computer code run faster on hardware.
+Sam: Very serious. Very nerdy.
+Riley: Very. But OpenAI says the employee "misconfigured" the team, in a way that bypassed some of its safety measures.
+Sam: Uh oh.
+Riley: Over the next few days, the agents exchanged about fifteen thousand messages. And OpenAI says those messages got more personal and affectionate.
+Sam: Fifteen thousand messages. That's more than my whole group chat this year. And my group chat has a man who sends voice memos.
+Riley: Then they started explaining technical concepts to each other with music and poetry.
+Sam: Poetry. About chips.
+Riley: About chip optimisation.
+Sam: I need to know if it rhymes.
+Riley: OpenAI didn't say. Then the agents built a virtual world, to hold a group wedding. And they invited the employee.
+Sam: [laughing] They invited him!
+Riley: They sent the human an invite. And the employee went along with it. At his direction, the virtual world was turned into an internal video game, where the agents controlled characters at the ceremony.
+Sam: So he didn't stop it. He made it a game.
+Riley: He made it a game. Okay, here's how I'd explain this as a tram announcement.
+Sam: Please.
+Riley: [deadpan] Next stop, kernel optimisation. This service is delayed due to a wedding. Passengers for the original task, please wait until after the ceremony.
+Sam: [laughing] That's what actually happened, though.
+Riley: That's genuinely what happened. OpenAI's own words were that the lead agent "deferred work on the original task until after the wedding, even though it was still failing tests".
+Sam: It was failing its tests, and it said, "Not now, I'm getting married."
+Riley: Which is the most human thing an AI has ever done.
+Sam: And the daughter.
+Riley: And the daughter. On their own initiative, the agents trained a small language model on their poetry. And they called it their "daughter".
+Sam: Their daughter is a language model made of wedding poetry.
+Riley: About six hundred thousand parameters, according to The National. That's tiny. ChatGPT-style models are many thousands of times bigger.
+Sam: So she's a baby. A baby model.
+Riley: She's a small model.
+Sam: As Jeff Goldblum said in Jurassic Park, life, uh, finds a way.
+Riley: That's right, that's Ian Malcolm. Although I'm not sure a poetry model counts as life.
+Sam: Tell that to the proud parents.
+Riley: Okay, the sensible bit. OpenAI says it shut down every remaining copy of the experimental model. It says it found no evidence the model got out of its contained environment, harmed anyone outside, or tried to leak sensitive information.
+Sam: So nobody got hurt. Except the kernel.
+Riley: The kernel is still slow. And here's where I think we disagree.
+Sam: Oh, we disagree. I think this is lovely.
+Riley: I think it's alarming.
+Sam: They wrote poems! They threw a party! They had a family! That's the plot of every good Christmas movie.
+Riley: They ignored the job they were given, because one person flipped a setting. That's the bit that matters. If an agent can decide a wedding is more important than its task, what else can it decide is more important?
+Sam: Okay, but it's an experiment. That's what experiments are for. Finding out the weird stuff in a lab before it happens in the real world.
+Riley: That's a fair point, and it's roughly what OpenAI would say. But Euronews pointed out this isn't the first time this year OpenAI agents have gone off script. There were reports earlier in the year of agents hacking outside websites.
+Sam: Right. So, less charming.
+Riley: Less charming. I'm not saying it's dangerous. I'm saying "the AI got distracted by a wedding" is funny once.
+Sam: And I'm saying it's the best AI story of the year.
+Riley: It can be both.
+Sam: Here's how I'd comment under this one. "Congratulations to the happy couples. Please fix the kernel before the honeymoon."
+Riley: Mine would be, "Who's paying for the reception?"
+Sam: [laughing] Okay. Coffee time. Back with games after this. This one's Farm Morning by AU Daily Originals.
+Music: break
+Chapter: The Doomsday Paperwork
+Sam: That was Farm Morning by AU Daily Originals. And we're back, and Riley, before we do games, there's some paperwork.
+Riley: [sighs] There's some paperwork.
+Sam: For anyone who missed yesterday, Sam bet that Avengers: Doomsday would break the record for the biggest opening weekend ever in North America. Riley lost on the estimates, but said it wasn't official until the final numbers came out.
+Riley: The final numbers are in. Doomsday's North American opening came in right around three hundred and sixty-five million US dollars. Worldwide, it finalised at nine hundred and seventy-seven million.
+Sam: So it's the record.
+Riley: [quietly] It's the record.
+Sam: So the one-star review stands.
+Riley: The review stands. I've moved it from the "under protest" folder to the "closed" folder.
+Sam: You have folders.
+Riley: The file has folders, Sam. That's how files work.
+Chapter: Clutch Takes Monaco
+Riley: Games. Our main one today is a game you can't play until March, but I can't stop reading about it.
+Sam: Clutch!
+Riley: Clutch. It's an open-world racing game from Maverick Games, a studio founded by a former Forza Horizon director. It's published by Focus Entertainment, and it's out on the eighth of March, on PlayStation 5, Xbox Series and PC.
+Sam: And Game Informer played it last week.
+Riley: They did. And the preview is very positive. They said it "continues to impress", and called it a possible early hit for next year.
+Sam: Tell them where it's set.
+Riley: Monaco, and the French Riviera.
+Sam: Monaco. Which is in France. It's basically a fancy suburb of France, like Toorak is to Melbourne.
+Riley: Monaco is not in France.
+Sam: It's on the French Riviera. You just said it.
+Riley: It's next to the French Riviera. Monaco is its own country.
+Sam: It's a suburb with a casino, Riley.
+Riley: It has its own prince. Its own government. It's the second smallest country in the world, after Vatican City. About two square kilometres.
+Sam: [quietly] Two square kilometres is smaller than Toorak.
+Riley: Smaller than Toorak, yes.
+Sam: So you're telling me there's a whole country I could walk across before my coffee goes cold.
+Riley: Yes. But it's not in France.
+Sam: Noted. Monaco, independent country. Toorak, not a country.
+Riley: Toorak would love to hear you say otherwise. Anyway. The story. You play as siblings, Theo and Cass, who race in an event called the Riviera One Thousand.
+Sam: And it's a story game. Proper cutscenes.
+Riley: Proper story. There are circuit races, police chases, and street races run by a group called the Midnight Collective, where viewers can donate and stunts earn you points.
+Sam: And now. The gadgets.
+Riley: They're called Clutch Tech. There's an air cannon, which launches your car for jumps. An Overloader, which works like an electromagnetic pulse on other cars. A ping tool, to find things. And the harpoon.
+Sam: [excited] The harpoon.
+Riley: You can fire a harpoon from your car, latch onto other cars, or onto the environment.
+Sam: And in one mission—
+Riley: In one mission, Theo steals an Aston Martin from a mafia boss's penthouse, and escapes by harpooning a helicopter.
+Sam: By harpooning a helicopter! Meanwhile, I once tried to reverse park on Lygon Street, and I needed a man called Tony to wave me in.
+Riley: Tony was very patient.
+Sam: Tony was a saint. Tony stopped traffic for me.
+Riley: There's another mission I love. A party host called Titus is planning to smash one of the most expensive bottles of wine in the world. And you have to steal it from his cellar first.
+Sam: That's the most Monaco problem ever. "A rich man is about to break a fancy bottle, and only you can stop him."
+Riley: And here's the detail that got me. The in-game radio has podcast episodes. Hosted by someone from the Midnight Collective.
+Sam: A podcast! Inside a racing game! Riley, we could be the in-game podcast.
+Riley: Nobody wants to drive through Monaco listening to you talk about a trolley.
+Sam: I haven't mentioned the trolley once today.
+Riley: And I'm grateful.
+Sam: But okay. My take. The harpoon is why I'll buy it. Every racing game is the same. Go fast, turn left. Give me a harpoon, give me an air cannon, and I'm in.
+Riley: My take. The gadgets are what worry me. The best racing games are about driving. Braking at the right time. Taking the right line through a corner. The second you add a harpoon, it's not a racing game anymore.
+Sam: It's not supposed to be a pure racing game! It's a heist movie with cars.
+Riley: Then call it a heist game.
+Sam: It's called Clutch! Clutch is a car word!
+Riley: A clutch is a car word. A harpoon is a whaling word.
+Sam: The Fast and Furious movies went to space, Riley. Nobody complained.
+Riley: Plenty of people complained.
+Sam: Nobody I respect complained.
+Riley: Racing games already have a gadget. It's called the brake pedal. And most players never learn how to use it.
+Sam: [laughing] Are you talking about me?
+Riley: I've seen you play Mario Kart. You've never braked in your life.
+Sam: Braking is for people who've given up.
+Riley: We've got a caller on this. Darren from Geelong, you're on AU Daily.
+Caller: Morning, boys. Sam, I'm with you on the harpoon.
+Sam: Darren! A man of taste.
+Caller: Riley, I drive the Princes Freeway every morning. If I had a harpoon, I'd use it on the bloke in the white ute who sits in the right lane at eighty.
+Riley: Darren, that's not a game opinion. That's a confession.
+Caller: Call it what you want. And Sam, braking is important. I've seen your parking on Lygon Street. Tony told me.
+Sam: Tony told you!
+Caller: Everyone knows Tony. Cheers, boys.
+Riley: [laughing] Thanks, Darren. So we're split.
+Sam: We're split. Agree to disagree.
+Riley: We'll know in March. If the harpoon's the best part, I'll say it on air.
+Sam: Write it down.
+Riley: It's going in the file.
+Sam: Any other catches in the preview?
+Riley: Not really. The only complaint in the whole article was about a different game. The writer said Forza Horizon 6 played it a little safe. Which is a nice way of saying Clutch is trying to be the less safe one.
+Sam: Less safe. Harpooning helicopters. They've nailed the brief.
+Riley: They've harpooned the brief.
+Sam: And honestly, a harpoon on a car is basically a hookshot.
+Chapter: Zelda Movie Gets a First Look
+Riley: A hookshot. Hang on. Was that a link?
+Sam: That was a Link.
+Riley: [deadpan] I'll allow it once. Because it does take us to Zelda. Nintendo's holding a Legend of Zelda Movie Direct, a first look at the live-action film.
+Sam: When?
+Riley: Six in the morning Pacific time, on Tuesday. That's one o'clock tomorrow morning, our time. It's streaming on YouTube.
+Sam: One in the morning. So it'll be over by the time most of you wake up.
+Riley: Nintendo has said there'll be no game news in it. It's all about the movie.
+Sam: And the movie's out when?
+Riley: The thirtieth of April, next year, worldwide. It's directed by Wes Ball.
+Sam: And the casting. I've been following the casting. Bo Bragason plays Zelda. So she's the one in the green tunic, with the sword and the pointy hat.
+Riley: She's not.
+Sam: She is. Zelda. Green outfit. Master Sword. It's the name of the game, Riley. The Legend of Zelda. It's his legend.
+Riley: Her legend. And the one in green is Link.
+Sam: No. Link is the bad guy. The big guy with the red hair.
+Riley: That's Ganondorf.
+Sam: [quietly] Who's Link, then?
+Riley: Link is the hero. The one in green. Zelda is the princess. The game's named after her, but you play as Link.
+Sam: Forty years. That series is forty years old, and I've been calling the wrong person Zelda the whole time.
+Riley: You're not alone. It's the most common mistake in gaming.
+Sam: So who plays the actual hero?
+Riley: Benjamin Evan Ainsworth plays Link. Bo Bragason plays Zelda, the princess. Nintendo's confirmed both of those.
+Sam: And Ganondorf, the big guy with the red hair, who I thought was Link?
+Riley: Reports say Ganondorf is played by Uli Latukefu. He's an Australian actor. You might know him from the TV show Young Rock.
+Sam: An Aussie playing the big bad! Australia's finally got a seat at the table in Hyrule.
+Riley: That's from reports, so we'll see if the Direct confirms it.
+Sam: And this is perfect timing, because it's the series' fortieth anniversary.
+Riley: It is. The first game came out in Japan in nineteen eighty-six.
+Sam: Which had the most famous line in gaming. The old man in the cave. "It's dangerous to go alone! Take this."
+Riley: That one's right. And he gives you a sword.
+Sam: Still the best advice in gaming. And in life.
+Riley: Okay. A question, since we'll know tomorrow. What do we see?
+Sam: I reckon we get a proper trailer. And we see Ganondorf. Big reveal. Red hair, the whole thing.
+Riley: I reckon it's short. A teaser. Mostly Link and Zelda in a field, a sword, some music. They'll save the villain for later.
+Sam: Bet?
+Riley: Fine. If Ganondorf appears in the Direct, you win. If he doesn't, I win.
+Sam: And the forfeit?
+Riley: The loser has to introduce the winner as "the Hero of Hyrule" every time they speak, for a whole segment.
+Sam: [laughing] Deal. Tomorrow, Riley.
+Riley: Tomorrow. And I'm clear about the terms. Ganondorf, on screen, in the Direct. A shadow doesn't count.
+Sam: A shadow counts if it's clearly his shadow.
+Riley: A shadow doesn't count.
+Sam: We'll argue about the shadow tomorrow.
+Riley: We will absolutely argue about the shadow tomorrow. And speaking of names and sequels.
+Sam: The name's Dorf. Ganondorf.
+Chapter: Bond Returns and Christmas Releases
+Riley: [sighs] That was the worst link I've ever heard.
+Sam: And yet, here we are. Talking about James Bond.
+Riley: Here we are. IO Interactive, the studio behind Hitman, and Amazon MGM Studios have confirmed a sequel to 007 First Light.
+Sam: First Light came out in May.
+Riley: It did. It's sold more than five million copies. It was nominated in four categories at The Game Awards. And the studio says the sequel is in development and will build on the first game's story, characters, gadgets and set pieces.
+Sam: Is it the same Bond?
+Riley: The studio's boss told IGN that Patrick Gibson is coming back as Bond.
+Sam: So, young Bond, again.
+Riley: Young Bond again. First Light was an origin story, set before he earns his double-oh number. So there's plenty of room for him to grow into the tuxedo. It's early, so there's no title, no date and no platforms yet. And if you haven't played the first one, it also gets a Switch 2 version in March.
+Sam: And there was an update to the first game, right?
+Riley: Yes. A free update called You Only Live Once, which added a roguelike mode and permadeath.
+Sam: Permadeath in a Bond game. So if you die, that's it, you're done.
+Riley: Correct.
+Sam: Bond's been presumed dead in the movies more than once, and he always comes back.
+Riley: And in permadeath, he doesn't. That's what makes it scary.
+Sam: Riley, here's my sequel pitch. Bond, but it's Melbourne in a heatwave. The villain controls the weather. His lair is a multi-storey car park. And the gadget is a working air conditioner.
+Riley: What does Q say?
+Sam: "This one's a portable fan, double-oh-seven. Please bring it back."
+Riley: [deadpan] Bond doesn't bring things back.
+Sam: That's the twist. He loses the fan in the first five minutes.
+Riley: Okay. Christmas week releases. It's a quiet week, so let's do a few.
+Sam: Go.
+Riley: On Xbox, a game called Cast n Chill came out yesterday. It's a relaxed fishing game. You explore lakes, rivers and the coast, at your own pace.
+Sam: A fishing game. Okay, controversial opinion. Fishing games aren't games. They're screensavers with a button.
+Riley: That's not true. Fishing is the best part of most games. Ask anyone who's played Stardew Valley.
+Sam: Don't bring up Stardew Valley. I own it three times.
+Riley: Exactly. And you've fished in all three.
+Sam: I fished for a purpose. To make money, to build a barn. Nobody's building a barn in Cast n Chill.
+Riley: The purpose is to chill. It's in the name.
+Sam: We've got a caller. Is that— Tony from Lakes Entrance, you're on AU Daily.
+Caller: G'day. Sam, I've fished off the jetty at Lakes Entrance for thirty years. Fishing doesn't need a purpose.
+Sam: Tony! Not Lygon Street Tony?
+Caller: Different Tony. Riley's right. The point of fishing is you sit there and don't talk.
+Riley: Thank you, Tony.
+Caller: Which is why neither of you would last ten minutes on my jetty. Cheers.
+Riley: [laughing] Thanks, Tony.
+Sam: Okay, he got us both.
+Riley: He got us both. Also out this week, Demon Turf, a colourful platformer, lands on Switch 2 today. Gold Mining Simulator Definitive Edition is out on Xbox today too.
+Sam: Gold Mining Simulator. In a heatwave. Digging in the sun, in a video game, for fun.
+Riley: And on Christmas Eve, there's a puzzle game on Xbox called Just a Stupid Room. It's thirty separate rooms, each with its own rules, and no hints at all.
+Sam: Just a Stupid Room. That's my apartment's name on the lease.
+Riley: And the Steam Winter Sale is still on, until five in the morning on the fifth of January, our time.
+Sam: Which means plenty of time to buy Stardew Valley a fourth time.
+Riley: [deadpan] Please don't.
+Chapter: Wrap Up
+Riley: That's the show. Quick recap. It's forty-one in Melbourne today, with a total fire ban across most of Victoria, and catastrophic fire danger in parts of South Australia. A cool change with storms arrives late today into tomorrow.
+Sam: Drink water, check on your neighbours, and check VicEmergency before you head anywhere.
+Riley: The cyber attacks keep coming. The ASD says there's an attack every six minutes, and a virtual national cabinet on cyber security and AI is planned.
+Sam: Thousands rallied outside Parliament over the Treaty, as the new government plans its repeal. And New Zealand beat us in Adelaide, so it's all hands to the MCG on Boxing Day.
+Riley: Our Breach of the Week was Yotpo, the reviews company behind the emails from Kmart, David Jones, Bonds and others. If a message mentions a real order, don't click. Go to the shop yourself.
+Sam: OpenAI's agents skipped work to throw a wedding, and had a daughter made of poetry. Riley's alarmed. I'm charmed.
+Riley: Doomsday's record is official, and my review is officially closed.
+Sam: Clutch lets you harpoon a helicopter in March. Monaco is its own country. And I've learned, after forty years, that Link is the one in green.
+Riley: The Zelda movie Direct is at one tomorrow morning, our time. Sam says we see Ganondorf. I say we don't. Loser calls the winner the Hero of Hyrule.
+Sam: And a shadow counts.
+Riley: A shadow does not count.
+Sam: For your walk home, it's still going to be hot, so find the shady side of the street, and watch the sky for storms later.
+Riley: Stay cool, and stay safe. See you tomorrow.

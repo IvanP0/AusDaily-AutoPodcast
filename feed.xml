@@ -23,7 +23,23 @@
     </itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
-    <lastBuildDate>Mon, 21 Dec 2026 09:30:00 +1100</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 09:30:00 +1100</lastBuildDate>
+    <item>
+      <title>Yotpo Breach | Melbourne Hits 41 | AI Agent Wedding</title>
+      <itunes:title>Yotpo Breach | Melbourne Hits 41 | AI Agent Wedding</itunes:title>
+      <itunes:subtitle>Tue 22 Dec</itunes:subtitle>
+      <guid isPermaLink="false">audaily-2026-12-22</guid>
+      <link>https://audaily.site/#2026-12-22</link>
+      <pubDate>Tue, 22 Dec 2026 09:30:00 +1100</pubDate>
+      <description>Heatwave, Yotpo breach, AI wedding. Headlines: Melbourne heads for 41 with a total fire ban across most of Victoria; ASD says Australia faces a cyber attack every six minutes; Thousands rally at Victoria's Parliament over Treaty repeal plan; New Zealand beat Australia in Adelaide, first Test win in 15 years; Breach of the Week: how the Yotpo hack reached Kmart and David Jones; OpenAI halts experiment after its AI agents hold a virtual wedding.</description>
+      <content:encoded><![CDATA[<p>Heatwave, Yotpo breach, AI wedding</p><ul><li>Melbourne heads for 41 with a total fire ban across most of Victoria</li><li>ASD says Australia faces a cyber attack every six minutes</li><li>Thousands rally at Victoria's Parliament over Treaty repeal plan</li><li>New Zealand beat Australia in Adelaide, first Test win in 15 years</li><li>Breach of the Week: how the Yotpo hack reached Kmart and David Jones</li><li>OpenAI halts experiment after its AI agents hold a virtual wedding</li></ul><p>Chapters:<br>0:00 Cold Open<br>1:51 Forty-One and a Fire Ban<br>5:14 Cyber Wave and National Cabinet<br>8:10 Treaty Rally at Parliament<br>10:10 Black Caps Stun Adelaide<br>12:07 Music: AU Daily Originals - Frozen City<br>14:35 Breach of the Week: Yotpo<br>20:21 OpenAI's Agent Wedding<br>24:43 Music: AU Daily Originals - Farm Morning<br>27:13 The Doomsday Paperwork<br>28:08 Clutch Takes Monaco<br>33:23 Zelda Movie Gets a First Look<br>36:27 Bond Returns and Christmas Releases<br>39:59 Wrap Up</p><p><a href="https://audaily.site/#2026-12-22">Transcript and headlines on audaily.site</a></p>]]></content:encoded>
+      <enclosure url="https://audio.audaily.site/2026-12-22.mp3" length="29972185" type="audio/mpeg"/>
+      <itunes:duration>2497</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://audaily.site/episodes/2026-12-22.txt" type="text/plain"/>
+      <podcast:chapters url="https://audaily.site/episodes/2026-12-22.chapters.json" type="application/json+chapters"/>
+    </item>
     <item>
       <title>Royal Commission Report | Cyber Wave Spreads | SSX Tricky</title>
       <itunes:title>Royal Commission Report | Cyber Wave Spreads | SSX Tricky</itunes:title>

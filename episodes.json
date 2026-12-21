@@ -1,5 +1,80 @@
 [
   {
+    "date": "2026-12-22",
+    "title": "Yotpo Breach | Melbourne Hits 41 | AI Agent Wedding",
+    "summary": "Heatwave, Yotpo breach, AI wedding",
+    "durationSeconds": 2497,
+    "audio": "https://audio.audaily.site/2026-12-22.mp3",
+    "script": "episodes/2026-12-22.txt",
+    "headlines": [
+      "Melbourne heads for 41 with a total fire ban across most of Victoria",
+      "ASD says Australia faces a cyber attack every six minutes",
+      "Thousands rally at Victoria's Parliament over Treaty repeal plan",
+      "New Zealand beat Australia in Adelaide, first Test win in 15 years",
+      "Breach of the Week: how the Yotpo hack reached Kmart and David Jones",
+      "OpenAI halts experiment after its AI agents hold a virtual wedding"
+    ],
+    "bytes": 29972185,
+    "chapters": [
+      {
+        "start": 0.0,
+        "title": "Cold Open"
+      },
+      {
+        "start": 111.4,
+        "title": "Forty-One and a Fire Ban"
+      },
+      {
+        "start": 314.1,
+        "title": "Cyber Wave and National Cabinet"
+      },
+      {
+        "start": 490.0,
+        "title": "Treaty Rally at Parliament"
+      },
+      {
+        "start": 610.9,
+        "title": "Black Caps Stun Adelaide"
+      },
+      {
+        "start": 727.1,
+        "title": "Music: AU Daily Originals - Frozen City"
+      },
+      {
+        "start": 875.5,
+        "title": "Breach of the Week: Yotpo"
+      },
+      {
+        "start": 1221.1,
+        "title": "OpenAI's Agent Wedding"
+      },
+      {
+        "start": 1483.4,
+        "title": "Music: AU Daily Originals - Farm Morning"
+      },
+      {
+        "start": 1633.8,
+        "title": "The Doomsday Paperwork"
+      },
+      {
+        "start": 1688.9,
+        "title": "Clutch Takes Monaco"
+      },
+      {
+        "start": 2003.1,
+        "title": "Zelda Movie Gets a First Look"
+      },
+      {
+        "start": 2187.4,
+        "title": "Bond Returns and Christmas Releases"
+      },
+      {
+        "start": 2399.5,
+        "title": "Wrap Up"
+      }
+    ]
+  },
+  {
     "date": "2026-12-21",
     "title": "Royal Commission Report | Cyber Wave Spreads | SSX Tricky",
     "summary": "Royal commission, cyber attacks, heatwave, SSX Tricky",
