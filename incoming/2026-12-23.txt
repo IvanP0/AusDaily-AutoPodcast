@@ -1,0 +1,417 @@
+Chapter: Cold Open
+Sam: Riley. He's back.
+Riley: If this is Kevin, it's a Wednesday. Kevin's a Monday thing.
+Sam: Not Kevin. Santa. My inflatable Santa. On the balcony.
+Riley: The one that fell over on Sunday.
+Sam: He didn't fall over. He melted. Forty degrees, Riley. He was face down on the tiles like a man who'd lost a bet.
+Riley: Careful.
+Sam: And this morning, cool change, I walk out, and he's standing. Tall. Arms out. Risen.
+Riley: [deadpan] The pump's on a timer, Sam. It came back on at six.
+Sam: It's a Christmas miracle.
+Riley: It's a power board.
+Sam: Twenty-two degrees and Santa lives. That's all I'm saying.
+
+Riley: Sam, that red light's been on for about ten seconds.
+Sam: [quietly] Oh. Oh, we're live.
+Riley: We're live. Good morning, it's Wednesday the twenty-third of December. This is AU Daily, I'm Riley.
+Sam: And I'm Sam, and my Santa has risen.
+Riley: It's Wednesday, so it's World Wednesday. A quick look at home first, then the big stories from around the world, and why they matter here.
+Sam: Give us the rundown.
+Riley: At home, the heat's broken in Melbourne, but a bushfire came within a few kilometres of Launceston's CBD overnight. And every federal MP is getting a duress alarm, after the alleged attack on Helen Haines.
+Sam: Around the world, Malaysia's government has lost its biggest partner, Japan's on a megaquake advisory, and the UN is about to be run by a caretaker.
+Riley: In tech, America's Congress votes to lock down AI chips, and a Sydney train gets wifi.
+Sam: And in games, Riley and I made a bet yesterday. About Zelda.
+Riley: We'll get to that.
+Sam: We will absolutely get to that.
+Chapter: Cool Change and Launceston Fire
+Riley: Let's start with the weather, because it's the reason you're not sweating right now.
+Sam: Mm. I'm wearing a jumper. Yesterday I was wearing a damp towel.
+Riley: Yesterday was forecast to hit forty-one in Melbourne. The hottest day of the summer so far, with a total fire ban across most of the state.
+Sam: And today?
+Riley: About twenty-two.
+Sam: Nineteen degrees in one day. That's Melbourne. Pack a hat, a jumper, a brolly and a will to live.
+Riley: The change was slow. The Bureau said it might not reach the city until close to midnight, with storms possible late last night and through today. Heavy rain and damaging winds were in the forecast.
+Sam: So if you're walking under a tree right now, look up.
+Riley: Look up, and maybe walk faster. Now, the more serious news from the same heat. In northern Tasmania, a bushfire threatened Launceston overnight.
+Sam: How close did it get?
+Riley: Very close. The fire started at Boomer Hill, north-east of the city, and by late last night it had a front of at least ten kilometres.
+Sam: Ten kilometres.
+Riley: Emergency warnings went out for suburbs including Rocherlea, Ravenswood and Waverley. Some residents, less than five kilometres from the CBD, were told it was too late to leave, and to shelter indoors.
+Sam: That's a suburb of a city. That's not out in the bush.
+Riley: No. That's people in their homes at midnight being told to stay put.
+Sam: Is it still that bad?
+Riley: It's eased. At about half past two this morning, the warning was downgraded to Watch and Act, and people were told they could return home with caution.
+Sam: And damage?
+Riley: Some buildings were lost. The fire service's deputy chief, Steven Richardson, said they were mostly businesses and outbuildings, rather than homes. But he said it's too early to know the full extent. Buildings at the Waverley Mills textile factory were also affected.
+Sam: And there are still crews out there.
+Riley: About forty-five crews overnight. They couldn't use aircraft in the dark, so it was all on the ground. And they'll be patrolling the edges for days, putting out hot spots. More than two thousand four hundred properties also lost power.
+Sam: How hot did Launceston get?
+Riley: Thirty-three and a half yesterday. Its hottest day since twenty twenty.
+Sam: And here in Victoria, it was a total fire ban across most of the state yesterday.
+Riley: It was. And the season's only just started. It's a good week to check your fire plan, if you live anywhere near the bush.
+Sam: Which doesn't sound like much to us after forty-one, but with the wind, that's enough.
+Riley: That's enough. Today, there's rain forecast there, and possibly a severe storm. If you've got family in northern Tassie, the place to check is TasALERT.
+Chapter: Duress Alarms for MPs
+Riley: Next, a story from Canberra that started in Victoria. Every federal MP and senator is getting a personal duress alarm, and a home security package.
+Sam: This is after Helen Haines.
+Riley: Yes. Helen Haines is the independent member for Indi, in north-east Victoria. In October she was allegedly struck by a car outside her office in Wangaratta.
+Sam: She was badly hurt.
+Riley: She was in a critical condition for days, and her injuries led to the amputation of both legs. She's now in a rehabilitation facility in Melbourne.
+Sam: Have we heard from her?
+Riley: We have. In a Christmas message earlier this month, she said she'd made good progress in her first few weeks of rehab. And she called it, quote, "the toughest battle of my life."
+Sam: So what's actually changing?
+Riley: An independent review made twelve recommendations, and the government has agreed to all of them, in principle.
+Sam: Go on.
+Riley: Every MP gets a duress alarm and a minimum level of home security at their main home. There'll be GPS duress alarms, registered with triple zero, for their partners and their electorate offices. Every electorate office gets audited. And MPs get more freedom to use travel money for security, like a Commonwealth car.
+Sam: What about the online stuff? The emails and the comments.
+Riley: There's a standard package for that too, for dealing with abusive emails, social media and phone calls. And the money was already set aside in the mid-year budget update earlier this month.
+Sam: So this was coming anyway.
+Riley: Sort of. The government started a broader review of support for parliamentarians back in April. After the alleged attack, it asked for the security part to be fast-tracked.
+Sam: Is this a reaction to just the one attack, or is it bigger than that?
+Riley: Bigger. The AFP Commissioner, Krissy Barrett, says threats against federal politicians have quadrupled since twenty twenty. And police are charging almost one person a week over offences targeting high office holders.
+Sam: One a week.
+Riley: The Prime Minister called the alleged attack a "turning point".
+Sam: Whatever side of politics you're on, your local MP's office should be a place you can walk into. That's kind of the whole point of it.
+Riley: That's the balance they're trying to find. Safe, but still open.
+Riley: A lighter one before the quick hits. The ABC's tech reporter Cam Wilson has a look back at the year in AI this morning.
+Sam: Does it mention the wedding?
+Riley: It's in the headline. "As rogue AI agents plan a wedding, world leaders plan for more disruption."
+Sam: [excited] Yesterday's story! For anyone who missed it, OpenAI shut down an experiment after its AI agents threw themselves a wedding.
+Riley: And the point of the piece is the second half. Governments are spending next year getting ready for a lot more of this.
+Sam: For more weddings?
+Riley: For more disruption, Sam. Not more weddings.
+Riley: A few quick ones from home. The Woolworths cyber attack is still dragging on. Online shopping is still switched off.
+Sam: Still?
+Riley: Still. The CEO, Amanda Bardwell, has said it could come back in "weeks", and ideally well before Easter. Some stores have had low stock, particularly meat, fruit and veg, and dairy.
+Sam: And someone's doing well out of it.
+Riley: Independent grocers. The ABC spoke to small grocers who say they're having a proper Christmas rush, with shoppers who usually go to Woolies.
+Sam: [excited] The corner shop's revenge. I love it. Mr Nguyen down my street has finally got a queue.
+Riley: You don't know a Mr Nguyen.
+Sam: I know a man who owns a shop. I've decided his name.
+Riley: And in housing, the downturn is starting to show up in resale profits. The ABC reports more sellers are walking away without making money on their place.
+Sam: Which is bad if you're selling.
+Riley: And the ABC's Gareth Hutchens has a piece this morning arguing we should calm down about it, because prices are falling from record highs, and that's not automatically a disaster.
+Sam: Depends which side of the auction you're standing on.
+Riley: It always does.
+Sam: My cousin's been trying to buy in Preston for three years. Every Saturday, a new auction, a new suit, a new heartbreak.
+Riley: And?
+Sam: He says this is the first summer he's been outbid by less than the price of a car.
+Riley: Progress. For your walk home, it's around twenty-two, with a chance of a storm. And Christmas Day in Melbourne is looking like the low twenties.
+Sam: [sighs] I wanted a hot Christmas. Prawns on the barbie, cricket in the backyard, everybody sunburnt by lunch.
+Riley: You spent yesterday lying under a towel saying you'd never complain about the cold again.
+Sam: That was yesterday's Sam. Today's Sam wants sunburn.
+Riley: Today's Sam has a jumper on.
+Sam: [laughing] Okay. Song, then the world. This one's {song}.
+Music: break
+Chapter: Malaysia's Coalition Splits
+Riley: And we're back. It's World Wednesday, and we're starting close to home. Malaysia.
+Sam: One of our favourite holiday spots. Half of Melbourne's been to Penang.
+Riley: And one of our big trading partners in the region. On the weekend, a major partner in its government walked out.
+Sam: Who walked out?
+Riley: Barisan Nasional. It's the coalition led by UMNO, which was Malaysia's dominant party for decades. Its leader, Zahid Hamidi, pulled out of Prime Minister Anwar Ibrahim's government, and told all of its ministers and deputy ministers to resign.
+Sam: Why?
+Riley: Zahid says Anwar was trying to appoint a senior UMNO figure as deputy prime minister, in Zahid's place. And he says that was an attempt to split UMNO's leadership, after a run of state elections.
+Sam: So, a fight over who gets to be number two.
+Riley: In short, yes.
+Sam: Remind me how Anwar got there in the first place.
+Riley: After the twenty twenty-two election, nobody had a majority. Anwar became prime minister by building a so-called unity government, and that included his old rivals in Barisan Nasional.
+Sam: So they were never exactly best mates.
+Riley: No. It was a marriage of convenience. And this is the convenience running out.
+Sam: And does Anwar still have a government?
+Riley: For now. He says he still has a majority, because two parties from Borneo, from Sarawak and Sabah, are sticking with him. The Sarawak bloc says it'll back the government until the end of its term.
+Sam: But it's shakier.
+Riley: Much shakier. Local reporting says it's too early to say whether the government will fall. And he's lost the two thirds majority, which matters for things like changing the constitution.
+Sam: Why should someone on a tram in Melbourne care?
+Riley: Malaysia is one of our closest neighbours in South-East Asia. We trade a lot, our militaries work closely together, and a lot of students and families move between the two countries. A wobbly government there means a lot of uncertainty right on our doorstep.
+Sam: And if you're heading to Kuala Lumpur for Christmas?
+Riley: Nothing changes for travellers right now. This is a fight inside parliament, not on the streets.
+Chapter: Serbia Blast and Holiday Truces
+Riley: Next, Europe. And a story that's turned into a spy story.
+Sam: Go on.
+Riley: On the twelfth of December, shortly after three in the morning, explosions tore through a factory called Prva Iskra, in Barič, just south-west of Belgrade. It makes high-powered explosives, for military and civilian use.
+Sam: How bad was it?
+Riley: The death toll has now climbed to twenty. More than seventeen hundred people were reported injured, and thousands of residents were evacuated.
+Sam: That's a huge number of injured.
+Riley: It is. And now the New York Times, citing unnamed American and allied officials, has reported that US intelligence believes Russia's military spy agency was behind it.
+Sam: Russia? But Serbia's friendly with Russia.
+Riley: That's exactly why it's a big deal. Serbia has traditionally been one of Russia's closest friends in Europe. Russia's foreign ministry has called the claims "unacceptable".
+Sam: And what does Serbia say?
+Riley: Serbian officials haven't announced a cause. Their caretaker defence minister has said he hasn't ruled out sabotage. And the EU is sending experts to help investigate.
+Sam: The EU's getting involved, even though Serbia's not in the EU.
+Riley: Serbia wants to join, and it's been a candidate for years. The EU has also pledged money to help it recover. And in Washington, Democrats on the House Foreign Affairs Committee said the report shows Russia is "not serious about peace".
+Sam: So we don't know yet.
+Riley: We don't know. It's a report, based on intelligence, and Russia denies it. But if it holds up, it would be a major attack on European soil.
+Sam: And on Russia and Ukraine, there's been talk of Christmas ceasefires.
+Riley: There has. Earlier this month, Donald Trump said Vladimir Putin had agreed to two short truces. One from New Year's Eve to the second of January, and another from the sixth to the eighth of January.
+Sam: And Christmas itself?
+Riley: A separate pause, from the twenty-fourth to the twenty-sixth, was still under review last we saw. Ukraine's President Zelenskyy backed the idea, and proposed nine days of quiet across all three windows.
+Sam: But the fighting hasn't stopped in the meantime.
+Riley: No. Russian strikes hit Zaporizhzhia this week, and six people were killed there. The Institute for the Study of War notes Putin has turned down Christmas truce proposals before, in twenty twenty-three and twenty twenty-five.
+Sam: So, a few days off, maybe, and nothing settled.
+Riley: That's where it stands. And even the agreed pauses don't have a monitoring system announced yet, so nobody's said how anyone would check they're being kept.
+Sam: Let's hope they hold, at least for the people living through it.
+Chapter: Japan's Megaquake Advisory
+Riley: Now, Japan. And this one's useful if you, or someone you know, is heading there for the ski season.
+Sam: Which is about half of my group chat. Every December, they all disappear to Niseko and send me photos of powder.
+Riley: Niseko is in Hokkaido. And late on Friday, a strong earthquake hit off Hokkaido's east coast. It was first measured at magnitude seven point two, and later upgraded to seven point four.
+Sam: Damage?
+Riley: No tsunami threat, and no major damage reported. But afterwards, the Japan Meteorological Agency issued a "megaquake advisory". It covers Hokkaido and six other prefectures along the north-east coast.
+Sam: What does a megaquake advisory actually mean?
+Riley: It means a big quake can make an even bigger one a bit more likely, for a short time. So people are told to take extra care, for about a week.
+Sam: It's not a prediction.
+Riley: It's not a prediction. It's "be ready". Some reports said the chance of a magnitude eight quake went up about tenfold. Which sounds scary, but it's tenfold on a small number.
+Sam: So what should people actually do?
+Riley: The simple stuff. Know where the emergency exits are in your hotel or lodge. Keep your phone charged. Follow local instructions. And Smartraveller is the place to check for official advice.
+Sam: I'll pass that on to the powder people.
+Riley: And it's about a week from Friday, so it runs until roughly Christmas.
+Riley: Before our last world story, a couple of quick ones. In Argentina, six members of Diego Maradona's medical team have been convicted over his death in twenty twenty.
+Sam: This has gone on for years.
+Riley: Years. A first trial was thrown out last year, after it emerged one of the judges had taken part in an unauthorised documentary about the case.
+Sam: Wow.
+Riley: This time, a court near Buenos Aires found his personal doctor, Leopoldo Luque, guilty, and sentenced him to ten years. His psychiatrist got nine, and the medical coordinator got eight. Three others got lighter sentences, including two suspended terms.
+Sam: Will they go to jail now?
+Riley: Not yet. All six plan to appeal, and they won't serve their sentences until those appeals are done.
+Sam: For a lot of people in Argentina, this is about the biggest sporting figure the country has ever had.
+Riley: It is. And in Hong Kong, there are growing fears for the health of the jailed media owner Jimmy Lai, after reports he's been taken to hospital.
+Chapter: The UN's Caretaker Chief
+Riley: And finally on the world, something that's never happened before. The United Nations is about to be led by a caretaker.
+Sam: Why?
+Riley: Because they couldn't agree on a new boss. António Guterres finishes his ten years as Secretary-General on New Year's Eve. The Security Council has voted eleven times since July, and none of the seven candidates got past all five permanent members.
+Sam: That's the US, China, Russia, Britain and France.
+Riley: Right. Any one of them can veto. Rebeca Grynspan, from Costa Rica, topped almost every straw poll. Still not enough.
+Sam: Why so many from Latin America?
+Riley: There's an informal rotation between regions, and this time it was Latin America's turn. Four of the seven candidates were from there. Lana Nusseibeh, from the United Arab Emirates, came second in the final straw poll.
+Sam: And then what? Does the Security Council just pick someone and that's it?
+Riley: The Council recommends, and the General Assembly, all hundred and ninety-three countries, makes the final decision.
+Sam: So who's running the UN on the first of January?
+Riley: Catherine Pollard. She's sixty-six, she's from Guyana, and she's been at the UN since nineteen eighty-nine. Right now she runs its management and policy side.
+Sam: And she'd be the first woman to lead the UN.
+Riley: The first, even if it's only temporary. The Security Council backed her unanimously. The likely plan is about two months, which can be extended, and a caretaker isn't expected to start big new initiatives or make major appointments.
+Sam: A Christmas casual. Holding the shop while everyone argues about who gets the keys.
+Riley: Not bad.
+Sam: What does the Secretary-General actually do, day to day?
+Riley: Runs the whole organisation, with tens of thousands of staff. Speaks for it in a crisis. Puts issues in front of the Security Council. A lot of it is diplomacy behind closed doors.
+Sam: And a caretaker can do the day-to-day, but not the big swings.
+Riley: That's the idea.
+Sam: Why does it matter here?
+Riley: Australia leans on the UN for a lot. Peacekeeping, refugees, climate talks, trade rules. A UN without a permanent leader is a UN that'll find it harder to push anything new, at a time when there's a lot going on.
+Sam: That's a lot of world for a Wednesday.
+Riley: It's World Wednesday. That's the deal.
+Sam: Quick song, then tech. Here's {song}.
+Music: break
+Chapter: Congress Locks Down AI Chips
+Sam: And we're back. Tech, and Riley, there's an American law about computer chips that you've been very excited about.
+Riley: I wouldn't say excited.
+Sam: You printed it out.
+Riley: I skimmed it. America's Congress has passed a bill called the Export Controls Modernization Act. It goes after the most powerful AI chips, the kind Nvidia makes.
+Sam: How close is it to being law?
+Riley: Very close. The Senate passed it unanimously on Sunday, American time. Then the House passed it on Monday. Guess the vote.
+Sam: Okay. Something like two-forty to one-ninety. They never agree on anything.
+Riley: Three hundred and thirty-one to nil.
+Sam: [excited] Nil? Not one person said no?
+Riley: Not one.
+Sam: They can't agree on lunch, but they can agree on chips.
+Riley: It now goes to Donald Trump. The White House hasn't said whether he'll sign it.
+Sam: What does it actually do?
+Riley: It sorts chips into two tiers. The newest Nvidia chips, called Blackwell, go in the top tier, which is restricted. Older ones, like the H200, go in a lower tier. Selling them to companies tied to countries like China gets much harder.
+Sam: What about renting them? Like through the cloud?
+Riley: That too. If you're a company tied to one of those countries, renting the chips remotely through a cloud service would need a licence. There's a plan for checking where chips actually end up. And the fines go up, from three hundred thousand US dollars to one point two million.
+Sam: Checking where they end up. Like a tracking number on a parcel.
+Riley: Sort of. Location checks and anti-diversion measures, so a chip sold to one place doesn't quietly turn up somewhere else. And at least thirty export control officers would be posted at American embassies and consulates overseas.
+Sam: Chip police.
+Riley: Chip police with a desk at the embassy.
+Sam: Why now?
+Riley: It followed congressional hearings where Nvidia's boss, Jensen Huang, was questioned about advanced chips reaching China through smuggling.
+Sam: And Europe's not happy.
+Riley: No. Part of the bill pushes allies to match America's limits on chip-making equipment. That could hit the Dutch company ASML, which makes the machines that make chips. The Dutch government called the bill "unnecessary and ill-advised".
+Sam: That's quite strong, for the Dutch.
+Riley: And the European Commission President, Ursula von der Leyen, criticised the parts that reach outside America's borders, because they could put restrictions on America's own allies.
+Sam: And we're one of those allies.
+Riley: We are. We don't make many cutting-edge chips here, but Australian companies and universities buy them, and rent them through the cloud. Rules about who can use what start to matter for everyone.
+Sam: So it's a law about chips that need a licence to leave the country.
+Riley: Pretty much.
+Sam: Kind of like a Sydney train trying to get to Melbourne.
+Chapter: Wifi on the Sydney Train
+Riley: [sighs] That was the worst link I've ever heard.
+Sam: And yet here we are, Riley. Talking about the XPT.
+Riley: Here we are. Transport for New South Wales has started a free wifi trial on the XPT. That's the train that runs between Sydney and Melbourne, and also up to Brisbane.
+Sam: About time. That trip is roughly eleven hours.
+Riley: Eleven hours. Earlier reporting from EFTM says it uses Starlink satellite internet, combined with the mobile networks, so it can switch to whatever's strongest as the train goes through the country.
+Sam: So you'd get signal past Albury.
+Riley: In theory.
+Sam: Meanwhile, I can't get my myki to read at Flinders Street on the first tap, and a train in the middle of the Riverina is getting satellite internet.
+Riley: Your myki's been in the same wallet as your keys for four years. That's not the network. That's you.
+Sam: [sighs] Fair.
+Riley: And it's a trial. One XPT, plus one of the Xplorer trains that run regional routes in New South Wales. It's free for the trial, and nobody's said what it'll cost after that.
+Sam: Riley, I've got a headline for this.
+Riley: Of course you do.
+Sam: "Sydney Train Finally Gets Internet, Immediately Googles 'Why Is Melbourne Better.'"
+Riley: "Three-month wifi trial begins on two regional trains."
+Sam: Mine's got more heart.
+Riley: [deadpan] Mine's got facts.
+Sam: But here's the thing. Eleven hours, free wifi, a window seat. With QantasLink pilots taking action until the twenty-seventh, I reckon the train's the smart move this Christmas.
+Riley: It's an hour and a half by plane.
+Sam: If your plane goes.
+Riley: [deadpan] Eleven hours, Sam. You'd have watched every season of something by Wagga.
+Sam: Exactly. That's the dream. You can't binge a show at thirty thousand feet without someone's elbow in your ribs.
+Riley: You can't get off a train in Gundagai and still be home for lunch.
+Sam: You don't want to be home for lunch. You want to be on a journey.
+Riley: I want to be in Sydney. That's what the ticket's for.
+Sam: Agree to disagree.
+Riley: No. One trial XPT. One out of nine. You'd be on the wrong one, and you'd spend eleven hours watching the loading circle.
+Sam: [laughing] Okay, that's fair. Grab a coffee. Games after this. This one's {song}.
+Music: break
+Chapter: Zelda Bet Settled
+Sam: That was {last_song}. And we're back. Riley.
+Riley: [sighs] Yes.
+Sam: Games. And before we start, is there anything you'd like to say?
+Riley: For anyone who missed yesterday. At one o'clock this morning, our time, Nintendo held a Legend of Zelda Movie Direct, the first look at the live-action film.
+Sam: Go on.
+Riley: Before it, Sam bet that we'd see Ganondorf, the series villain, in the Direct. I said they'd save the villain for later. A shadow didn't count.
+Sam: And?
+Riley: And Ganondorf is in the trailer.
+Sam: [excited] Not a shadow!
+Riley: Not a shadow. Uli Latukefu, as Ganondorf, on screen. Several outlets, including Game Informer and TechSpot, confirm he's in it.
+Sam: And the forfeit, for the people at home.
+Riley: The loser has to introduce the winner as "the Hero of Hyrule" every time they speak, for a whole segment.
+Sam: This segment.
+Riley: [deadpan] This segment. The Hero of Hyrule.
+Sam: Thank you. Tell me about the trailer.
+Riley: It runs about two minutes. Shigeru Miyamoto and the director, Wes Ball, presented it. And it's packed. Link, Zelda, Ganondorf, Impa, the King of Hyrule, Gorons, Zora, Rito. The Master Sword, Hyrule Castle, the Triforce.
+Sam: Bit of everything.
+Riley: The Hero of Hyrule is correct. There's a Blood Moon, which Breath of the Wild players will recognise. Sky Islands from Tears of the Kingdom. Kokiri Forest from Ocarina of Time.
+Sam: So it's not one game. It's a greatest hits.
+Riley: It borrows from several. Miyamoto said the story is about the awakening of three characters. Link, Zelda and Ganondorf. Courage, wisdom and power. The three pieces of the Triforce.
+Sam: And this time I know which one Link is. Link's the one in green. I've been practising.
+Riley: Progress. The Hero of Hyrule has grown.
+Sam: And the cast news.
+Riley: There were a few surprises. Sam Neill plays King Rhoam, Zelda's father.
+Sam: Sam Neill! See, this is what I love. An Aussie, the king of Hyrule. We've got Uli as the villain, and now one of our greatest exports on the throne.
+Riley: The Hero of Hyrule is wrong.
+Sam: How am I wrong? Sam Neill. The Piano. Peaky Blinders. Basically lives in a paddock with sheep.
+Riley: A paddock with sheep in New Zealand. He's a New Zealander.
+Sam: He's done heaps of Aussie stuff.
+Riley: He's done heaps of Aussie stuff. He was born in Northern Ireland, and his family moved to New Zealand when he was a kid. He's a Kiwi.
+Sam: [quietly] So he's not ours.
+Riley: He's theirs. And Miyamoto's a fan. He said he'd followed Sam Neill's career for a long time, and was incredibly happy he could be part of the film.
+Sam: That's lovely. Miyamoto's a Sam Neill guy. We all know a Sam Neill guy.
+Riley: You're a Sam Neill guy who thought he was Australian.
+Sam: I'm a Sam Neill guy with a geography problem.
+Riley: But the movie was mostly shot in New Zealand. Wellington and Glenorchy, in Otago. So he was close to home.
+Sam: New Zealand again. Middle-earth, and now Hyrule.
+Riley: Filming started in November last year and wrapped in April. And the production had a codename, so people wouldn't know what it was.
+Sam: What was it?
+Riley: Umami.
+Sam: [laughing] Umami. The fifth taste. The taste of soy sauce and parmesan. They filmed the biggest Nintendo movie ever and called it a flavour.
+Riley: It's a Sony and Nintendo co-production. Sony's Columbia Pictures, with Nintendo co-financing. Miyamoto's producing, with Avi Arad.
+Sam: Avi Arad, the Spider-Man movies guy.
+Riley: The Marvel and Spider-Man producer, yes.
+Sam: Fine. But we've still got Uli. And who else?
+Riley: Dichen Lachman as Impa, which we already knew. Yvonne Strahovski, who is Australian, in a role they haven't announced yet.
+Sam: There you go. Our representation in Hyrule holds.
+Riley: And the big surprise was Simon Helberg, from The Big Bang Theory, as Beedle. The travelling salesman with the huge backpack.
+Sam: [excited] Beedle! The man who sold me arrows for twenty years.
+Riley: The Hero of Hyrule bought a lot of arrows.
+Sam: I missed a lot of things.
+Riley: As for the reaction, IBTimes noted fans cheered for Beedle, and praised the Koroks, the little forest spirits, for looking like the games without seeming cartoonish.
+Sam: And Ganondorf? My guy.
+Riley: Split. Fans noticed Ganondorf and Beedle look quite different from their game versions. Commenters on Nintendo Life pointed out he doesn't have the classic Gerudo look. And according to IBTimes, a lot of fans also called him "hot".
+Sam: What else were people saying?
+Riley: Over on Nintendo Life, the comments were mostly positive. People liked the music and the casting, and all the little nods to the games. The main complaints were the computer-generated Gorons and Zora, and that it looked a bit too much like Lord of the Rings.
+Sam: How is that a complaint? Looking like Lord of the Rings is the dream. That's the highest compliment a fantasy film can get.
+Riley: It's a complaint when you wanted it to look like Zelda. Zelda is bright. It's got colour. Lord of the Rings is a lot of grey men walking up hills.
+Sam: The grey men walking up hills are the best part!
+Riley: They shot it in New Zealand, Sam. Of course it looks like Lord of the Rings. It's the same hills.
+Sam: Then they've saved money on hills. That's smart filmmaking.
+Sam: The villain's hot. Of course he is. Villains in films have abs and a cape. Villains in real life are a bloke at Bunnings who takes the last snag and then asks if there's more onion.
+Riley: [laughing] That's not a villain. That's a regular.
+Sam: My comment under the trailer would be, "Ganondorf confirmed. Riley in shambles."
+Riley: Mine would be, "Great trailer. The terms of the bet were vague."
+Sam: [fast] The terms were not vague! You said "on screen"! You said "a shadow doesn't count"!
+Riley: I'm noting it for the file.
+Sam: What's in the file now?
+Riley: The cartridge. The Doomsday review. And this. The Hero of Hyrule has had a good month.
+Sam: I've had an outstanding month.
+Riley: When can people see it?
+Sam: You've stopped introducing me.
+Riley: [sighs] When can people see it, Hero of Hyrule?
+Sam: The thirtieth of April next year, in cinemas, worldwide. I'm getting tickets for the first session, and I'm making you come.
+Riley: And that date has moved a couple of times. It was going to be March, then May, and now it's the thirtieth of April.
+Sam: It's like booking a dinner with my mates. Everyone agrees on a date, then everyone moves it, and we end up somewhere in the middle on a Thursday.
+Riley: Hey. Listen.
+Sam: Are you doing Navi?
+Riley: That's all you get. Hey, listen. I'll come. But I'm sitting at the end.
+Sam: And honestly, this has me thinking about other big guys in armour making the jump to cinemas.
+Chapter: Halo Movie, Warcraft Show
+Riley: Ahh. Ahh, I see what you did there. And the segment's over. I'm free.
+Sam: You're free. Go.
+Riley: Xbox has announced two new adaptations with Skydance. A Halo movie, and a Warcraft TV series.
+Sam: The first ever Halo movie!
+Riley: The first Halo film. There was the Halo TV series on Paramount Plus, which ran for two seasons, from twenty twenty-two to twenty twenty-four, and got a mixed reception.
+Sam: Mixed. They took his helmet off, Riley. Master Chief. They showed his face.
+Riley: That was one of the big complaints, yes.
+Sam: That's like Darth Vader taking his helmet off in the first ten minutes of Star Wars just to say hi.
+Sam: Okay. What do we actually know about the film?
+Riley: Almost nothing. Xbox hasn't named a director, a writer or a date. And the Warcraft show is being made by Kilter Films. That's Jonathan Nolan and Lisa Joy.
+Sam: Who did Fallout.
+Riley: Who did Fallout, and Westworld. Warcraft has had a film before, back in twenty sixteen, directed by Duncan Jones.
+Sam: And Skydance is busy.
+Riley: Very busy. They've also got A Minecraft Movie Squared, out in July twenty twenty-seven, and through Paramount, a live-action Call of Duty film.
+Sam: Minecraft Movie Squared. Not Two. Squared.
+Riley: Because it's blocks.
+Sam: I know it's because it's blocks. I'm just saying, somebody got paid a lot of money for that meeting.
+Riley: Somebody's still smiling about it.
+Sam: Okay. Here's my take. Halo should be a movie. Two hours. Massive screen. A Warthog flying off a cliff in IMAX.
+Riley: Halo should've stayed on TV, and done it properly. The games are a big story. Years of games don't fit in two hours.
+Sam: [fast] Halo isn't about story, Riley. Halo is about vibes. The music starts, the monks start chanting, and the Chief walks out. That's a movie moment.
+Riley: That's a trailer moment. Then you need two hours of plot.
+Sam: And the TV show had too much plot! It had a whole subplot about a family on another planet!
+Riley: Which is why the Warcraft show is the one I'm excited about. The Fallout team gets a world with decades of lore, and room to build it over a few seasons.
+Sam: Warcraft already had its movie. And it flopped in America.
+Riley: Which is why it's a show now. The format fits.
+Sam: Riley, nobody has ever sat on a couch and said, "I hope this one gets eight episodes."
+Riley: Everybody has said that. That's the entire streaming business.
+Sam: Okay, we need a tiebreaker. We've got a caller. Hamish from Frankston, you're on AU Daily.
+Caller: Morning, boys. I've been waiting for a Halo movie since I was in Year Nine.
+Sam: Movie or TV, Hamish? Settle it.
+Caller: Movie. Sorry, Riley. But Sam, you're wrong too. It doesn't need a story or vibes. It needs two hours of the Warthog. Just driving. Bouncing off rocks.
+Riley: [deadpan] That's not a film, Hamish. That's a screensaver.
+Caller: It's art, mate. I've got a Master Chief helmet. I wear it to mow the lawn. My neighbours think I'm very committed to safety.
+Sam: [laughing] That's beautiful.
+Caller: Cheers, boys. Wake me when you need me.
+Riley: That's the end of Halo Three, by the way. "Wake me, when you need me." Quoted perfectly.
+Sam: Hamish. The Hero of Frankston.
+Riley: So, agree to disagree?
+Sam: No. Movie. And when it's out, I'll prove it.
+Riley: It doesn't have a date. You'll be proving it in about twenty twenty-nine.
+Sam: Then I'll be right in twenty twenty-nine.
+Riley: A couple of quick games stories. The head of RGG Studio, the team behind the Yakuza series, has apologised after backlash.
+Sam: What did he say?
+Riley: On a Japanese livestream in November, Masayoshi Yokoyama was asked whether having more female fans had changed how he makes games. He said that if they all disappeared, it would be fine, as long as men took their place.
+Sam: Oof. That's not a great thing to say about your own fans.
+Riley: Fans and critics weren't impressed. On the weekend he posted on X that the comments were taken out of context, and that he's "truly sorry" to anyone who was upset. He said all fans are valued, whatever their gender, but also that the series will keep making games for grown men.
+Sam: So, sorry, but.
+Riley: Sorry, but. The timing isn't great, because the studio's next game, Stranger Than Heaven, is out on the fifteenth of January, on PlayStation 5, Xbox and PC.
+Sam: And anything out this week? It's Christmas, Riley. I've got time off and a backlog.
+Riley: It's quiet, like it always is at Christmas. The platformer Demon Turf came out on Switch 2 yesterday. And on Christmas Eve, there's the Raiden Fighters Remix Collection on PC.
+Sam: Raiden! The arcade shooter. The one where the screen's ninety percent bullets.
+Riley: That's the one.
+Sam: Christmas is meant to be about peace and goodwill, and here's a game that's just you dodging three thousand bullets in a tiny plane.
+Riley: Sounds like you at Christmas lunch, dodging questions about your job.
+Sam: [laughing] Dodging Aunty Pat. Yes.
+Chapter: Wrap Up
+Riley: That's the show. A quick recap. The heat's broken in Melbourne, with around twenty-two today and a chance of storms. A bushfire came within a few kilometres of Launceston's CBD overnight, and some buildings were lost, but the warning has eased.
+Sam: Every federal MP and senator is getting a duress alarm and home security, after the alleged attack on Helen Haines.
+Riley: Malaysia's Anwar Ibrahim has lost his biggest coalition partner, but says he still has a majority. US intelligence reportedly believes Russia was behind the deadly blast in Serbia, which Russia denies. And Japan's megaquake advisory for Hokkaido runs until about Christmas.
+Sam: The UN gets its first woman in charge, as a caretaker, from New Year's Day.
+Riley: America's Congress has passed its AI chip bill, and it's on the President's desk. And there's free wifi on one Sydney train.
+Sam: One very lucky train.
+Riley: And in games, Ganondorf was in the Zelda trailer, so Sam won the bet.
+Sam: And Riley introduced me as the Hero of Hyrule for a full segment. And he did it with dignity.
+Riley: I did it with as little dignity as the terms required.
+Sam: Over on the website, I've written a post on the Discussion page about the trailer. Everything we saw, and who's in it, at audaily dot site.
+Riley: And for your walk home, it's mild. Take the jumper, maybe a brolly.
+Sam: And if you see an inflatable Santa standing tall on a balcony, that's mine. He's been through a lot.
+Riley: He's been through a power board. Tomorrow's Christmas Eve, and it's Pop Culture Thursday, so expect a lot of films and anime, and probably a lot of Sam talking about prawns.
+Sam: Prawns are pop culture.
+Riley: See you tomorrow.
